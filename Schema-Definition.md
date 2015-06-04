@@ -3,7 +3,7 @@
 ```js
 {
   "_id": "22nytdn4QqKvSk2Av",              // Random.id()
-  "t": "p",                                // String           Room Type
+  "t": "p",                                // String           Room Type: c = chanel, d = direct, p (change to g) = group, v = visitor
   "ts": new Date(1432937851208),           // Date             Room Creation Timestamp
   "name": "general",                       // String           Room Name (t:d -> empty)
   "lm": new Date(1432937851208),           // Date             Last Message Timestamp
@@ -38,9 +38,6 @@
 | u._id           | Random.id()        | User Id                   |
 | u.username      | String             | User Username             |
 
-
-TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
-
 #### Indexes
 
 | Fields          | Options            |
@@ -72,6 +69,27 @@ TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
   }
 }
 ```
+
+#### Fields
+
+| Fields          | Type               | Description                                                        |
+| :-------------- | :----------------- | :----------------------------------------------------------------- |
+| _id             | Random.id()        | Subscriptions Id                                                   |
+| t               | String             | Subscription Type (copy from Room)                                 |
+| ts              | Date               | Subscription Creation Timestamp                                    |
+| ls              | Date               | Last Seen Timestamp                                                |
+| name            | String             | Subscription Name (t:d -> target username)                         |
+| rid             | Random.id()        | Room Id                                                            |
+| f               | Boolean            | Favorited                                                          |
+| open            | Boolean            | Is Room Opened                                                     |
+| alert           | Boolean            | Room has unread messages for this user                             |
+| unread          | Integer            | Counter of unread messages with mentions or from direct messages   |
+| u               | Object             | User                                                               |
+| u._id           | Random.id()        | User Id                                                            |
+| u.username      | String             | User Username                                                      |
+| v               | Object             | Visitor                                                            |
+| v._id           | Random.id()        | Visitor Id                                                         |
+| v.username      | String             | Visitor Username                                                   |
 
 #### Indexes
 

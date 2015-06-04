@@ -21,6 +21,24 @@
 }
 ```
 
+#### Fields
+
+| Fields          | Type               | Description               |
+| :-------------- | :----------------- | :------------------------ |
+| _id             | Random.id()        | Room Id                   |
+| t               | String             | Room Type                 |
+| ts              | Date               | Room Creation Timestamp   |
+| name            | String             | Room Name (t:d -> empty)  |
+| lm              | Date               | Last Message Timestamp    |
+| msgs            | Integer            | Messages Counter          |
+| cl              | Boolean            | If users can leave room   |
+| usernames       | Array[String]      | Room Users                |
+| usernames.0     | String             | User Username             |
+| u               | Object             | Owner User                |
+| u._id           | Random.id()        | User Id                   |
+| u.username      | String             | User Username             |
+
+
 TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
 
 #### Indexes

@@ -25,9 +25,10 @@ TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
 
 #### Indexes
 
-| Fields        | Unique | Sparce |
-| :------------ | :----- | :----- |
-| name          | true   | true   |
+| Fields          | Unique | Sparce |
+| :-------------- | :----- | :----- |
+| name            | true   | true   |
+| u._id           |        |        |
 
 # Subscriptions
 
@@ -64,15 +65,6 @@ TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
 | alert           |        |        |
 | unread          |        |        |
 
-Open
-
-    ChatSubscription._ensureIndex({ 'ts': 1 })
-    ChatSubscription._ensureIndex({ 'rid': 1, 'u._id': 1 }, {unique: true})
-
-
-```js
-update({"rid": "SALA"}, { $inc: { "unread": 1 } } );
-```
 
 # Messages
 

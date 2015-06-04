@@ -25,10 +25,10 @@ TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
 
 #### Indexes
 
-| Fields          | Unique | Sparce |
-| :-------------- | :----- | :----- |
-| name            | true   | true   |
-| u._id           |        |        |
+| Fields          | Options            |
+| :-------------- | :----------------- |
+| name            | unique, sparce     |
+| u._id           |                    |
 
 # Subscriptions
 
@@ -57,13 +57,13 @@ TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
 
 #### Indexes
 
-| Fields          | Unique | Sparce |
-| :-------------- | :----- | :----- |
-| rid, u._id      | true   |        |
-| u._id, name, t  | true   |        |
-| open            |        |        |
-| alert           |        |        |
-| unread          |        |        |
+| Fields          | Options            |
+| :-------------- | :----------------- |
+| rid, u._id      | unique             |
+| u._id, name, t  | unique             |
+| open            |                    |
+| alert           |                    |
+| unread          |                    |
 
 
 # Messages
@@ -91,13 +91,10 @@ TYPES: d = direct, p (change to g) = group, c = chanel, v = visitor
 
 #### Indexes
 
-| Fields        | Unique | Sparce |
-| :------------ | :----- | :----- |
-| name          | true   | true   |
-
-    ChatMessage._ensureIndex({ 'expireAt': 1 }, { expireAfterSeconds: 0 })
-    ChatMessage._ensureIndex({ 'rid': 1 })
-    ChatMessage._ensureIndex({ 'rid': 1, 'ts': 1 })
+| Fields          | Options            |
+| :-------------- | :----------------- |
+| rid, ts         |                    |
+| expireAt        | expireAfterSeconds |
 
 
 # Visitors

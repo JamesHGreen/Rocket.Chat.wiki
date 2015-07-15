@@ -1,5 +1,3 @@
-## How to start a Rocket.Chat video conference session
-
 ### What you need
 
 A modern machine with camera and mic.  Expensive old Windows machines are not so good, and tricky to configure.  Cheap new Chromebooks (less than US$200) work perfectly.  Macs work out of the box.

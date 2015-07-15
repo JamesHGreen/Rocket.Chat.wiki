@@ -1,0 +1,24 @@
+## How to start a Rocket.Chat video conference session
+
+### What you need
+
+A modern machine with camera and mic.  Expensive old Windows machines are not so good, and tricky to configure.  Cheap new Chromebooks (less than US$200) work perfectly.  Macs work out of the box.
+
+The latest version of Chrome or Firefox.  Safari and IE may work one day in the future - but FaceTime (owned by Apple) and Skype (owned by Microsoft) are business reasons why that future may not be too soon.
+
+### Step by step
+
+1. Get into a private room with the person you want to video conference with.
+2. Click on the top right corner "arrow tab" to open the flex tab.
+3. Click on the "Video" button.
+4. When the share camera and mic popup appears, allow sharing.
+   (at this time, the person you call will see an incoming call dialog and she/he must accept and share camera/mic)
+5. Your video conference session is now live!
+
+### Bonus modes for HD conferencing
+
+1. Once your video session is working, click on the video of the person you're calling to see two bigger video without losing chat space - this is the up-and-down mode.
+2. From the up-and-down mode, click on the video of the person you're calling to see a side-by-side mode with even bigger video.  In this mode, you lose some chat space.
+3. From the side-by-side mode, click on the video of the person you're calling to enter HD mode with his/her video in full definition.
+4. From the side-by-side mode, click on your own video to enter Full Screen mode and use the best possible resolution.  [ESC will get you back to Rocket.Chat from full screen video]
+

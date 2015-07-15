@@ -10,7 +10,7 @@ The latest version of Chrome or Firefox.  Safari and IE may work one day in the 
 2. Click on the top right corner "arrow tab" to open the flex tab.
 3. Click on the "Video" button.
 4. When the share camera and mic popup appears, allow sharing.
-   (at this time, the person you call will see an incoming call dialog and she/he must accept and share camera/mic)
+   (at this time, the person you call will see an incoming call dialog and she/he must allow sharing of camera/mic)
 5. Your video conference session is now live!
 
 ### Bonus modes for HD conferencing
@@ -18,5 +18,5 @@ The latest version of Chrome or Firefox.  Safari and IE may work one day in the 
 1. Once your video session is working, click on the video of the person you're calling to see two bigger video without losing chat space - this is the up-and-down mode.
 2. From the up-and-down mode, click on the video of the person you're calling to see a side-by-side mode with even bigger video.  In this mode, you lose some chat space.
 3. From the side-by-side mode, click on the video of the person you're calling to enter HD mode with his/her video in full definition.
-4. From the side-by-side mode, click on your own video to enter Full Screen mode and use the best possible resolution.  [ESC will get you back to Rocket.Chat from full screen video]
+4. From the HD mode, click on your own video to enter Full Screen mode and use the best possible resolution.  [ESC will get you back to Rocket.Chat from full screen video]
 

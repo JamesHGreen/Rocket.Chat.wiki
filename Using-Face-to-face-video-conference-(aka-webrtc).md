@@ -4,7 +4,7 @@ A modern machine with camera and mic.  Expensive old Windows machines are not so
 
 The latest version of Chrome or Firefox.  Safari and IE may work one day in the future - but FaceTime (owned by Apple) and Skype (owned by Microsoft) are business reasons why that future may not be too soon.
 
-Many mobile phones and tablets will also work.
+Android mobile phones and tablets will also work.
 
 ### Test your machine for compatibility
 

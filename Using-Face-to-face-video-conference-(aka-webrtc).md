@@ -24,3 +24,9 @@ Use this [web based tester](https://test.webrtc.org/) to determine if your machi
 3. From the side-by-side mode, click on the video of the person you're calling to enter HD mode with his/her video in full definition.
 4. From the HD mode, click on your own video to enter Full Screen mode and use the best possible resolution.  [ESC will get you back to Rocket.Chat from full screen video]
 
+### Mobile Video Conferencing ?
+
+Glad you asked! The answer is *yes*! 
+
+* if you're on iPad or iPhone, you'll have to use Apple's FaceTime - sorry
+* code has been tested with Chrome browser running on Android tablets (and even phones) and it works quite well, especially in full screen mode with device in landscape orientation

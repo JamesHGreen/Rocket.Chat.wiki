@@ -8,7 +8,7 @@ Many mobile phones and tablets will also work.
 
 ### Test your machine for compatibility
 
-Use this [test to see if your device can do webrtc tool](https://test.webrtc.org/) to determine if your machine and browser combination is ready for video conference.  Everything should pass except for IPv6 support.
+Use this [online device compatibility verification tool](https://test.webrtc.org/) to determine if your machine and browser combination is ready for video conference.  Everything should pass except for IPv6 support.
 
 ### Step by step
 

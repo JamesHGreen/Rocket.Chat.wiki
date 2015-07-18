@@ -4,9 +4,9 @@ A modern machine with camera and mic.  Expensive old Windows machines are not so
 
 The latest version of Chrome or Firefox.  Safari and IE may work one day in the future - but FaceTime (owned by Apple) and Skype (owned by Microsoft) are business reasons why that future may not be too soon.
 
-Newer Android mobile phones and tablets will also work.
+Newer Android mobile phones and tablets (some less than US$50) will also work.
 
-### Test your machine for compatibility
+### Test your device/machine for compatibility
 
 Use this [online device compatibility verification tool](https://test.webrtc.org/) to determine if your machine and browser combination is ready for video conference.  Everything should pass except for IPv6 support.
 

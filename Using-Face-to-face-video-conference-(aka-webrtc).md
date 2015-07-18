@@ -37,6 +37,6 @@ Glad you asked! The answer is *yes* - as long as you have the bandwidth (WiFi or
 
 If it works for you only sometimes, and you know your PC/devices are capable, try this:
 
-* in the Rocket.Chat directory, with the server stopped, run `meteor remove webrtc`
-* then run `meteor install webrtc-ib`.   This replaces the standard driver with a 
+* in the Rocket.Chat directory, with the server stopped, run `meteor remove rocketchat:webrtc`
+* then run `meteor install rocketchat:webrtc-ib`.   This replaces the standard driver with a 
 slower but more stable one. 

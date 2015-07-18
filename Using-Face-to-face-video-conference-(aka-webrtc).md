@@ -31,7 +31,7 @@ Use this [online device compatibility verification tool](https://test.webrtc.org
 Glad you asked! The answer is *yes* - as long as you have the bandwidth (WiFi or LTE4G) and devices that support video conferencing. 
 
 * if you're on iPad or iPhone, you'll have to use Apple's FaceTime - sorry
-* code has been tested with Chrome browser running on Android tablets (and even phones) and it works quite well, especially in full screen mode with device in landscape orientation
+* code has been tested with Chrome browser running on Android tablets (and even phones) and they work quite well, especially in full screen mode with device in landscape orientation
 
 #### Stability issues
 

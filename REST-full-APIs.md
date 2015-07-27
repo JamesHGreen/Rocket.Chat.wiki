@@ -1,7 +1,27 @@
-### Adding REST-full API support
+## Adding REST-full API support
+
+REST-full APIs are ready for alpha testing!   Please help us test and extend this API.
+
+If you're a dev, extend it!  Contribute a PR!   The APIs should be easy to extend.  The current implementation is specifically selected to illustrate techniques to overcome common problems.
+
+If you're an end-user and not a dev or a tester, please make a donation to the project.
+
+## Obtaining the running Rocket.Chat version via REST-full API
 
 
-### Get all unread messages from a room via REST-ful API
+## Logon with REST-full API
+
+## Logoff with REST-full API
+
+
+All APIs below must be called with the credentials obtained from Logon.
+
+### Enter a room via REST-full API
+
+
+### Leaving a room via REST-full API
+
+### Get all unread messages in a room via REST-full API
 
      curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
           -H "X-User-Id: aobEdbYhXfu5hkeqG"

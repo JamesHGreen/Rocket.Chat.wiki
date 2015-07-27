@@ -2,12 +2,13 @@
 
 REST-full APIs are ready for alpha testing!   Please help us test and extend this API.
 
-If you're a dev, extend it!  Contribute a PR!   The APIs should be easy to extend.  The current implementation is specifically selected to illustrate techniques to overcome common problems.
+If you're a dev, add to it!   The APIs should be easy to extend.  The current implementation is specifically selected to illustrate techniques to overcome common problems.
 
 If you're an end-user and not a dev or a tester, please make a donation to the project.
 
 ## Obtaining the running Rocket.Chat version via REST-full API
 
+This is the only API you can call without logging in.  It is useful to ensure that you have activated REST-full API properly.
 
 ## Logon with REST-full API
 
@@ -53,4 +54,3 @@ All APIs below must be called with the credentials obtained from Logon.
       "status": "success"
     }
 
-What

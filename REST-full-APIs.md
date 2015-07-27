@@ -116,7 +116,7 @@ This is the only API you can call without logging in.  It is useful to ensure th
           {
             "_id": "apr5LTtj6ACYEFAJi",
             "rid": "x4pRahjs5oYcTYu7i",
-            "msg": "rocketchat kinda consumes my life...",
+            "msg": "We don't play games with your data.",
             "ts": "2015-07-27T15:25:43.549Z",
              "u": {
              "_id": "GaRouhq7BFWz2tSJd",

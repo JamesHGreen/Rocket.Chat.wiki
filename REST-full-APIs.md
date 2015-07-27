@@ -49,7 +49,8 @@ This is the only API you can call without logging in.  It is useful to ensure th
 ## Logoff with REST-full API
 
     curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" 
-      -H "X-User-Id: aobEdbYhXfu5hkeqG" http://localhost:3000/api/logout
+      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+      http://localhost:3000/api/logout
     
     {
        "status": "success",
@@ -61,7 +62,8 @@ This is the only API you can call without logging in.  It is useful to ensure th
 ### Get list of public rooms via REST-full API
 
     curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq" 
-      -H "X-User-Id: aobEdbYhXfu5hkeqG" http://localhost:3000/api/publicRooms
+      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+      http://localhost:3000/api/publicRooms
 
     {
       "status": "success",

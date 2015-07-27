@@ -13,7 +13,7 @@ If you're an end-user and not a dev or a tester, create an issue to request new 
 #### Very Important
 For security reasons, if you are deploying in production, make sure you have:
 
-* configured and only use REST-full API over HTTPS
+* configured and only call REST-full APIs over HTTPS
 * implement a timed authorization token expiry strategy
 
 ## Obtaining the running Rocket.Chat version via REST-full API

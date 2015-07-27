@@ -16,10 +16,22 @@ This is the only API you can call without logging in.  It is useful to ensure th
 
 ## Logon with REST-full API
 
+    curl http://localhost:3000/api/login/ 
+       -d "password=MySECRET&user=sing"
+    
+    {
+      "status": "success",
+      "data": {
+          "authToken": "9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq",
+          "userId": "aobEdbYhXfu5hkeqG"
+       }
+    }
+
+>   You will need the credentials for all the APIs below.
+
 ## Logoff with REST-full API
 
 
-All APIs below must be called with the credentials obtained from Logon.
 
 ### Enter a room via REST-full API
 

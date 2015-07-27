@@ -1,6 +1,6 @@
 ## Activiate REST-full API support
 
-REST-full APIs are ready for alpha testing!   Please help us test and extend this API.
+REST-full APIs are ready for testing!   Please help us test and extend this API.
 
 If you're a dev, add to it!   
 
@@ -9,8 +9,8 @@ The APIs should be easy to extend.  The current implementation is specifically c
 If you're an end-user and not a dev or a tester, [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new) to request new APIs -- and [make a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=49QX7TYCVZK8L) to the project.
 
 > All API calls are made using curl in this doc.  However, you are free to use 
-> Java / Python / PHP / Golang / Ruby / Swift / Objective-C or other programming 
-> languages in your integration client.
+> Java / Python / PHP / Golang / Ruby / Swift / Objective-C / Rust / Scala / C# or other 
+> programming languages for your integration client.
 
 #### Very Important
 For security reasons, if you are deploying in production, make sure you have:

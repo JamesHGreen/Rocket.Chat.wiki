@@ -58,11 +58,28 @@ This is the only API you can call without logging in.  It is useful to ensure th
        }
     }
 
+### Get list of public rooms via REST-full API
+
+    curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq" 
+      -H "X-User-Id: aobEdbYhXfu5hkeqG" http://localhost:3000/api/publicRooms
+
+    {
+      "status": "success",
+      "rooms": [
+        {
+          "_id": "GENERAL",
+          "usernames": [
+            "admin",
+            "sing"
+          ],
+         "ts": "2015-07-24T14:35:23.542Z",
+         "t": "c",
+         ...
 
 ### Enter a room via REST-full API
 
 
-### Leaving a room via REST-full API
+### Leave a room via REST-full API
 
 ### Get all unread messages in a room via REST-full API
 

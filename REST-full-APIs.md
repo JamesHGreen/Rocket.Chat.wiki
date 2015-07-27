@@ -14,6 +14,17 @@ If you're an end-user and not a dev or a tester, create an issue to request new 
 
 This is the only API you can call without logging in.  It is useful to ensure that you have activated REST-full API properly.
 
+    curl http://localhost:3000/api/version
+    
+    {
+       "status": "success",
+       "data": {
+          "api": "0.1",
+          "rocketchat": "0.5"
+       }
+    }
+
+
 ## Logon with REST-full API
 
     curl http://localhost:3000/api/login/ 

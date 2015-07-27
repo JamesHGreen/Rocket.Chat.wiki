@@ -10,6 +10,12 @@ If you're an end-user and not a dev or a tester, create an issue to request new 
 > Java / Python / PHP / Golang / Ruby / Swift / Objective-C or other programming 
 > languages in your integration client.
 
+#### Very Important
+For security reasons, if you are deploying in production, make sure you have:
+
+* configured and only use REST-full API over HTTPS
+* implement a timed authorization token expiry strategy
+
 ## Obtaining the running Rocket.Chat version via REST-full API
 
 This is the only API you can call without logging in.  It is useful to ensure that you have activated REST-full API properly.

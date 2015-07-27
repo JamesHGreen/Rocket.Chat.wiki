@@ -3,8 +3,11 @@
 
 ### Get all unread messages from a room from REST-ful API
 
-     curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" -H "X-User-Id: aobEdbYhXfu5hkeqG"
+     curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
+          -H "X-User-Id: aobEdbYhXfu5hkeqG"
        http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/messages -d "{}"
+     
+     
      {
         "status": "success",
         "messages": [

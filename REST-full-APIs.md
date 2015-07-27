@@ -31,6 +31,15 @@ This is the only API you can call without logging in.  It is useful to ensure th
 
 ## Logoff with REST-full API
 
+    curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" 
+      -H "X-User-Id: aobEdbYhXfu5hkeqG" http://localhost:3000/api/logout
+    
+    {
+       "status": "success",
+       "data": {
+         "message": "You've been logged out!"
+       }
+    }
 
 
 ### Enter a room via REST-full API

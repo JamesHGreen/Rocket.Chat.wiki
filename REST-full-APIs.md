@@ -1,7 +1,7 @@
 ### Adding REST-full API support
 
 
-### Get all unread messages from a room from REST-ful API
+### Get all unread messages from a room via REST-ful API
 
      curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
           -H "X-User-Id: aobEdbYhXfu5hkeqG"
@@ -20,7 +20,7 @@
              "_id": "GaRouhq7BFWz2tSJd",
              ... 
 
-### Sending a message from REST-full API
+### Sending a message via REST-full API
 
     curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9mR5mu2dWOQ5v" -H "Content-Type: application/json" 
       -X POST -H "X-User-Id: aobEdbYhXfu5hkeqG" http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/send 

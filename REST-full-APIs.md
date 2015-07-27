@@ -1,4 +1,4 @@
-## Adding REST-full API support
+## Activiate REST-full API support
 
 REST-full APIs are ready for alpha testing!   Please help us test and extend this API.
 

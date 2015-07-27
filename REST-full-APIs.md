@@ -24,7 +24,7 @@ This is the only API you can call without logging in.  It is useful to ensure th
     
     {
        "status": "success",
-       "data": {
+       "versions": {
           "api": "0.1",
           "rocketchat": "0.5"
        }
@@ -76,10 +76,28 @@ This is the only API you can call without logging in.  It is useful to ensure th
          "t": "c",
          ...
 
-### Enter a room via REST-full API
+### Join a room via REST-full API
 
+    curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
+      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+      http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/join 
+      -d "{}"
+     
+    {
+       "status": "success"
+    }
 
 ### Leave a room via REST-full API
+
+    curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
+      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+      http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/leave 
+      -d "{}"
+     
+     {
+       "status": "success"
+     }
+     
 
 ### Get all unread messages in a room via REST-full API
 

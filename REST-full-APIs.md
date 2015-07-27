@@ -7,8 +7,8 @@ If you're a dev, add to it!   The APIs should be easy to extend.  The current im
 If you're an end-user and not a dev or a tester, create an issue to request new APIs -- and make a donation to the project.
 
 > All API calls are made using curl in this doc.  However, you are free to use 
-> Java / Python / PHP / Golang / Ruby or other programming languages in your 
-> integration client.
+> Java / Python / PHP / Golang / Ruby / Swift / Objective-C or other programming 
+> languages in your integration client.
 
 ## Obtaining the running Rocket.Chat version via REST-full API
 

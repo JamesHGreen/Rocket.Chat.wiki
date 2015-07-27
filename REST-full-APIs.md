@@ -107,7 +107,7 @@ This is the only API you can call without logging in.  It is useful to ensure th
 
      curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
           -H "X-User-Id: aobEdbYhXfu5hkeqG"
-       http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/messages -d "{}"
+       http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/messages
      
      
      {

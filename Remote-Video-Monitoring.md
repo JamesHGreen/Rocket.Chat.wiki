@@ -14,9 +14,7 @@ Applications:
 
 #### What you need
 
-The monitoring PC does not need to have camera or mic.   
-
-However, it must be running a recent copy of Chrome or Firefox that supports webrtc.
+The monitoring PC does not need to have camera or mic.  However, it must be running a recent copy of Chrome or Firefox that supports webrtc.
 
 At each location:  a PC, Mac, Android tablet, embedded computer, or Chromebook running Rocket.Chat with a webrtc supported camera.
 

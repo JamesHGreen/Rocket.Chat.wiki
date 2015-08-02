@@ -67,7 +67,18 @@ _Note: Make sure the machine will not go into power-save or auto shutoff._
 
 From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `Monitor` button to view the location.   Like video chat, you can switch between up-and-down, side-by-side, full definition, and full screen HD mode once the monitoring starts.
 
+##### Early Access
 
+You are working with early access code.  While working, the code has bugs.  You find them, we fix them!   If you encounter any bugs, please [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new).
 
+##### Integration and customization
+
+Most frequently asked questions are:
+
+_I have this great app for Rocket.Chat remote monitoring, does the front-end have to look like a 'Chat'?_
+
+_Can I monitor multiple locations at the same time, and select any one for zoomed-in detailed inspection?_
+
+Answers to both questions are _YES_.   Contact any member of the Rocket.Chat team, or specialists in our community if you need professional help.
 
 

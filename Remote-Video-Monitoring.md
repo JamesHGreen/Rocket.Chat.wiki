@@ -49,7 +49,7 @@ Login as the monitoring user, and create a directed room to each of the location
 
 ##### Setting up locations
 
-At each location, on the machine with supported camera, logon as the location user and go to the directed room.
+At each location, on a machine with supported camera, logon as the location user and go to the directed room.
 
 Click on the top right arrow to open the flex window.   You will see THREE buttons:
 

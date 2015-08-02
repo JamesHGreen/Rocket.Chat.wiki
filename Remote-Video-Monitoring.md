@@ -26,6 +26,44 @@ This application really shows off the telecom lineage of webrtc -- Rocket.Chat a
 
 #### Getting started
 
+You should be relatively familiar with Rocket.Chat's video chat capabilities before attempting to try this feature. If it is new to you, [give it a try](https://github.com/RocketChat/Rocket.Chat/wiki/Using-Face-to-face-video-conference-%28aka-webrtc%29) first.
+
+
+##### Install in-band driver
+
+This feature is implemented within the webrtc in-band signaling driver.  
+
+The driver is not installed by default.  To install the driver, and the feature, you need to first remove the production webrtc driver:
+
+    meteor remove rocketchat:webrtc
+
+Then install the in-band driver:
+
+    meteor add rocketchat:webrtc-ib
+
+##### Create location 'users'
+
+Create a new user for each location being monitored, for example - living room, dining room, baby's crib, assembly line A, Queen Mary Hospital IC station 1, and so on.
+
+Login as the monitoring user, and create a directed room to each of the locations.
+
+#### Setting up locations
+
+At each location, on the monitoring hardware with camera, logon as the location user and go to the directed room.
+
+Click on the top right arrow to open the flex window.   You will see THREE buttons:
+
+# Video Chat
+# Monitor
+# Setup
+
+Click on the `Setup` button, this starts the video in the smaller window.  You are all set.  Make sure the machine will not go into power-save or auto shutoff.
+
+#### Remote Monitoring
+
+From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `Monitor` button to view the location.   
+
+
 
 
 

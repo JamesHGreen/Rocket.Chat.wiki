@@ -69,7 +69,7 @@ From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any
 
 ##### Early Access
 
-You are working with early access code.  While working, the code has bugs.  You find them, we fix them!   If you encounter any bugs, please [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new).
+You are working with _early access_ code.  While working, the code has bugs.  You find them, we fix them!   If you encounter any bugs, please [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new).
 
 ##### Integration and customization
 

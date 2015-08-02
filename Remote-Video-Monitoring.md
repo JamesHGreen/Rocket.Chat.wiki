@@ -47,7 +47,7 @@ Create a new user for each location being monitored, for example - living room, 
 
 Login as the monitoring user, and create a directed room to each of the locations.
 
-#### Setting up locations
+##### Setting up locations
 
 At each location, on the monitoring hardware with camera, logon as the location user and go to the directed room.
 
@@ -59,7 +59,7 @@ Click on the top right arrow to open the flex window.   You will see THREE butto
 
 Click on the `Setup` button, this starts the video in the smaller window.  You are all set.  Make sure the machine will not go into power-save or auto shutoff.
 
-#### Remote Monitoring
+##### Remote Monitoring
 
 From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `Monitor` button to view the location.   
 

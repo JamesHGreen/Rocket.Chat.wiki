@@ -75,7 +75,7 @@ You are working with early access code.  While working, the code has bugs.  You 
 
 Most frequently asked questions are:
 
-_I have this great app for Rocket.Chat remote monitoring, does the front-end have to look like a 'Chat'?_
+_I have this great app for Rocket.Chat remote monitoring, can I create a monitoring front-end that does not look like a 'Chat'?_
 
 _Can I monitor multiple locations at the same time, and select any one for zoomed-in detailed inspection?_
 

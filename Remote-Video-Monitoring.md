@@ -53,9 +53,9 @@ At each location, on the monitoring hardware with camera, logon as the location 
 
 Click on the top right arrow to open the flex window.   You will see THREE buttons:
 
-# Video Chat
-# Monitor
-# Setup
+1. Video Chat
+1. Monitor
+1. Setup
 
 Click on the `Setup` button, this starts the video in the smaller window.  You are all set.  Make sure the machine will not go into power-save or auto shutoff.
 

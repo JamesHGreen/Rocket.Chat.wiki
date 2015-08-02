@@ -49,7 +49,7 @@ Login as the monitoring user, and create a directed room to each of the location
 
 ##### Setting up locations
 
-At each location, on the monitoring hardware with camera, logon as the location user and go to the directed room.
+At each location, on the machine with supported camera, logon as the location user and go to the directed room.
 
 Click on the top right arrow to open the flex window.   You will see THREE buttons:
 
@@ -57,11 +57,15 @@ Click on the top right arrow to open the flex window.   You will see THREE butto
 1. Monitor
 1. Setup
 
-Click on the `Setup` button, this starts the video in the smaller window.  You are all set.  Make sure the machine will not go into power-save or auto shutoff.
+Click on the `Setup` button, this starts the video in the smaller window.  
+
+You are all set!  
+
+_Note: Make sure the machine will not go into power-save or auto shutoff._
 
 ##### Remote Monitoring
 
-From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `Monitor` button to view the location.   
+From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `Monitor` button to view the location.   Like video chat, you can switch between up-and-down, side-by-side, full definition, and full screen HD mode once the monitoring starts.
 
 
 

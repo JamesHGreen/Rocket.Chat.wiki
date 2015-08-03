@@ -53,11 +53,11 @@ At each location, on a machine with supported camera, logon as the location user
 
 Click on the top right arrow to open the flex window.   You will see THREE buttons:
 
-1. Video Chat
-1. Monitor
-1. Setup
+1. VIDEO CHAT
+1. REMOTE
+1. SETUP
 
-Click on the `Setup` button, this starts the video in the smaller window.  
+Click on the `SETUP` button, this starts the video in the smaller window.  
 
 You are all set!  
 
@@ -65,11 +65,11 @@ _Note: Make sure the machine will not go into power-save or auto shutoff._
 
 ##### Remote Monitoring
 
-From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `Monitor` button to view the location.   Like video chat, you can switch between up-and-down, side-by-side, full definition, and full screen HD mode once the monitoring starts.
+From your monitoring PC, logon to Rocket.Chat as the monitoring user.  Enter any of the 'locations' room and click the `REMOTE` button to view the location.   Like video chat, you can switch between up-and-down, side-by-side, full definition, and full screen HD mode once the monitoring starts.
 
 ##### Early Access
 
-You are working with _early access_ code.  While working, the code has bugs.  You find them, we fix them!   If you encounter any bugs, please [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new).
+You are working with _early access_ code.  The code is working, but it has bugs.  You find them, we fix them!   If you encounter any bugs, please [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new).
 
 ##### Integration and customization
 

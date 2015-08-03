@@ -79,6 +79,6 @@ _I have this great app for Rocket.Chat remote monitoring, can I create a monitor
 
 _Can I monitor multiple locations at the same time, and select any one for zoomed-in detailed inspection?_
 
-Answers to both questions are _YES_.   Contact any member of the Rocket.Chat team, or specialists in our community if you need professional help.
+The answer to both questions is _YES_.   Contact any member of the Rocket.Chat team, or specialists in our community if you need professional help.
 
 

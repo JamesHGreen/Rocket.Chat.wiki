@@ -57,7 +57,7 @@ Click on the top right arrow to open the flex window.   You will see THREE butto
 1. REMOTE
 1. SETUP
 
-Click on the `SETUP` button, this starts the video in the smaller window.  
+Click on the `SETUP` button. Your browser will ask for permission to share camera and mic, allow it. This starts live video in the smaller window.  
 
 You are all set!  
 

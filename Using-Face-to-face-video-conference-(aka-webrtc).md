@@ -14,7 +14,7 @@ Use this [online device compatibility verification tool](https://test.webrtc.org
 
 1. Get into a Rocket.Chat private room with the person you want to video conference with.
 2. Click on the top right corner "arrow tab" to open the flex tab.
-3. Click on the "Video" button.
+3. Click on the `VIDEO CHAT` button.
 4. When the share camera and mic popup appears, allow sharing.
    (at this time, the person you call will see an incoming call dialog and she/he must allow sharing of camera/mic)
 5. Your video conference session is now live!

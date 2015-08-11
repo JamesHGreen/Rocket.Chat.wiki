@@ -14,7 +14,7 @@ Make sure you have either the latest [Chrome](https://play.google.com/store/apps
 
 Please let us know if you're successful in installing and running Rocket.Chat.
 
-#### Download and install Rocket.Chat app
+### Download and install Rocket.Chat app
 
 1. touch this [Rocket.Chat beta invitation link](https://play.google.com/apps/testing/com.konecty.rocket.chat) 
 1. when prompted, open the link with either Chrome or Firefox, and logon (if required);  the user email should be the same as the one you initialized the device with

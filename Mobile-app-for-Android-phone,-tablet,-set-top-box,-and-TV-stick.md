@@ -16,7 +16,7 @@ Please let us know if you're successful in installing and running Rocket.Chat.
 
 #### Download and install Rocket.Chat app
 
-1. click on this [Rocket.Chat beta invitation link](https://play.google.com/apps/testing/com.konecty.rocket.chat)
+1. touch this [Rocket.Chat beta invitation link](https://play.google.com/apps/testing/com.konecty.rocket.chat) 
 1. when prompted, open the link with either Chrome or Firefox, and logon (if required);  the user email should be the same as the one you initialized the device with
 1. you should then see this Beta invitation
 
@@ -24,7 +24,7 @@ Please let us know if you're successful in installing and running Rocket.Chat.
 
 4)   Click on the `download it on Google Play` link, and open the link with Google play (if prompted)
 
-5)   Google play should now open at the Rocket.Chat app, allowing you to `INSTALL` it.
+5)   Google play should now open at the Rocket.Chat app ![Rocket logo](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/rocketlogo.png)  (from Konecty) allowing you to `INSTALL` it.
 
 ![Google play with Rocket.Chat](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/beta2.png)
 

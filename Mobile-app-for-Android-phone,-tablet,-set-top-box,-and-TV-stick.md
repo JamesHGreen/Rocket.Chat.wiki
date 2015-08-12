@@ -22,7 +22,7 @@ Please let us know if you're successful in installing and running Rocket.Chat.
 
 ![Beta invitation](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/beta1.png)
 
-4)   tuch on the `download it on Google Play` link, and open the link with Google play (if prompted)
+4)   touch on the `download it on Google Play` link, and open the link with Google play (if prompted)
 
 5)   Google Play should now open at the Rocket.Chat app ![Rocket logo](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/rocketlogo.png)  (from Konecty) allowing you to `INSTALL` it.
 

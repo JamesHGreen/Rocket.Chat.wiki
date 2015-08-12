@@ -12,7 +12,7 @@ Make sure you have either the latest [Chrome](https://play.google.com/store/apps
 
 #### If you are running earlier versions of Android
 
-Please let us know if you're successful in installing and running Rocket.Chat.
+Please [let us know](https://rocket.chat/home) if you're successful in installing and running Rocket.Chat.
 
 ### Download and install Rocket.Chat app
 

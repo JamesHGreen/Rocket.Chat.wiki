@@ -22,12 +22,12 @@ Please let us know if you're successful in installing and running Rocket.Chat.
 
 ![Beta invitation](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/beta1.png)
 
-4)   Click on the `download it on Google Play` link, and open the link with Google play (if prompted)
+4)   tuch on the `download it on Google Play` link, and open the link with Google play (if prompted)
 
-5)   Google play should now open at the Rocket.Chat app ![Rocket logo](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/rocketlogo.png)  (from Konecty) allowing you to `INSTALL` it.
+5)   Google Play should now open at the Rocket.Chat app ![Rocket logo](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/rocketlogo.png)  (from Konecty) allowing you to `INSTALL` it.
 
 ![Google play with Rocket.Chat](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/beta2.png)
 
 6)   That's it!   Thanks for helping to test.
 
-Start enjoying your mobile Rocket.Chat, and please [open an issue](https://github.com/RocketChat/Rocket.Chat/issues/new) if you find problems.
+Congratulations! Join the privileged first few in the world to enjoy mobile Rocket.Chat, and please [open an issue](https://github.com/RocketChat/Rocket.Chat/issues/new) if you find problems.

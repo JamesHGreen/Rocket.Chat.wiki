@@ -1,9 +1,14 @@
-##Prerequisites
+#Development Installation
+##Prerequisites:
+`Git`
+`Meteor`
+###Now just clone and start the app:
 
-Node.js (0.10.x)
+```git clone https://github.com/RocketChat/Rocket.Chat.git
+cd Rocket.Chat
+meteor```
+###or use docker:
 
-See the official Node.js installation documentation.
-
-MongoDB (2.0+)
-
-See the official MongoDB installation documentation.
+```git clone https://github.com/RocketChat/Rocket.Chat.git
+cd Rocket.Chat
+docker run -it -p 3000:3000 -v "$(pwd)":/app danieldent/meteor```

@@ -22,30 +22,31 @@ For security reasons, if you are deploying in production, make sure you have:
 
 This is the only API you can call without logging in.  It is useful to ensure that you have activated REST-full API properly.
 
-    curl http://localhost:3000/api/version
+````json
+curl http://localhost:3000/api/version
     
-    {
-       "status": "success",
-       "versions": {
-          "api": "0.1",
-          "rocketchat": "0.5"
-       }
-    }
-
+{
+   "status": "success",
+   "versions": {
+      "api": "0.1",
+      "rocketchat": "0.5"
+   }
+}
+````
 
 ## Logon with REST-full API
-
-    curl http://localhost:3000/api/login/ 
-       -d "password=MySECRET&user=sing"
+````json
+curl http://localhost:3000/api/login/ 
+   -d "password=MySECRET&user=sing"
     
-    {
-      "status": "success",
-      "data": {
-          "authToken": "9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq",
-          "userId": "aobEdbYhXfu5hkeqG"
-       }
-    }
-
+{
+  "status": "success",
+  "data": {
+      "authToken": "9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq",
+      "userId": "aobEdbYhXfu5hkeqG"
+   }
+}
+````
 >   You will need the credentials for all the APIs below.
 
 ## Logoff with REST-full API

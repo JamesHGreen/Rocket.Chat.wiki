@@ -9,9 +9,12 @@
 
 
 ### Mobile apps
-
 * [for iPhone and iPad](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-app-for-iPhones,-iPads,-iPod-Touch)
 * [for Android phone, tablet, or device](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
+
+### Video 
+* [Video chat](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
+* [Video monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 
 ### Development
 #### Data schema

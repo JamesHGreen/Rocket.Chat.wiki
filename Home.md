@@ -16,6 +16,13 @@
 * [Video chat](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 * [Video monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 
+### Deployment
+* [VPS on Linux](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
+* [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)
+* [Heroku](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Heroku)
+* [Nitrous.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Nitrous)
+* [sloppie.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
+
 ### Development
 #### Data schema
 * [Rocket.Chat's MongoDB data schema](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)

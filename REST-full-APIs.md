@@ -79,7 +79,7 @@ curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq"
       ],
      "ts": "2015-07-24T14:35:23.542Z",
      "t": "c",
-     ...
+      "other fields": "other fields ...."
 ````
 ### Join a room via REST-full API
 ````json
@@ -120,7 +120,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
         "ts": "2015-07-27T15:25:43.549Z",
          "u": {
            "_id": "GaRouhq7BFWz2tSJd",
-           ... 
+           "other fields": "other fields ...." 
 ````
 ### Sending a message via REST-full API
 ````json

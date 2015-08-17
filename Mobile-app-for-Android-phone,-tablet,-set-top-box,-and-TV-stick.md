@@ -16,7 +16,9 @@
 
 6)   That's it!   Thanks for helping to test.
 
-## (Second option) If you are running Android 5.x
+## Other options
+
+### If you are running Android 5.x
 
 Make sure you install the latest [Android System Webview](https://play.google.com/store/apps/details?id=com.google.android.webview&hl=en) ![Webview logo](https://raw.githubusercontent.com/Sing-Li/bbug/master/images/webviewlogo.png) (from Google) in Google play.
 

@@ -13,7 +13,11 @@
 * [for iPhone and iPad](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-app-for-iPhones,-iPads,-iPod-Touch)
 * [for Android phone, tablet, or device](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
 
-### API
+### Development
+#### Data schema
+* [Rocket.Chat's MongoDB data schema](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
+
+#### API
 
 * [REST API](https://github.com/RocketChat/Rocket.Chat/wiki/REST-full-APIs)
 * [Realtime streaming API](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)

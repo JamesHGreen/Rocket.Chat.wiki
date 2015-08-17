@@ -50,89 +50,88 @@ curl http://localhost:3000/api/login/
 >   You will need the credentials for all the APIs below.
 
 ## Logoff with REST-full API
-
-    curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" 
-      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
-      http://localhost:3000/api/logout
+````json
+curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" 
+  -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+  http://localhost:3000/api/logout
     
-    {
-       "status": "success",
-       "data": {
-         "message": "You've been logged out!"
-       }
-    }
-
+{
+   "status": "success",
+   "data": {
+     "message": "You've been logged out!"
+   }
+}
+````
 ### Get list of public rooms via REST-full API
+````json
+curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq" 
+  -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+  http://localhost:3000/api/publicRooms
 
-    curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq" 
-      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
-      http://localhost:3000/api/publicRooms
-
+{
+  "status": "success",
+  "rooms": [
     {
-      "status": "success",
-      "rooms": [
-        {
-          "_id": "GENERAL",
-          "usernames": [
-            "admin",
-            "sing"
-          ],
-         "ts": "2015-07-24T14:35:23.542Z",
-         "t": "c",
-         ...
-
+      "_id": "GENERAL",
+      "usernames": [
+        "admin",
+        "sing"
+      ],
+     "ts": "2015-07-24T14:35:23.542Z",
+     "t": "c",
+     ...
+````
 ### Join a room via REST-full API
-
-    curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
-      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
-      http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/join 
-      -d "{}"
+````json
+curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
+  -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+  http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/join 
+  -d "{}"
      
-    {
-       "status": "success"
-    }
-
+{
+   "status": "success"
+}
+````
 ### Leave a room via REST-full API
-
-    curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
-      -H "X-User-Id: aobEdbYhXfu5hkeqG" 
-      http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/leave 
-      -d "{}"
+````json
+curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
+  -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+  http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/leave 
+  -d "{}"
      
-     {
-       "status": "success"
-     }
-     
+ {
+   "status": "success"
+ }
+````     
 
 ### Get all unread messages in a room via REST-full API
-
-     curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
-          -H "X-User-Id: aobEdbYhXfu5hkeqG"
-       http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/messages
+````json
+ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
+      -H "X-User-Id: aobEdbYhXfu5hkeqG"
+   http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/messages     
      
-     
-     {
-        "status": "success",
-        "messages": [
-          {
-            "_id": "apr5LTtj6ACYEFAJi",
-            "rid": "x4pRahjs5oYcTYu7i",
-            "msg": "We don't play games with your data.",
-            "ts": "2015-07-27T15:25:43.549Z",
-             "u": {
-             "_id": "GaRouhq7BFWz2tSJd",
-             ... 
-
+ {
+    "status": "success",
+    "messages": [
+      {
+        "_id": "apr5LTtj6ACYEFAJi",
+        "rid": "x4pRahjs5oYcTYu7i",
+        "msg": "We don't play games with your data.",
+        "ts": "2015-07-27T15:25:43.549Z",
+         "u": {
+           "_id": "GaRouhq7BFWz2tSJd",
+           ... 
+````
 ### Sending a message via REST-full API
-
-    curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9mR5mu2dWOQ5v" 
-         -H "Content-Type: application/json" 
-         -X POST 
-         -H "X-User-Id: aobEdbYhXfu5hkeqG" 
-            http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/send 
-         -d "{ \"msg\" : \"OK\" }"
+````json
+curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9mR5mu2dWOQ5v" 
+     -H "Content-Type: application/json" 
+     -X POST 
+     -H "X-User-Id: aobEdbYhXfu5hkeqG" 
+        http://localhost:3000/api/rooms/x4pRahjs5oYcTYu7i/send 
+     -d "{ \"msg\" : \"OK\" }"
     
-    {
-      "status": "success"
-    }
-
+{
+  "status": "success"
+}
+````

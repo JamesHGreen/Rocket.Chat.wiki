@@ -1,7 +1,7 @@
 #Welcome to the Rocket.Chat wiki!
 
 ### Installation
-* [Quick start guide](https://github.com/RocketChat/Rocket.Chat/wiki/Installation)
+* [Quickstart guide](https://github.com/RocketChat/Rocket.Chat/wiki/Installation)
 
 ### Administration
 * [Add admin right](https://github.com/RocketChat/Rocket.Chat/wiki/Add-admin-rights)
@@ -9,8 +9,8 @@
 
 
 ### Mobile apps
-* [for iPhone and iPad](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-app-for-iPhones,-iPads,-iPod-Touch)
-* [for Android phone, tablet, or device](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
+* [iPhone and iPad](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-app-for-iPhones,-iPads,-iPod-Touch)
+* [Android phone, tablet, or device](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
 
 ### Video 
 * [Video chat](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)

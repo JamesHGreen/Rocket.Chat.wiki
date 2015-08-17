@@ -1,10 +1,12 @@
 #Welcome to the Rocket.Chat wiki!
 
-### [instalation](https://github.com/RocketChat/Rocket.Chat/wiki/Installation)
->Quick guide to deploy Rocket.Chat on your own server
+### Installation
+* [Quick start guide](https://github.com/RocketChat/Rocket.Chat/wiki/Installation)
 
-### [Get admin right](https://github.com/RocketChat/Rocket.Chat/wiki/Add-admin-rights)
->Guide to add admin rights
+### Administration
+* [Add admin right](https://github.com/RocketChat/Rocket.Chat/wiki/Add-admin-rights)
+* [LDAP](https://github.com/RocketChat/Rocket.Chat/wiki/LDAP-Authentication)
+
 
 ### Mobile apps
 

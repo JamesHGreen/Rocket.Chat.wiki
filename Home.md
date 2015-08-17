@@ -21,7 +21,7 @@
 * [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)
 * [Heroku](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Heroku)
 * [Nitrous.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Nitrous)
-* [sloppie.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
+* [sloppy.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
 
 ### Development
 #### Data schema

@@ -44,6 +44,7 @@ mkdir -p /var/log/rocket.chat
 # DEPLOY
 HOST=http://your_hostname.com
 MONGO_URL=mongodb://localhost:27017/rocketchat
+MONGO_OPLOG_URL=mongodb://localhost:27017/local
 ROOT_URL=http://localhost:3000
 PORT=3000
 
@@ -60,7 +61,7 @@ npm install
 
 cd ../..
 
-rm -f pm2.json
+rm -f pm2-rocket-chat.json
 echo '{'                                                     > pm2-rocket-chat.json
 echo '  "apps": [{'                                         >> pm2-rocket-chat.json
 echo '    "name": "rocket.chat",'                           >> pm2-rocket-chat.json

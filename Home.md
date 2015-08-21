@@ -13,7 +13,7 @@
 * [Android phone, tablet, or device](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
 
 ### Video 
-* [Video chat](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
+* [Video chat](https://github.com/RocketChat/Rocket.Chat/wiki/Using-Face-to-face-video-conference-(aka-webrtc))
 * [Video monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 
 ### Deployment

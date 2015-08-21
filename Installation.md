@@ -20,6 +20,7 @@ http://stackoverflow.com/questions/31737086/how-to-install-github-rocket-chat-fi
 
 
 ### Ubuntu Install Guide
+run as _root_:
 ```shell
 # SYSTEM CONFIGURATION
 apt-get update

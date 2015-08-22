@@ -1,4 +1,3 @@
-### Deploy Rocket.Chat without docker
 
 On a clean install of Ubuntu Linux, run this as root:
 

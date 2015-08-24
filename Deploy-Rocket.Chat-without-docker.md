@@ -40,7 +40,7 @@ The result should look like this
 ```
 {
 	"info2" : "no configuration explicitly specified -- making one",
-	"me" : "sonora.chat:27017",
+	"me" : "localhost:27017",
 	"info" : "Config now saved locally.  Should come online in about a minute.",
 	"ok" : 1
 }

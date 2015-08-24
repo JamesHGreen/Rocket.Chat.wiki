@@ -4,20 +4,25 @@ On a clean install of Ubuntu Linux, run this as root:
 ```shell
 # SYSTEM CONFIGURATION
 apt-get update
-apt-get install -y nodejs npm mongodb unzip
+apt-get install -y git nodejs npm mongodb unzip
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
 npm install nave -g
-npm install pm2 -g
 nave usemain 0.10.40
 
 curl https://install.meteor.com/ | sh
 
+npm install pm2 -g
 pm2 startup
 
-mkdir -p /var/www/
-mkdir -p /var/log/rocket.chat
+```
+
+Append `replSet=001-rs` into mongod.conf file
+
+```
+echo replSet=001-rs >> /etc/mongodb.conf
+service mongodb restart
 ```
 
 Then to deploy Rocket.Chat:
@@ -29,6 +34,8 @@ MONGO_OPLOG_URL=mongodb://localhost:27017/local
 ROOT_URL=http://localhost:3000
 PORT=3000
 
+mkdir -p /var/www/
+mkdir -p /var/log/rocket.chat
 cd /var/www/
 wget https://github.com/RocketChat/Rocket.Chat/archive/master.zip
 unzip master.zip

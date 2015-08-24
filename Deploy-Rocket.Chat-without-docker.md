@@ -96,3 +96,9 @@ echo '}'                                                    >> pm2-rocket-chat.j
 pm2 start pm2-rocket-chat.json
 pm2 save
 ```
+
+## 4. Register the Administrator user
+
+Open http://your_hostname.com in your browser and register.
+
+The first users to register will be promoted to administrator.

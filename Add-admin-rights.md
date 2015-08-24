@@ -7,7 +7,7 @@ After installing and running server run mongodb client:
 switch to meteor DB:
 ```use meteor```
 Find id of user that you need to be admin:
-```db.users.find({ name: 'admin' });```
+```db.users.find({ username: 'admin' });```
 
 and push update in db:
 ```db.users.update( { "_id" : "n9kTahy6nzWGG8dny" }, { $set: { "admin" : true } } )```

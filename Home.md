@@ -1,7 +1,7 @@
 #Welcome to the Rocket.Chat wiki!
 
 ### Installation
-* [Quickstart guide](https://github.com/RocketChat/Rocket.Chat/wiki/Installation)
+* [Quickstart guide](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
 
 ### Administration
 * [Add admin right](https://github.com/RocketChat/Rocket.Chat/wiki/Add-admin-rights)

@@ -29,5 +29,5 @@
 
 #### API
 
-* [REST API](https://github.com/RocketChat/Rocket.Chat/wiki/REST-full-APIs)
+* [REST API](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)
 * [Realtime streaming API](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)

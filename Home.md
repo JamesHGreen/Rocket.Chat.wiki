@@ -10,7 +10,7 @@
 
 ### Mobile apps
 * [iPhone and iPad](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-app-for-iPhones,-iPads,-iPod-Touch)
-* [Android phone, tablet, or device](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
+* [Android phone, tablet, or device](https://play.google.com/store/apps/details?id=com.konecty.rocket.chat)
 
 ### Video 
 * [Video chat](https://github.com/RocketChat/Rocket.Chat/wiki/Using-Face-to-face-video-conference-(aka-webrtc))

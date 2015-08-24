@@ -1,3 +1,4 @@
+## 1. Install Dependencies
 
 On a clean install of Ubuntu Linux, run this as root:
 
@@ -18,12 +19,38 @@ pm2 startup
 
 ```
 
+## 2. Setup MongoDB Replica Set
+
 Append `replSet=001-rs` into mongod.conf file
 
 ```
 echo replSet=001-rs >> /etc/mongodb.conf
 service mongodb restart
+mongo
 ```
+
+On the MongoDB shel
+
+```
+rs.initiate()
+```
+
+The result should look like this
+
+```
+{
+	"info2" : "no configuration explicitly specified -- making one",
+	"me" : "sonora.chat:27017",
+	"info" : "Config now saved locally.  Should come online in about a minute.",
+	"ok" : 1
+}
+```
+
+After a few seconds, your print should turn into `001-rs:PRIMARY> `
+
+Type `exit` to exit ;)
+
+## 3. Download Rocket.Chat
 
 Then to deploy Rocket.Chat:
 

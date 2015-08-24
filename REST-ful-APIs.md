@@ -1,10 +1,10 @@
-## Activiate REST-full API support
+## Rocket Chat REST API
 
-REST-full APIs are ready for testing!   Please help us test and extend this API.
+The Rocket Chat REST API allow you control and extend Rocket Chat.
 
-If you're a dev, add to it!   
+> **This API is on BETA, feel free to test, ask us questions and submit Pull Requests!**
 
-The APIs should be easy to extend.  The current implementation is specifically coded to illustrate techniques required to overcome common problems.
+Our RESTful APIs should be easy to extend, and the current implementation is specifically coded to illustrate techniques required to overcome common problems.
 
 If you're an end-user and not a dev or a tester, [create an issue](https://github.com/RocketChat/Rocket.Chat/issues/new) to request new APIs -- and [make a donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=49QX7TYCVZK8L) to the project.
 
@@ -15,12 +15,12 @@ If you're an end-user and not a dev or a tester, [create an issue](https://githu
 #### Very Important
 For security reasons, if you are deploying in production, make sure you have:
 
-* configured and only call REST-full APIs over HTTPS
+* configured and only call REST APIs over HTTPS
 * implement a timed authorization token expiry strategy
 
-## Obtaining the running Rocket.Chat version via REST-full API
+## Obtaining the running Rocket.Chat version via REST API
 
-This is the only API you can call without logging in.  It is useful to ensure that you have activated REST-full API properly.
+This is the only API you can call without logging in.  It is useful to ensure that you have activated REST API properly.
 
 ````json
 curl http://localhost:3000/api/version
@@ -34,7 +34,7 @@ curl http://localhost:3000/api/version
 }
 ````
 
-## Logon with REST-full API
+## Logon with REST API
 ````json
 curl http://localhost:3000/api/login/ 
    -d "password=MySECRET&user=sing"
@@ -49,7 +49,7 @@ curl http://localhost:3000/api/login/
 ````
 >   You will need the credentials for all the APIs below.
 
-## Logoff with REST-full API
+## Logoff with REST API
 ````json
 curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -62,7 +62,7 @@ curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq"
    }
 }
 ````
-### Get list of public rooms via REST-full API
+### Get list of public rooms via REST API
 ````json
 curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -81,7 +81,7 @@ curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq"
      "t": "c",
       "other fields": "other fields ...."
 ````
-### Join a room via REST-full API
+### Join a room via REST API
 ````json
 curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -92,7 +92,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
    "status": "success"
 }
 ````
-### Leave a room via REST-full API
+### Leave a room via REST API
 ````json
 curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -104,7 +104,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
  }
 ````     
 
-### Get all unread messages in a room via REST-full API
+### Get all unread messages in a room via REST API
 ````json
  curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
       -H "X-User-Id: aobEdbYhXfu5hkeqG"
@@ -122,7 +122,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
            "_id": "GaRouhq7BFWz2tSJd",
            "other fields": "other fields ...." 
 ````
-### Sending a message via REST-full API
+### Sending a message via REST API
 ````json
 curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9mR5mu2dWOQ5v" 
      -H "Content-Type: application/json" 

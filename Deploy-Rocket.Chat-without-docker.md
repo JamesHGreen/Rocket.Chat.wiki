@@ -7,7 +7,6 @@ apt-get update
 apt-get install -y nodejs npm mongodb unzip
 
 ln -s /usr/bin/nodejs /usr/bin/node
-ln -s /usr/bin/nodejs /usr/sbin/node
 
 npm install nave -g
 npm install pm2 -g

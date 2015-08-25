@@ -102,3 +102,27 @@ pm2 save
 Open http://your_hostname.com in your browser and register.
 
 The first users to register will be promoted to administrator.
+
+## 5. Update an existing installation with the latest code
+
+To update an already installed instance, do the follow:
+
+```shell
+HOST=http://your_hostname.com
+cd /var/www/
+
+rm -rf rocket.chat Rocket.Chat-master
+
+wget https://github.com/RocketChat/Rocket.Chat/archive/master.zip -O master.zip
+unzip master.zip
+
+mv Rocket.Chat-master rocket.chat
+
+cd ./rocket.chat
+meteor build --server "$HOST" --directory .
+
+cd ./bundle/programs/server
+npm install
+
+pm2 restart rocket.chat
+```

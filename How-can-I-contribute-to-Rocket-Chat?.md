@@ -6,7 +6,8 @@ We use github [issues](https://github.com/RocketChat/Rocket.Chat/issues) to cont
 
 If you see some issue you are willing to work on, just comment on it. We will add a [In Progress label](https://github.com/RocketChat/Rocket.Chat/labels/In%20Progress), and that's it!
 
+If this is the first Open-Source project you will contribute to, it'd be cool if you read GitHub's excellent guide ["Contributing to Open Source"](https://guides.github.com/activities/contributing-to-open-source/).
+
 ### But you don't necessarily have to write code to contribute
 
 We are always looking for help with creating or updating documentation (including this wiki), testing our apps (web, desktop and mobile) and reporting bugs. 
-

@@ -111,9 +111,13 @@
   "ts": new Date(1432937851208),           // Date             Message Creation Timestamp
   "rid": "25fkmHMDeFp57ZqYg",              // Random.id()      Room Id
   "msg": "Yeah, doesn't seem to like it",  // String           Message Body
-  "url": ["http://google.com/"],           // Array(String)    Message URLs
+  "url": [                                 // Array(String)    Message URLs
+    "http://google.com/"
+  ],
   "expireAt": new Date(1432937951208),     // Date             Message auto-delete trigger
-  "mentions": ["username1"],               // Array(String)    Mentioned Usernames
+  "mentions": [                            // Array(String)    Mentioned Usernames
+    "username1"
+  ],
   "u": {                                   // Object           User
     "_id": "CABrXSHpDqbZXGkYR",            // Random.id()      User Id
     "username": "john"                     // String           User Username
@@ -146,4 +150,3 @@
 ```
 
 #### Indexes
-

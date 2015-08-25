@@ -1,0 +1,12 @@
+First of all, thanks! It's really awesome that you're interested in contributing to Rocket Chat. :)
+
+### The obvious way is to contribute with Pull Requests
+
+We use github [issues](https://github.com/RocketChat/Rocket.Chat/issues) to control bug reports. We tend to keep it simple, using [labels](https://github.com/RocketChat/Rocket.Chat/labels) to organize what we're doing and [milestones](https://github.com/RocketChat/Rocket.Chat/milestones) to control priority.
+
+If you see some issue you are willing to work on, just comment on it. We will add a [In Progress label](https://github.com/RocketChat/Rocket.Chat/labels/In%20Progress), and that's it!
+
+### But you don't necessarily have to write code to contribute
+
+We are always looking for help with creating or updating documentation (including this wiki), testing our apps (web, desktop and mobile) and reporting bugs. 
+

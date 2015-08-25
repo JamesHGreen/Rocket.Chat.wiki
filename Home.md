@@ -24,10 +24,13 @@
 * [sloppy.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
 
 ### Development
+
+#### Contributing
+* https://github.com/RocketChat/Rocket.Chat/wiki/How-can-I-contribute-to-Rocket-Chat%3F
+
 #### Data schema
 * [Rocket.Chat's MongoDB data schema](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
 
 #### API
-
 * [REST API](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)
 * [Realtime streaming API](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)

@@ -5,7 +5,7 @@ On a clean install of Ubuntu Linux, run this as root:
 ```shell
 # SYSTEM CONFIGURATION
 apt-get update
-apt-get install -y git nodejs npm mongodb unzip
+apt-get install -y git nodejs npm mongodb unzip curl
 
 ln -s /usr/bin/nodejs /usr/bin/node
 

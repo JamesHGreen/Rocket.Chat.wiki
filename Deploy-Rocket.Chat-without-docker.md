@@ -5,7 +5,7 @@ On a clean install of Ubuntu Linux, run this as root:
 ```shell
 # SYSTEM CONFIGURATION
 apt-get update
-apt-get install -y git nodejs npm mongodb unzip curl
+apt-get install -y git nodejs npm mongodb curl
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
@@ -64,8 +64,8 @@ PORT=3000
 mkdir -p /var/www/
 mkdir -p /var/log/rocket.chat
 cd /var/www/
-wget https://github.com/RocketChat/Rocket.Chat/archive/master.zip
-unzip master.zip
+wget https://github.com/RocketChat/Rocket.Chat/archive/master.tar.gz
+tar -xvzf master.tar.gz
 mv Rocket.Chat-master rocket.chat
 
 cd ./rocket.chat
@@ -113,8 +113,8 @@ cd /var/www/
 
 rm -rf rocket.chat Rocket.Chat-master
 
-wget https://github.com/RocketChat/Rocket.Chat/archive/master.zip -O master.zip
-unzip master.zip
+wget https://github.com/RocketChat/Rocket.Chat/archive/master.tar.gz -O master.tar.gz
+tar -xvzf master.tar.gz
 
 mv Rocket.Chat-master rocket.chat
 

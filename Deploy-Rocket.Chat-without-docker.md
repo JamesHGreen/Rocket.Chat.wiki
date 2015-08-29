@@ -19,9 +19,17 @@ pm2 startup
 
 ```
 
+Change your hostnames to point at the internal network address
+```
+vim /etc/hosts
+change 192.168.0.144 rocketchat.home rocketchat
+to 127.0.0.1 rocketchat.home rocketchat
+```
+
 ## 2. Setup MongoDB Replica Set
 
 Append `replSet=001-rs` into mongod.conf file
+
 
 ```
 echo replSet=001-rs >> /etc/mongodb.conf

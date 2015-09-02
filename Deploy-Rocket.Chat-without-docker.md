@@ -37,7 +37,7 @@ service mongodb restart
 mongo
 ```
 
-On the MongoDB shel
+On the MongoDB shell
 
 ```
 rs.initiate()

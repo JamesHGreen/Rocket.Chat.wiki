@@ -1,13 +1,11 @@
 ## Configuring
 
-To configure LDAP authentication, edit /server/lib/ldap.coffee and change LDAP_DEFAULTS.url to the desired host.
+To configure LDAP authentication, go to /admin/LDAP, enable LDAP and add configurations to connect with your LDAP server.
 
 ## Logging in
 
-On client, just call Meteor.loginWithLDAP('username', 'password', { dn: 'your_custom_dn' });
+When you enable LDAP the login form will login users via LDAP instead the internal account system.
 
 ## Work in Progress
 
-We're still working on having an admin page '/settings' that would allow one to configure Rocket.Chat app definitions, such as LDAP host.
-
-We're also not experts on LDAP, so there might be lots of features we don't know about and we'd love to have your comments and feedback of what we can do to improve it.
+We're not experts on LDAP, so there might be lots of features we don't know about and we'd love to have your comments and feedback of what we can do to improve it.

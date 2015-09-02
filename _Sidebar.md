@@ -7,11 +7,6 @@
 - [Using Face to face video conference (aka webrtc)](https://github.com/RocketChat/Rocket.Chat/wiki/Using-Face-to-face-video-conference-(aka-webrtc))
 - [Remote Video Monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 
-### Developer Documentation
-- [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
-- [REST APIs](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)
-- [Real time messaging APIs](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
-
 ### Technical Guides 
 - [Deploy Rocket.Chat without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
 - [Deploy Rocket.Chat to Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Heroku)
@@ -24,3 +19,8 @@
 - [Heroku](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Heroku)
 - [Nitrous.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Nitrous)
 - [sloppy.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
+
+### Developer Documentation
+- [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
+- [REST APIs](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)
+- [Real time messaging APIs](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)

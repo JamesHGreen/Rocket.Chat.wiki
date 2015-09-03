@@ -6,6 +6,8 @@ If this is the first Open Source project you will contribute to, it'd be cool if
 
 We use github [issues](https://github.com/RocketChat/Rocket.Chat/issues) to control bug reports. We tend to keep it simple, using [labels](https://github.com/RocketChat/Rocket.Chat/labels) to organize what we're doing and [milestones](https://github.com/RocketChat/Rocket.Chat/milestones) to control priority.
 
+> Want a simple task to get you started? [We maintain a list of those](https://github.com/RocketChat/Rocket.Chat/labels/Good%20first%20task)!
+
 If you see some issue you are willing to work on, just comment on it. We will add a [In Progress label](https://github.com/RocketChat/Rocket.Chat/labels/In%20Progress), and that's it!
 
 ### But you don't necessarily have to write code to contribute

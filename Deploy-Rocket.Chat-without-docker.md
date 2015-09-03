@@ -19,9 +19,9 @@ pm2 startup
 
 ```
 
-Change your hostnames to point at the internal network address
+Change your hostnames to point at the internal network address using your editor of choice. In this case we'll use `nano`.
 ```
-vim /etc/hosts
+nano /etc/hosts
 change 192.168.0.144 rocketchat.home rocketchat
 to 127.0.0.1 rocketchat.home rocketchat
 ```

@@ -17,7 +17,7 @@ Again `cd` into the Rocket.Chat folder and
 ## Find the user you've created
 We want the user id that will receive admin rights:
 
-    meteor:PRIMARY> db.users.find({ username: 'rocket' });
+    db.users.find({ username: 'rocket' });
 
 This will print the object:
 
@@ -26,7 +26,7 @@ This will print the object:
 ```
 Using the ID we just found, let's grant this user admin rights:
 
-    meteor:PRIMARY> db.users.update( { "_id" : "wtZXffQZwvNXMzcTm" }, { $set: { "admin" : true } } )
+    db.users.update( { "_id" : "wtZXffQZwvNXMzcTm" }, { $set: { "admin" : true } } )
 
 ## Log out and Log into Rocket.Chat 
 

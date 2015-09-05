@@ -1,4 +1,4 @@
-This is a one-time process to grant Admin Rights to the first admin. After that, you can use the Administration page to grant and manage Admin Rights.
+This is a one-time process to grant Admin Rights to the first admin. After that, you can use the Administration page to grant and manage Admin Rights. (As of most recent versions, the first user who was(is) created will be made an Admin so this isn't required if you are running an up to date version.)
 
 ## Execute Rocket.Chat on a terminal
 

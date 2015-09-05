@@ -36,11 +36,14 @@ curl http://localhost:3000/api/version
 
 ## Logon with REST API
 * requires authentication: `no`
-* http method: `get`
+* http method: `post`
+* expected payload:
+ * `user`: the username to use authentication as
+ * `password`: the password for that user
 * Notes:
  * **You will need to provide the `authToken` and `userId` for any of the authenticated methods.**
 ````json
-curl http://localhost:3000/api/login/ 
+curl http://localhost:3000/api/login 
    -d "password=MySECRET&user=sing"
     
 {

@@ -1,4 +1,4 @@
-## Rocket Chat REST API
+# Rocket Chat REST API
 
 The Rocket Chat REST API allow you control and extend Rocket Chat.
 
@@ -35,6 +35,10 @@ curl http://localhost:3000/api/version
 ````
 
 ## Logon with REST API
+* requires authentication: `no`
+* http method: `get`
+* Notes:
+ * **You will need to provide the `authToken` and `userId` for any of the authenticated methods.**
 ````json
 curl http://localhost:3000/api/login/ 
    -d "password=MySECRET&user=sing"
@@ -47,7 +51,6 @@ curl http://localhost:3000/api/login/
    }
 }
 ````
->   You will need the credentials for all the APIs below.
 
 ## Logoff with REST API
 ````json
@@ -62,7 +65,7 @@ curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJF8V47U3QHXSq"
    }
 }
 ````
-### Get list of public rooms via REST API
+## Get list of public rooms via REST API
 ````json
 curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -81,7 +84,7 @@ curl -H "X-Auth-Token: 9HqLlyZOugoStsXCUfD_0YdwnNnunAJFV47U3QHXSq"
      "t": "c",
       "other fields": "other fields ...."
 ````
-### Join a room via REST API
+## Join a room via REST API
 ````json
 curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -92,7 +95,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
    "status": "success"
 }
 ````
-### Leave a room via REST API
+## Leave a room via REST API
 ````json
 curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v" 
   -H "X-User-Id: aobEdbYhXfu5hkeqG" 
@@ -104,7 +107,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
  }
 ````     
 
-### Get all unread messages in a room via REST API
+## Get all unread messages in a room via REST API
 ````json
  curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug5mu2dWOQ5v" 
       -H "X-User-Id: aobEdbYhXfu5hkeqG"
@@ -122,7 +125,7 @@ curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9m5mu2dWOQ5v"
            "_id": "GaRouhq7BFWz2tSJd",
            "other fields": "other fields ...." 
 ````
-### Sending a message via REST API
+## Sending a message via REST API
 ````json
 curl -H "X-Auth-Token: S5u0ZNNbc5W6Qqug90JdWRT2sxEWgz9mR5mu2dWOQ5v" 
      -H "Content-Type: application/json" 

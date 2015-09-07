@@ -136,3 +136,55 @@ npm install
 
 pm2 restart rocket.chat
 ```
+## 6. Running behind an Nginx SSL Reverse Proxy
+
+**Note:** You must use the outside https address for the value at ```ROOT_URL``` above.  This includes the "https://" and leave off the port number.  So instead of ```ROOT_URL=http://localhost:3000``` use something like ```https://your_hostname.com```
+
+Run this as root:
+
+```shell
+apt-get install nginx
+```
+
+Add your private key to ```/etc/nginx/certificate.key```
+
+Lock down permissions: ```chmod 400 /etc/nginx/certificate.key```
+
+Add your certificate to ```/etc/nginx/certificate.crt```
+
+Edit ```/etc/nginx/sites-enabled/default``` and be sure to use your actual hostname in lieu of the sample hostname below.
+
+```
+server  {
+
+    listen 443;
+    server_name your_hostname.com;
+
+    ssl_certificate           /etc/nginx/certificate.crt;
+    ssl_certificate_key       /etc/nginx/certificate.key;
+
+    ssl on;
+    ssl_session_cache  builtin:1000  shared:SSL:10m;
+    ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
+    ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
+    ssl_prefer_server_ciphers on;
+
+    access_log            /var/log/nginx/jenkins.access.log;
+
+    location / {
+
+      proxy_set_header        Host $host;
+      proxy_set_header        X-Real-IP $remote_addr;
+      proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header        X-Forwarded-Proto $scheme;
+
+      # Fix the “It appears that your reverse proxy set up is broken" error.
+      proxy_pass          http://localhost:3000;
+      proxy_read_timeout  90;
+
+      proxy_redirect      http://localhost:3000 https://<hostname>.catalyticds.com;
+    }
+  }
+```
+
+Restart Nginx: ```service nginx restart```

@@ -4,8 +4,10 @@ On a clean install of Ubuntu Linux, run this as root:
 
 ```shell
 # SYSTEM CONFIGURATION
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 apt-get update
-apt-get install -y git nodejs npm mongodb curl
+apt-get install -y git nodejs npm mongodb-org curl
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
@@ -28,11 +30,11 @@ to 127.0.0.1 rocketchat.home rocketchat
 
 ## 2. Setup MongoDB Replica Set
 
-Append `replSet=001-rs` into mongodb.conf file
+Append `replSet=001-rs` into mongod.conf file
 
 
 ```
-echo replSet=001-rs >> /etc/mongodb.conf
+echo replSet=001-rs >> /etc/mongod.conf
 service mongod restart
 mongo
 ```

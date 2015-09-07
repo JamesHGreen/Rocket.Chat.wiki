@@ -4,8 +4,10 @@ On a clean install of Ubuntu Linux, run this as root:
 
 ```shell
 # SYSTEM CONFIGURATION
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 apt-get update
-apt-get install -y git nodejs npm mongodb curl
+apt-get install -y git nodejs npm mongodb-org curl
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
@@ -32,8 +34,8 @@ Append `replSet=001-rs` into mongod.conf file
 
 
 ```
-echo replSet=001-rs >> /etc/mongodb.conf
-service mongodb restart
+echo replSet=001-rs >> /etc/mongod.conf
+service mongod restart
 mongo
 ```
 
@@ -63,10 +65,10 @@ Type `exit` to exit ;)
 Then to deploy Rocket.Chat:
 
 ```shell
-HOST=http://your_hostname.com
+HOST=http://rocketchat.catalyticds.com
 MONGO_URL=mongodb://localhost:27017/rocketchat
 MONGO_OPLOG_URL=mongodb://localhost:27017/local
-ROOT_URL=http://localhost:3000
+ROOT_URL=https://rocketchat.catalyticds.com
 PORT=3000
 
 mkdir -p /var/www/

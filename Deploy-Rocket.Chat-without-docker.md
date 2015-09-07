@@ -138,7 +138,7 @@ pm2 restart rocket.chat
 ```
 ## 6. Running behind an Nginx SSL Reverse Proxy
 
-**Note:** You must use the outside https address for the value at ```ROOT_URL``` above.  This includes the "https://" and leave off the port number.  So instead of ```ROOT_URL=http://localhost:3000``` use something like ```https://your_hostname.com```
+**Note:** You must use the outside https address for the value at ```ROOT_URL``` in [[Section 3|Deploy-Rocket.Chat-without-docker#3-download-rocketchat]] above.  This includes the "https://" and leave off the port number.  So instead of ```ROOT_URL=http://localhost:3000``` use something like ```https://your_hostname.com```
 
 Run this as root:
 

@@ -169,7 +169,7 @@ server  {
     ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
     ssl_prefer_server_ciphers on;
 
-    access_log            /var/log/nginx/jenkins.access.log;
+    access_log            /var/log/nginx/rocketchat.access.log;
 
     location / {
 

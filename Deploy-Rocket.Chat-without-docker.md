@@ -182,7 +182,7 @@ server  {
       proxy_pass          http://localhost:3000;
       proxy_read_timeout  90;
 
-      proxy_redirect      http://localhost:3000 https://<hostname>.catalyticds.com;
+      proxy_redirect      http://localhost:3000 https://<hostname>;
     }
   }
 ```

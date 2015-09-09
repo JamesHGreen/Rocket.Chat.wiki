@@ -152,39 +152,41 @@ Lock down permissions: ```chmod 400 /etc/nginx/certificate.key```
 
 Add your certificate to ```/etc/nginx/certificate.crt```
 
-Edit ```/etc/nginx/sites-enabled/default``` and be sure to use your actual hostname in lieu of the sample hostname below.
+Edit ```/etc/nginx/sites-enabled/default``` and be sure to use your actual hostname in lieu of the sample hostname "your_hostname.com" below.
 
 ```
-server  {
+# Upstreams
+upstream backend {
+    server 127.0.0.1:3000;
+}
 
+# HTTPS Server
+server {
     listen 443;
     server_name your_hostname.com;
 
-    ssl_certificate           /etc/nginx/certificate.crt;
-    ssl_certificate_key       /etc/nginx/certificate.key;
+    error_log /var/log/nginx/rocketchat.access.log;
 
     ssl on;
-    ssl_session_cache  builtin:1000  shared:SSL:10m;
-    ssl_protocols  TLSv1 TLSv1.1 TLSv1.2;
-    ssl_ciphers HIGH:!aNULL:!eNULL:!EXPORT:!CAMELLIA:!DES:!MD5:!PSK:!RC4;
-    ssl_prefer_server_ciphers on;
-
-    access_log            /var/log/nginx/rocketchat.access.log;
+    ssl_certificate /etc/nginx/certificate.crt;
+    ssl_certificate_key /etc/nginx/certificate.key;
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # don’t use SSLv3 ref: POODLE
 
     location / {
+        proxy_pass http://your_hostname.com:3000/;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $http_host;
 
-      proxy_set_header        Host $host;
-      proxy_set_header        X-Real-IP $remote_addr;
-      proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header        X-Forwarded-Proto $scheme;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forward-Proto http;
+        proxy_set_header X-Nginx-Proxy true;
 
-      # Fix the “It appears that your reverse proxy set up is broken" error.
-      proxy_pass          http://localhost:3000;
-      proxy_read_timeout  90;
-
-      proxy_redirect      http://localhost:3000 https://<hostname>;
+        proxy_redirect off;
     }
-  }
+}
 ```
 
 Restart Nginx: ```service nginx restart```

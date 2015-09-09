@@ -62,6 +62,8 @@ Type `exit` to exit ;)
 
 ## 3. Download Rocket.Chat
 
+**Note:** If running behind a reverse Nginx SSL proxy, see [[Section 6|Deploy-Rocket.Chat-without-docker#6-running-behind-an-nginx-ssl-reverse-proxy]] first for important information on setting the  ```ROOT_URL``` value below as it needs to be adjusted _before_ deployment.
+
 Then to deploy Rocket.Chat:
 
 ```shell

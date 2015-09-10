@@ -235,8 +235,8 @@ SSLCertificateChainFile /etc/ssl/certs/intermediate.ca.pem
 <Location />
         Order allow,deny
         Allow from all
-        ProxyPass http://chat.domain.comm/
-        ProxyPassReverse http://chat.domain.com/
+        ProxyPass http://localhost:3000/
+        ProxyPassReverse http://localhost:3000/
 </Location>
 
 </VirtualHost>

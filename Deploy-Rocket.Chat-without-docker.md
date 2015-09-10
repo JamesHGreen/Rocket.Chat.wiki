@@ -171,6 +171,8 @@ pm2 restart rocket.chat
 
 **Note:** You must use the outside https address for the value at ```ROOT_URL``` in [[Section 3|Deploy-Rocket.Chat-without-docker#3-download-rocketchat]] above.  This includes the "https://" and leave off the port number.  So instead of ```ROOT_URL=http://localhost:3000``` use something like ```https://your_hostname.com```
 
+##Note:** These instructions were written for Ubuntu.  For Amazon Linux, the conf file for the proxy goes in `/etc/nginx/conf.d` and needs to have a discrete name ending in `.conf` and nginx is installed using `yum -y install nginx`.
+
 Run this as root:
 
 ```shell

@@ -1,10 +1,12 @@
-This is a common request and we decided to isolate instructions on how to accomplish this. A more detailed document will follow when the development of our Native Apps is done.
+If you've downloaded our app on the App Store or Google Play, you noticed it only connects to [our demo server](http://demo.rocket.chat).
+
+In this document we explain how to connect it to your own server.
 
 ## Requirements 
 
 Since this app is built with Cordova, the same requirements apply:
 
-- Node.js
+- __Node.js__
 - __SDKs for each platform you wish to support__:
     - __Android__: Android SDK - NOTE This tool will not work unless you have the absolute latest updates for all Android SDK components. Also you will need the SDK's tools and platform-tools directories on your system path otherwise Android support will fail.
     - __amazon-fireos__: Amazon Fire OS SDK - NOTE This tool will not work unless you have Android SDK installed and paths are updated as mentioned above. In addition you need to install AmazonWebView SDK and copy awv_interface.jar on Mac/Linux system to ~/.cordova/lib/commonlibs folder or on Windows %USERPROFILE%/.cordova/lib/coomonlibs. If commonlibs folder does not exist then create one.
@@ -28,3 +30,13 @@ Clone the `Rocket.Chat.Cordova` repo:
 
     $ cordova build android
     $ cordova build ios
+
+## Publish to your devices
+
+Each platform has it's own steps, but you get the picture. The main objective here is to get the exported binaries to your test phone or to the Stores (if that's your thing). 
+
+## Run the app
+
+And you'll see an UI that allows you to connect to a custom server instance. 
+
+Have fun! ;)

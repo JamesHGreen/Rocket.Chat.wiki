@@ -1,5 +1,7 @@
 ## 1. Install Dependencies
 
+### Ubuntu
+
 On a clean install of Ubuntu Linux, run this as root:
 
 ```shell
@@ -20,6 +22,33 @@ npm install pm2 -g
 pm2 startup
 
 ```
+
+### Amazon Linux
+
+On a clean install of Amazon Linux, run this as root:
+
+```shell
+# SYSTEM CONFIGURATION
+echo '[mongodb-org-3.0]' > /etc/yum.repos.d/mongodb-org-3.0.repo
+echo 'name=MongoDB Repository' >> /etc/yum.repos.d/mongodb-org-3.0.repo
+echo 'baseurl=https://repo.mongodb.org/yum/amazon/2013.03/mongodb-org/3.0/x86_64/' >> /etc/yum.repos.d/mongodb-org-3.0.repo
+echo 'gpgcheck=0' >> /etc/yum.repos.d/mongodb-org-3.0.repo
+echo 'enabled=1' >> /etc/yum.repos.d/mongodb-org-3.0.repo
+
+yum clean all
+yum install -y nodejs npm git mongodb-org curl --enablerepo=epel
+
+npm install nave -g
+nave usemain 0.10.40
+
+curl https://install.meteor.com/ | sh
+
+npm install pm2 -g
+pm2 startup amazon
+
+```
+
+### Edit Hosts File
 
 Change your hostnames to point at the internal network address using your editor of choice. In this case we'll use `nano`.
 ```

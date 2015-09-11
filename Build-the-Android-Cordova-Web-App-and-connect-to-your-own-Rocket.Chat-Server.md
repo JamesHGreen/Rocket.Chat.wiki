@@ -1,0 +1,62 @@
+If you've downloaded our app on the App Store or Google Play, you noticed it only connects to [our demo server](http://demo.rocket.chat).
+
+In this document we explain how to connect it to your own server.
+
+## Requirements 
+
+Since this app is built with Cordova, the same requirements apply:
+
+- __Node.js__
+- __Android SDK__: 
+    - This tool will not work unless you have the absolute latest updates for all Android SDK components. 
+    - Also you will need the SDK's tools and platform-tools directories on your system path otherwise Android support will fail.
+
+## Install Cordova 
+
+    $ sudo npm install -g cordova
+    
+Additional information here: https://cordova.apache.org/docs/en/4.0.0/guide_cli_index.md.html
+    
+## Get the App
+
+Clone the `Rocket.Chat.Cordova` repo: 
+
+    $ git clone https://github.com/RocketChat/Rocket.Chat.Cordova
+    $ cd Rocket.Chat.Cordova
+
+## Build the Android App
+
+In theory this is as simple as: 
+
+    $ cordova build android
+
+But if you get some errors (which seems kinda normal), make sure you have installed the SDK or tools in the Requirements section. Even though meteor may install it's own version of the SDK or tools, you still need the standalone version installed and the environment variables set for the Cordova build to succeed. 
+
+__NOTE__: for android build, this Cordova build only supports android-22 target which is Android 5.1.1.  NO OTHER target is supported at this time.  Please make sure you have SDK Platform, SDK build tools for API 22 installed.
+
+If there are a lot of `cannot find module` build problems, try adding and removing the cordova android platform:
+
+    $ cordova platform remove android
+    $ cordova platform add android
+
+## Test the App on an Emulator or Device
+
+SDKs for mobile platforms often come bundled with emulators that execute a device image, so that you can launch the app from the home screen and see how it interacts with many platform features. This command rebuild the app and view it within android's emulator:
+
+    $ cordova emulate android
+    
+You may need to first associate a device with an emulator.
+
+## Publish to your devices
+
+Alternately, you can plug the handset into your computer and test the app directly:
+
+    $ cordova run android
+
+You would have to enable a USB debugging option on the device, and perhaps add a USB driver depending on your development environmnent.
+
+## Run the app
+
+And you'll see an UI that allows you to connect to a custom server instance. 
+
+Have fun! ;)

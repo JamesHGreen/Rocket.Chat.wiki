@@ -68,7 +68,7 @@ service mongod restart
 mongo
 ```
 
-Or (for Mongo 2.6 or later) using YAML syntax add this section:
+Or (for Mongo 2.6 or later) using YAML syntax add this section into mongod.conf:
 
 ```
 replication:

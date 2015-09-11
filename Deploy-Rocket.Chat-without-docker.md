@@ -59,13 +59,20 @@ to 127.0.0.1 rocketchat.home rocketchat
 
 ## 2. Setup MongoDB Replica Set
 
-Append `replSet=001-rs` into mongod.conf file
+Append `replSet=001-rs` into mongod.conf file (for Mongo 2.4 or earlier)
 
 
 ```
 echo replSet=001-rs >> /etc/mongod.conf
 service mongod restart
 mongo
+```
+
+Or (for Mongo 2.6 or later) using YAML syntax add this section:
+
+```
+replication:
+      replSetName:  "001-rs"
 ```
 
 On the MongoDB shell

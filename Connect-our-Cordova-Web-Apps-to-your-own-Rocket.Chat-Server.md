@@ -28,10 +28,16 @@ Clone the `Rocket.Chat.Cordova` repo:
 
 ## Build for your platform of choice
 
+
     $ cordova build android
     $ cordova build ios
 
 If you get errors building, make sure you have installed the SDK or tools in the Requirements section.   Even though meteor may install its own version of the SDK or tools, you need to install the standalone version and set the environment variables for the Cordova build to succeed. 
+
+For android, if you have a lot of 'cannot find module' build problems, try:
+
+    $ cordova platform remove android
+    $ cordova platform add android
 
 ## Publish to your devices
 

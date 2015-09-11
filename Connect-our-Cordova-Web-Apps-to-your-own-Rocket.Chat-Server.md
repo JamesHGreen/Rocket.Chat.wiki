@@ -31,6 +31,8 @@ Clone the `Rocket.Chat.Cordova` repo:
     $ cordova build android
     $ cordova build ios
 
+If you get errors building, make sure you have installed the SDK or tools in the Requirements section.   Even though meteor may install its own version of the SDK or tools, you need to install the standalone version and set the environment variables for the Cordova build to succeed. 
+
 ## Publish to your devices
 
 Each platform has it's own steps, but you get the picture. The main objective here is to get the exported binaries to your test phone or to the Stores (if that's your thing). 

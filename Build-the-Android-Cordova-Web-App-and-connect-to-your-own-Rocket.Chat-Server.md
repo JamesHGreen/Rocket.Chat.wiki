@@ -18,6 +18,7 @@ There are also disadvantages:
 * you MUST side-load the resulting app to your device (not through Google Play)
 * push notification is not supported
 * performance may not be up-to-par with the app store version - due to lack of initial local cache
+* oauth via Facebook, Twitter, Github, and so do not currently work because an external browser session is triggered (this will likely be fixed soon)
 
 #### Download and Run
 

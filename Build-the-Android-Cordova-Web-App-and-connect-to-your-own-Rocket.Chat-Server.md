@@ -3,11 +3,6 @@ If you've downloaded our android app on Google Play, you noticed it only connect
 
 In this document we explain how to build your own version that can connect to your own server.
 
-#### Download and Run
-
-If do not want to build your own, or learn about the technical details, just download this APK and install it on your Android device:
-
-**Download Link Coming Soon**
 
 #### Benefits
 
@@ -23,6 +18,13 @@ There are also disadvantages:
 * you MUST side-load the resulting app to your device (not through Google Play)
 * push notification is not supported
 * performance may not be up-to-par with the app store version - due to lack of initial local cache
+
+#### Download and Run
+
+If do not want to build your own, or learn about the technical details, just download this APK and install it on your Android device:
+
+**Download Link Coming Soon**
+
 
 #### How does it work?
 

@@ -14,7 +14,7 @@ This is NOT the official way to build android client for Rocket.Chat. See [offic
 
 There are also disadvantages:
 
-* you MUST side-load the resulting app to your device (not through app store)
+* you MUST side-load the resulting app to your device (not through Google Play)
 * push notification is not supported
 * performance may not be up-to-par with the app store version - due to lack of initial local cache
 

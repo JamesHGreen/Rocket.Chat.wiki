@@ -3,10 +3,14 @@ If you've downloaded our android app on Google Play, you noticed it only connect
 
 In this document we explain how to build your own version that can connect to your own server.
 
+#### Benefits
+
 This is NOT the official way to build android client for Rocket.Chat. See [official android build](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android). However, it does have the following benefits:
 
 * you can connect the app to your own server(s)
 * the app is compatible, today, with Androids version as old as 4.2
+
+#### Caveats
 
 There are also disadvantages:
 
@@ -14,7 +18,7 @@ There are also disadvantages:
 * push notification is not supported
 * performance may not be up-to-par with the app store version - due to lack of initial local cache
 
-How does it work?
+#### How does it work?
 
 This app is a shim.  It presents a screen to collect the URL of your choice, and then loads Rocket.Chat into a webview using that URL.  It can also save and manage a list of such server URLs.
 

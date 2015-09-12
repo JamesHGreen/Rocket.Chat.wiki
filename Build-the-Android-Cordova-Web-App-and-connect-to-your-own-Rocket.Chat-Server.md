@@ -24,11 +24,10 @@ There are also disadvantages:
 
 If do not want to build your own, or learn about the technical details, just download this APK and install it on your Android device:
 
-**Download Link Coming Soon**
+[Download and Install Now](https://rocket.chat/dist/android/rc.apk)
 
 You must first enable developer mode, and allow non-Google Play APK installation on your device.
 
-[Download and Install Now](https://rocket.chat/dist/android/rc.apk)
 
 #### How does it work?
 

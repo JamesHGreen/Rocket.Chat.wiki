@@ -1,6 +1,18 @@
 If you've downloaded our app on the App Store or Google Play, you noticed it only connects to [our demo server](http://demo.rocket.chat).
 
-In this document we explain how to connect it to your own server.
+In this document we explain how to build your own version that can connect to your own server.
+
+This is NOT the official way to build android client for Rocket.Chat. See [official android build](). However, it does have the following benefits:
+
+* you can connect the app to your own server(s)
+* the app is compatible, today, with Android version as old as 4.2
+
+There are also disadvantages:
+
+* you MUST side-load the resulting app to your device (not through app store)
+* push notification is not supported
+* performance may not be up-to-par with the app store version - due to lack of initial local cache
+
 
 ## Requirements 
 

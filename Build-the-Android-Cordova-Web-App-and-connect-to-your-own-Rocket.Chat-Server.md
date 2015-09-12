@@ -5,10 +5,10 @@ In this document we explain how to build your own version that can connect to yo
 
 #### Benefits
 
-This is NOT the official way to build android client for Rocket.Chat. See [official android build](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android). However, it does have the following benefits:
+This is NOT the official way to build Android client for Rocket.Chat. See [official android build](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android). However, it does have the following benefits:
 
 * you can connect the app to your own server(s)
-* the app is compatible, today, with Androids version as old as 4.2
+* the app is compatible, today, with Androids version as old as 4.0 - allowing [over 95% of all Android devices in circulation](https://developer.android.com/about/dashboards/index.html)  to run Rocket.Chat
 
 #### Caveats
 
@@ -22,7 +22,7 @@ There are also disadvantages:
 
 This app is a shim.  It presents a screen to collect the server URL of your choice, and then loads Rocket.Chat into a webview using that URL.  It can also save and manage a list of such server URLs.
 
-In addition, this app replaces your android device's webview with an up-to-date webview from the crosswalk-project.  This enables devices with old android versions, as far back as 4.2, to run Rocket.Chat.
+In addition, this app replaces your Android device's webview with an up-to-date webview from the crosswalk-project.  This enables devices with old Android versions, as far back as 4.0, to run Rocket.Chat.
  
 
 ## Requirements 

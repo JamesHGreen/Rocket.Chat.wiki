@@ -3,7 +3,7 @@ If you've downloaded our android app on Google Play, you noticed it only connect
 
 In this document we explain how to build your own version that can connect to your own server.
 
-This is NOT the official way to build android client for Rocket.Chat. See [official android build](). However, it does have the following benefits:
+This is NOT the official way to build android client for Rocket.Chat. See [official android build](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android). However, it does have the following benefits:
 
 * you can connect the app to your own server(s)
 * the app is compatible, today, with Android version as old as 4.2

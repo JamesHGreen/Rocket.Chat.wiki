@@ -1,5 +1,5 @@
 ## Background
-If you've downloaded our app on the App Store or Google Play, you noticed it only connects to [our demo server](http://demo.rocket.chat).
+If you've downloaded our android app on Google Play, you noticed it only connects to [our demo server](http://demo.rocket.chat).
 
 In this document we explain how to build your own version that can connect to your own server.
 

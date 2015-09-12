@@ -28,6 +28,9 @@ If do not want to build your own, or learn about the technical details, just dow
 
 You must first enable developer mode, and allow non-Google Play APK installation on your device.
 
+If you have the Google Play version installed already, you must uninstall it first.
+
+(please add instructions to change package id)
 
 #### How does it work?
 

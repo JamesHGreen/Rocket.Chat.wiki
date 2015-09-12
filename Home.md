@@ -12,6 +12,7 @@
 - [Deploy Rocket.Chat without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
 - [Deploy Rocket.Chat to Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Heroku)
 - [LDAP Authentication](https://github.com/RocketChat/Rocket.Chat/wiki/LDAP-Authentication)
+- [Setting up OAuth Providers]((https://github.com/RocketChat/Rocket.Chat/wiki/OAuth-Provider-Configuration)
 - [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 - [How to Build Rocket.Chat for Android](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android)
 - [Build the Android Cordova Web App and connect to your own Rocket.Chat Server](https://github.com/RocketChat/Rocket.Chat/wiki/Build-the-Android-Cordova-Web-App-and-connect-to-your-own-Rocket.Chat-Server)

@@ -3,6 +3,12 @@ If you've downloaded our android app on Google Play, you noticed it only connect
 
 In this document we explain how to build your own version that can connect to your own server.
 
+#### Download and Run
+
+If do not want to build your own, or learn about the technical details, just download this APK and install it on your Android device:
+
+**Download Link Coming Soon**
+
 #### Benefits
 
 This is NOT the official way to build Android client for Rocket.Chat. See [official android build](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android). However, it does have the following benefits:

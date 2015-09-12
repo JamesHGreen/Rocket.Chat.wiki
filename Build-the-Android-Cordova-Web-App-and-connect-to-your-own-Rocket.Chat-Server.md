@@ -22,7 +22,7 @@ There are also disadvantages:
 
 This app is a shim.  It presents a screen to collect the server URL of your choice, and then loads Rocket.Chat into a webview using that URL.  It can also save and manage a list of such server URLs.
 
-In addition, this app replaces your android device's webview with an up-to-date webview from the crosswalk-project.  This allows devices with old android versions, as far back as 4.2, to run Rocket.Chat.
+In addition, this app replaces your android device's webview with an up-to-date webview from the crosswalk-project.  This enables devices with old android versions, as far back as 4.2, to run Rocket.Chat.
  
 
 ## Requirements 

@@ -22,7 +22,7 @@ There are also disadvantages:
 
 #### Download and Run
 
-If do not want to build your own, or learn about the technical details, just download this APK and install it on your Android device:
+If you do not want to build your own, or learn about the technical details, just download this APK and install it on your Android device:
 
 [Download and Install Now](https://rocket.chat/dists/android/rc.apk)
 

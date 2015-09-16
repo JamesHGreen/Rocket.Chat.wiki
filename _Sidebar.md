@@ -17,7 +17,7 @@
 - [UBUNTU](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-to-UBUNTU)
 - [Other Linux distributions](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
 - [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)
-- [Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Heroku)
+- [Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-to-Heroku)
 - [Nitrous.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Nitrous)
 - [sloppy.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
 - [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)

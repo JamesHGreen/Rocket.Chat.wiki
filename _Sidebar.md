@@ -8,19 +8,20 @@
 - [Remote Video Monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 
 ### Technical Guides 
-- [Deploy Rocket.Chat without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
-- [Deploy Rocket.Chat to Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Heroku)
 - [LDAP Authentication](https://github.com/RocketChat/Rocket.Chat/wiki/LDAP-Authentication)
 - [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 - [How to Build Rocket.Chat for Android](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android)
 - [Build the Android Cordova Web App and connect to your own Rocket.Chat Server](https://github.com/RocketChat/Rocket.Chat/wiki/Build-the-Android-Cordova-Web-App-and-connect-to-your-own-Rocket.Chat-Server)
 
 ### Deployment
-- [VPS on Linux](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
+- [UBUNTU](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-to-UBUNTU)
+- [Other Linux distributions](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
 - [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)
-- [Heroku](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Heroku)
+- [Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Heroku)
 - [Nitrous.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Nitrous)
 - [sloppy.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)
+- [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)
+- [Deploy Rocket.Chat without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
 
 ### Developer Documentation
 - [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)

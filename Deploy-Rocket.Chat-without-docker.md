@@ -64,7 +64,7 @@ Append `replSet=001-rs` into mongodb.conf file (for Mongo 2.4 or earlier)
 
 ```
 echo replSet=001-rs >> /etc/mongodb.conf
-service mongod restart
+service mongodb restart
 mongo
 ```
 

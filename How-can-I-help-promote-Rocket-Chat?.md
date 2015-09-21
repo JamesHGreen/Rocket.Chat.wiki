@@ -13,11 +13,13 @@ Please follow us on as many social networks as you can:
 * Google+ - https://plus.google.com/+RocketChatApp
 * CrunchBase - https://www.crunchbase.com/organization/rocket-chat
 * Angel.co - https://angel.co/rocket-chat
+* LinkedIn - https://www.linkedin.com/company/rocket-chat
 
-## Vote for us 
+## Vote, recommend, favorite and star us
 
 And vote for us on all these various polls and contests:
 
+* GitHub - https://github.com/RocketChat/Rocket.Chat
 * ProductHunt - http://www.producthunt.com/tech/rocket-chat
 * Bitnami - https://bitnami.com/contest/applications/13576/vote/now
 * Slant - http://www.slant.co/topics/3346/~what-are-the-best-on-site-alternatives-to-slack

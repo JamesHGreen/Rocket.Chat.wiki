@@ -11,6 +11,8 @@ Please follow us on as many social networks as you can:
 * Facebook - https://www.facebook.com/RocketChatApp
 * Twitter - https://twitter.com/RocketChatApp
 * Google+ - https://plus.google.com/+RocketChatApp
+* CrunchBase - https://www.crunchbase.com/organization/rocket-chat
+* Angel.co - https://angel.co/rocket-chat
 
 ## Vote for us 
 

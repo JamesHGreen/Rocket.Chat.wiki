@@ -1,6 +1,6 @@
 # Help promote Rocket.Chat
 
-If you are not a developers (or even if you are), you can still contribute to the project, a lot, by helping us to promote it. As we are an free open source project, the community is our most important asset, so here are some ways that you can help the project continue to grow.
+If you are not a developers (or even if you are), you can still contribute to the project, a lot, by helping us to promote it. As we are a free open source project, the community is our most important asset, so here are some ways that you can help the project continue to grow.
 
 **Please use this as a to-do list, as they are important** 😉
 
@@ -14,9 +14,8 @@ Please follow us on as many social networks as you can:
 
 ## Vote for us 
 
-And vote for us on all these various pulls and contests:
+And vote for us on all these various polls and contests:
 
-* 
 * ProductHunt - http://www.producthunt.com/tech/rocket-chat
 * Bitnami - https://bitnami.com/contest/applications/13576/vote/now
 * Slant - http://www.slant.co/topics/3346/~what-are-the-best-on-site-alternatives-to-slack
@@ -27,7 +26,7 @@ And vote for us on all these various pulls and contests:
 
 ## Blog about us
 
-Here as some nice blog post about our project for you to get some inspiration:
+Here are some nice blog posts about our project for you to get some inspiration:
 
 * http://www.thehacktoday.com/how-to-install-rocket-chat-make-your-own-chatting-website
 * https://sameroom.io/blog/self-hosted-team-chat-options-and-alternatives

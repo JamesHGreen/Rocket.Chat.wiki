@@ -24,3 +24,11 @@ Please provide as many relevant details as you can. In particular:
 - What versions of software are involved
 - What steps someone can follow to go from an initial installation of that software to a point where they see the vulnerability
 - Any patches or steps to mitigate the problem
+
+## WhiteHat Hall-of-Fame
+
+Rocket.Chat is very grateful for the following people who have responsibly disclosed vulnerabilities to us:
+
+- [Matt Austin](http://m-austin.com)
+
+Thank you all very much!

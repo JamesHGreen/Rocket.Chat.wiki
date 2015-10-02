@@ -13,7 +13,7 @@ We follow responsible disclosure and will credit researchers when a security iss
 - You may not use automated tools in your research without our explicit consent. Use of automated tools may result in investigative action or your IP(s) being blocked.
 - You make a good faith effort to avoid privacy violations, destruction of data and interruption or degradation of our service during your research.
 - You give us reasonable time to respond to your report and carry out remediation.
-- We credit the first researcher to report an issue. Additionally, we reserve the right to only acknowledge researchers who discover issues in Rocket.Chat products or hosted services, if we determine the issue to be of a high or critical severity, or if there has been continued research or contributions made by the reporter.
+- We credit the first researcher to report an issue. Additionally, we reserve the right to only acknowledge researchers who discover issues in Rocket.Chat projects or related services, if we determine the issue to be of a high or critical severity, or if there has been continued research or contributions made by the reporter.
 - We will credit you with your name and a "no-follow" link to the address of your choosing (e.g. Twitter or personal website).
 - We will not bring any lawsuit or begin law enforcement investigation into you if you follow these parameters.
 

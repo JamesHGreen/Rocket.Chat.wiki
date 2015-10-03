@@ -50,11 +50,11 @@ pm2 startup amazon
 
 ### Edit Hosts File
 
-Change your hostnames to point at the internal network address using your editor of choice. In this case we'll use `nano`.
+Change your hostnames to point at the internal network address using your editor of choice. In this case we'll use `nano`. **Beware** if you are using a different IP than 127.0.0.1 you have to adjust the ``bind_ip`` value in the mongodb configuration as well.
 ```
 nano /etc/hosts
-change 192.168.0.144 rocketchat.home rocketchat
-to 127.0.0.1 rocketchat.home rocketchat
+change 192.168.0.144 your_hostname.com hostname
+to 127.0.0.1 your_hostname.com hostname
 ```
 
 ## 2. Setup MongoDB Replica Set

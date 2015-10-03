@@ -59,7 +59,7 @@ to 127.0.0.1 rocketchat.home rocketchat
 
 ## 2. Setup MongoDB Replica Set
 
-Append `replSet=001-rs` into mongodb.conf file (for Mongo 2.4 or earlier)
+Append `replSet=001-rs` into mongod.conf file (for Mongo 2.4 or earlier)
 
 ```
 echo replSet=001-rs >> /etc/mongodb.conf
@@ -102,10 +102,10 @@ Type `exit` to exit ;)
 Then to deploy Rocket.Chat:
 
 ```shell
-HOST=http://your_hostname.com
+HOST=your_hostname.com
 MONGO_URL=mongodb://localhost:27017/rocketchat
 MONGO_OPLOG_URL=mongodb://localhost:27017/local
-ROOT_URL=http://localhost:3000
+ROOT_URL=http://$HOST
 PORT=3000
 
 mkdir -p /var/www/
@@ -134,7 +134,7 @@ echo "    \"port\": \"$PORT\","                             >> pm2-rocket-chat.j
 echo '    "env": {'                                         >> pm2-rocket-chat.json
 echo "      \"MONGO_URL\": \"$MONGO_URL\","                 >> pm2-rocket-chat.json
 echo "      \"MONGO_OPLOG_URL\": \"$MONGO_OPLOG_URL\","     >> pm2-rocket-chat.json
-echo "      \"ROOT_URL\": \"$ROOT_URL\","                   >> pm2-rocket-chat.json
+echo "      \"ROOT_URL\": \"$ROOT_URL:$PORT\","             >> pm2-rocket-chat.json
 echo "      \"PORT\": \"$PORT\""                            >> pm2-rocket-chat.json
 echo '    }'                                                >> pm2-rocket-chat.json
 echo '  }]'                                                 >> pm2-rocket-chat.json
@@ -146,7 +146,7 @@ pm2 save
 
 ## 4. Register the Administrator user
 
-Open http://your_hostname.com in your browser and register.
+Open http://your_hostname.com:3000 in your browser and register.
 
 The first users to register will be promoted to administrator.
 

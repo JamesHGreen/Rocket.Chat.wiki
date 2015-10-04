@@ -2,6 +2,8 @@
 
 In order to build Rocket.Chat for Android, you must have docker installed on your Linux (or OS/X) system.
 
+You must have at least 4GB of RAM (16 GB recommended) and 10 GB of disk space available.
+
 Then:
 
 ```shell

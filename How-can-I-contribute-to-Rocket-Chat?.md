@@ -8,7 +8,7 @@ We use github [issues](https://github.com/RocketChat/Rocket.Chat/issues) to cont
 
 > Want a simple task to get you started? [We maintain a list of those](https://github.com/RocketChat/Rocket.Chat/labels/contrib%3A%20easy)!
 
-If you see some issue you are willing to work on, just comment on it. We will add a [In Progress label](https://github.com/RocketChat/Rocket.Chat/labels/In%20Progress), and that's it!
+If you see some issue you are willing to work on, just comment on it. We will add a [In Progress label](https://github.com/RocketChat/Rocket.Chat/labels/stat%3A%20in%20progress), and that's it!
 
 ### But you don't necessarily have to write code to contribute
 

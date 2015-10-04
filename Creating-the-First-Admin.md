@@ -30,6 +30,6 @@ Using the ID we just found, let's grant this user admin rights:
 
 ## Log out and Log into Rocket.Chat 
 
-Test if you're an admin by visiting `http://localhost:3000/settings`.
+Test if you're an admin by visiting `http://localhost:3000/admin`.
 
 That's it.

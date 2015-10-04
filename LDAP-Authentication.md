@@ -42,6 +42,27 @@ For now (until we add more input fields to LDAP) set it like this: (This is base
 
 When you enable LDAP the login form will login users via LDAP instead the internal account system.
 
+### LDAPS - SSL Connection
+
+Use stunnel to create a secure connection to the LDAP server. Create a new configuration file /etc/stunnel/ldaps.conf with following content:
+```.ini
+options = NO_SSLv2
+
+[ldaps]
+client = yes
+accept = 389
+connect = your_ldap_server.com:636
+```
+To enable Stunnel automatic startup change the ``ENABLED`` variable in /etc/default/stunnel4 to ``1``:
+```.sh
+# Change to one to enable stunnel automatic startup
+ENABLED=1
+``` 
+
+Finally on the rocketchat server under /admin/LDAP set 
+* LDAP_Url = localhost
+* LDAP_Port = 389
+
 ## Work in Progress
 
 We're not experts on LDAP, so there might be lots of features we don't know about and we'd love to have your comments and feedback of what we can do to improve it.

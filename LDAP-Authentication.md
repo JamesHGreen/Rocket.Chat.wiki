@@ -20,6 +20,9 @@ For now (until we add more input fields to LDAP) set it like this: (This is base
 * LDAP_Bind_Search = 
 {"filter": "(&(objectCategory=person)(objectclass=user)(memberOf=CN=ROCKET_ACCESS,CN=Users,DC=domain,DC=com)(sAMAccountName=#{username}))", "scope": "sub", "userDN": "rocket.service@domain.com", "password": "urpass"}
 
+If you need to auth users from subgroups in LDAP use this filter*:
+* LDAP_Bind_search = {"filter": "(&(objectCategory=person)(objectclass=user)(memberOf:1.2.840.113556.1.4.1941:=CN=ROCKET_ACCESS,CN=Users,DC=domain,DC=com)(sAMAccountName=#{username}))", "scope": "sub", "userDN": "rocket.service@domain.com", "password": "urpass"}
+
 ####Logon with email address:
 
 * LDAP_Enable = True 
@@ -66,3 +69,6 @@ Finally on the rocketchat server under /admin/LDAP set
 ## Work in Progress
 
 We're not experts on LDAP, so there might be lots of features we don't know about and we'd love to have your comments and feedback of what we can do to improve it.
+
+####MS LDAP Info
+https://msdn.microsoft.com/en-us/library/windows/desktop/aa746475(v=vs.85).aspx

@@ -16,7 +16,7 @@ Lock down permissions: ```chmod 400 /etc/nginx/certificate.key```
 
 Add your certificate to ```/etc/nginx/certificate.crt```
 
-Edit ```/etc/nginx/sites-enabled/default``` and be sure to use your actual hostname in lieu of the sample hostname "your_hostname.com" below.
+Edit ```/etc/nginx/sites-enabled/default``` or if you use nginx from docker ```/etc/nginx/conf.d/default.conf``` and be sure to use your actual hostname in lieu of the sample hostname "your_hostname.com" below.
 
 ```
 # Upstreams

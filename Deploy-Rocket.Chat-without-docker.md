@@ -74,7 +74,7 @@ replication:
       replSetName:  "001-rs"
 ```
 
-**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongod.conf file:
+**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongodb.conf file:
 
 ```
 echo replicaSet=001-rs >> /etc/mongodb.conf

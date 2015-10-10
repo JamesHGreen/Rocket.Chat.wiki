@@ -78,7 +78,7 @@ replication:
 
 ```
 echo replicaSet=001-rs >> /etc/mongodb.conf
-service mongodb restart
+service mongod restart
 mongo
 ```
 

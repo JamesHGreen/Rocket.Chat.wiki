@@ -51,11 +51,14 @@ pm2 startup amazon
 ### Edit Hosts File
 
 Change your hostnames to point at the internal network address using your editor of choice. In this case we'll use `nano`. **Beware** if you are using a different IP than 127.0.0.1 you have to adjust the ``bind_ip`` value in the mongodb configuration as well.
-```
-nano /etc/hosts
-change 192.168.0.144 your_hostname.com hostname
-to 127.0.0.1 your_hostname.com hostname
-```
+
+`nano /etc/hosts`, and change:
+`192.168.0.144 my_hostname.com my_hostname`
+to
+`127.0.0.1 my_hostname.com my_hostname`
+
+Set your hostname with hostnamectl:
+`hostnamectl set-hostname my_hostname`
 
 ## 2. Setup MongoDB Replica Set
 
@@ -77,10 +80,12 @@ replication:
 **Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongodb.conf file:
 
 ```
-echo replicaSet=001-rs >> /etc/mongodb.conf
+echo replSet=001-rs >> /etc/mongod.conf
 service mongod restart
 mongo
 ```
+
+If this last part fails you must ensure your hostname has been properly set!
 
 **All versions:** Once you've edited mongod.conf, On the MongoDB shell do:
 

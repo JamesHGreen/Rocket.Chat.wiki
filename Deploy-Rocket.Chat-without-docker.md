@@ -62,7 +62,7 @@ to 127.0.0.1 your_hostname.com hostname
 **Mongo 2.4 or earlier:** Append `replSet=001-rs` into mongod.conf file 
 
 ```
-echo replSet=001-rs >> /etc/mongodb.conf
+echo replSet=001-rs >> /etc/mongod.conf
 service mongodb restart
 mongo
 ```
@@ -74,10 +74,10 @@ replication:
       replSetName:  "001-rs"
 ```
 
-**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongodb.conf file:
+**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongod.conf file:
 
 ```
-echo replicaSet=001-rs >> /etc/mongodb.conf
+echo replicaSet=001-rs >> /etc/mongod.conf
 service mongod restart
 mongo
 ```

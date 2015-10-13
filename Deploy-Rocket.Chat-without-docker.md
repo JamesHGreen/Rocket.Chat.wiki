@@ -62,6 +62,8 @@ Set your hostname with hostnamectl:
 
 ## 2. Setup MongoDB Replica Set
 
+Be careful and pay attention to the distinction between mongodb.conf and mongod.conf:
+
 **Mongo 2.4 or earlier:** Append `replSet=001-rs` into mongod.conf file 
 
 ```
@@ -77,7 +79,7 @@ replication:
       replSetName:  "001-rs"
 ```
 
-**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongodb.conf file:
+**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongod.conf file:
 
 ```
 echo replSet=001-rs >> /etc/mongod.conf

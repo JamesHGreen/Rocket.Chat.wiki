@@ -27,6 +27,7 @@ And vote for us on all these various polls and contests:
 * Reddit - https://redd.it/3hbdrc
 * StackExchange - http://softwarerecs.stackexchange.com/questions/18754/
 * DockerHub - https://hub.docker.com/_/rocket.chat/
+* AlternativeTo - https://alternativeto.net/software/rocket-chat/
 
 ## Blog about us
 

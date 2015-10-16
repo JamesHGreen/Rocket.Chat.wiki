@@ -30,3 +30,6 @@
 - [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
 - [REST APIs](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)
 - [Real time messaging APIs](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)
+
+### Support
+- [Release and version information](https://github.com/RocketChat/Rocket.Chat/wiki/Release-and-version-information)

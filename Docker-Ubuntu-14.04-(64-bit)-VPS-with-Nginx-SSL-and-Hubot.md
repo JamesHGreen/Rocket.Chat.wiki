@@ -306,7 +306,7 @@ Next, let's try opening the web browser and going to your new chat room. Provide
 Once you've successfully reached your chat room login page, you need to register your admin account. 
 By default, the first account to register on Rocket Chat becomes the admin, so if your chat room is public, do this immediately in order to prevent someone else from registering and becoming the administrator.  
   
-Great! I'm in, but the bot is nowhere to be seen! :(  
+_Great! I'm in, but the bot is nowhere to be seen!_   
   
 No worries! In order to get your bot up and running, we must register it…   
   
@@ -332,10 +332,10 @@ For basic command help, in the chat message box, type BOTNAME help (where BOTNAM
 ### 10. Trouble Shooting & FAQ  
   
 #### FAQ:  
-Q: It works! But how do I add more functionality to the bot?  
-A: You can add more scripts to the bot by adding them to the EXTERNAL_SCRIPTS definitions: nano /var/www/rocket.chat/docker-compose.yml  
+Q: _It works! But how do I add more functionality to the bot?_ 
+A: You can add more scripts to the bot by adding them to the EXTERNAL_SCRIPTS definitions: `nano /var/www/rocket.chat/docker-compose.yml`  
   
-Q: What else can the bot do?  
+Q: _What else can the bot do?_  
 A: Find out more about hubot scripts here: https://github.com/RocketChat/hubot-rocketchat and here:https://github.com/hubot-scripts  
   
 Some of the available scripts for example: hubot-help, hubot-isup, hubot-4chan, hubot-strawpoll, hubot-seen, hubot-weather, hubot-hackerman, hubot-links, hubot-greetings, hubot-tell, hubot-geo, hubot-decides, hubot-praise, hubot-hello-ninja, hubot-thank-you, hubot-cool-ascii-faces, hubot-insulter, hubot-reddit  

@@ -17,7 +17,7 @@
 - [Build the Android Cordova Web App and connect to your own Rocket.Chat Server](https://github.com/RocketChat/Rocket.Chat/wiki/Build-the-Android-Cordova-Web-App-and-connect-to-your-own-Rocket.Chat-Server)
 
 ### Deployment
-- [Docker Ubuntu 14.04 (64 bit) VPS with Nginx SSL and Hubot](https://github.com/RocketChat/Rocket.Chat/wiki/Docker-Ubuntu-14.04-%2864-bit%29-VPS-with-Nginx-SSL-and-Hubot)
+- [Docker Ubuntu 14.04 (64 bit) VPS with Nginx SSL and Hubot](https://github.com/RocketChat/Rocket.Chat/wiki/Docker-Ubuntu-14.04-%2864-bit%29-VPS-with-Nginx-SSL-and-Hubot) ![new](https://i.imageforge.us/64d0d68cf461f2c516b0b4b5ad03a2e1.gif)
 - [Deploy with docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-with-Docker)
 - [UBUNTU](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-to-UBUNTU)
 - [Other Linux distributions](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)

@@ -46,7 +46,7 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
 **Check the Firewall status:**  
 `ufw status`  
   
-![ufw status](https://i.imageforge.us/fd7844735e2885b5cbdcbc39c9950821.png)  
+[![ufw status](https://i.imageforge.us/fd7844735e2885b5cbdcbc39c9950821.png)](https://www.imageforge.us/image/60KDL)  
   
 **If you ever add or delete rules you should reload the firewall:**  
 `ufw reload`  

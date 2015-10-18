@@ -278,9 +278,9 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
   
   
 ### 8. Reboot and Status check
-We're ready to start the show! With luck, you should be able to reboot, and the chat system will come online by itself. The first time the system runs the docker-compose.yml files, it will have to download a bunch of docker image files. You won't see this occurring when you log back in. It's important to allow the downloads to complete without interruption.   
+We're ready to start the show! With luck, you should be able to reboot, and the chat system will come online by itself. The first time the system runs, it will have to download a bunch of docker image files. You won't see this occurring when you log back in. It's important to allow the downloads to complete without interruption.   
   
-After the downloadables are extracted, it's around 800 MB, so it may take it awhile. On a commercial server with a fast connection, this will typically take a few minutes.  
+After the downloadables are extracted, the total combined installation is around 800 MB, so this initial downloading may take it awhile. On a commercial server with a fast connection, this will typically take a few minutes.  
   
 **Restart the server:**  
 `reboot`  

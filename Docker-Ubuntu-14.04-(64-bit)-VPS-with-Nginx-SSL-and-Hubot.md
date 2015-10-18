@@ -334,7 +334,7 @@ For basic command help, in the chat message box, type BOTNAME help (where BOTNAM
 ### 10. Trouble Shooting & FAQ  
   
 #### FAQ:  
-Q: _It works! But how do I add more functionality to the bot?_ 
+Q: _It works! But how do I add more functionality to the bot?_  
 A: You can add more scripts to the bot by adding them to the EXTERNAL_SCRIPTS definitions: `nano /var/www/rocket.chat/docker-compose.yml`  
   
 Q: _What else can the bot do?_  

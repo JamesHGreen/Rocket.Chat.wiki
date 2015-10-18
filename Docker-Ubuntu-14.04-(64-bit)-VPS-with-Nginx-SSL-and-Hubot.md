@@ -15,10 +15,12 @@ For people new to docker here's a quick primer: Docker is a program to allow oth
 4. Editing the hosts file
 5. Installing Nginx SSL Reverse Proxy
 6. Creating docker-compose.yml
-6. Automatic start-up, and crash recovery
-7. Reboot & Status check
-8. Configuring Hubot, the chat robot
-9. FAQ & Troubleshooting 
+7. Automatic start-up, and crash recovery
+8. Reboot & Status check
+9. Registering & Configuring Hubot, the chat robot
+10. FAQ & Troubleshooting
+11. TODO
+12. Known Issues  
   
   
 ### Prerequisites:

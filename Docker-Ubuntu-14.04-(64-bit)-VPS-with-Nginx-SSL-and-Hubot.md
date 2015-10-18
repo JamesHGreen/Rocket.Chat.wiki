@@ -151,7 +151,7 @@ Next, from the example below, copy & paste the entire configuration. Right click
 ```   
 # Upstreams
 upstream backend {
-    server 127.0.0.1:80;
+    server 127.0.0.1:3000;
 }
 
     # HTTPS Server

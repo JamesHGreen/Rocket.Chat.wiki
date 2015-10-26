@@ -1,6 +1,6 @@
 # Users
 ## Installing
-Installing as a [hosted app](https://developer.mozilla.org/en-US/Marketplace/Options/Self_publishing#Self-publishing_Hosted_Apps) currently only works in developer mode. As soon as Issue [#1204](https://github.com/RocketChat/Rocket.Chat/issues/1204) is resolved, if will be far easier (see below).
+Installing as a [hosted app](https://developer.mozilla.org/en-US/Marketplace/Options/Self_publishing#Self-publishing_Hosted_Apps) currently only works in developer mode. As soon as Issue [#1204](https://github.com/RocketChat/Rocket.Chat/issues/1204) is resolved, it will be far easier (see below).
  1. Make sure you have ````adb```` (android debug bridge) installed on your PC
  2. Enable developer mode on the mobile device
  3. Start your Firefox browser on the PC and connect your device

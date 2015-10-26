@@ -6,6 +6,7 @@
 
 ### User Guides
 - [Mobile app for iPhones, iPads, iPod Touch](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-app-for-iPhones,-iPads,-iPod-Touch)
+- [Firefox OS native app](https://github.com/RocketChat/Rocket.Chat/wiki/Native-Firefox-OS-app-%28hosted-webapp%29)
 - [Using Face to face video conference (aka webrtc)](https://github.com/RocketChat/Rocket.Chat/wiki/Using-Face-to-face-video-conference-(aka-webrtc))
 - [Remote Video Monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 

@@ -72,7 +72,7 @@ Some VPS providers, such as OVH and others, provide pre-made images of Docker an
 **If you didn't use a pre-made Docker-OS, install Docker:**  
 https://docs.docker.com/linux/step_one/
   
-**Install Docker-Compose version 1.4.2 (64 bit) via cURL** (note: this is a one-line command, not two):  
+**Install Docker-Compose version 1.4.2 (64 bit) via cURL**  
 ```
 sudo curl -L https://github.com/docker/compose/releases/download/1.4.2/docker-compose-Linux-x86_64 > /usr/local/bin/docker-compose
 ```    

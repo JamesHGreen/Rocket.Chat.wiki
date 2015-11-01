@@ -31,37 +31,37 @@ This guide is written assuming that you're starting with a clean new installatio
 First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be installed by default in Ubuntu, but if it’s not, you can install the package using apt-get. **IMPORTANT:** We're going to add a firewall rule to permit your SSH connection on port 22/tcp. That is the default SSH port. If you have changed it to something else, you must modify the rule below to reflect your required port number. Failure to do so will break your SSH connection and lock you out of the server as soon as you enable the firewall! 
 
 **Confirm UFW is installed:**  
-`apt-get install ufw`  
+`sudo apt-get install ufw`  
   
 **Set the default access rules:**  
-`ufw default deny incoming`  
-`ufw default allow outgoing`  
+`sudo ufw default deny incoming`  
+`sudo ufw default allow outgoing`  
   
 **Set the service rules (SSH / HTTP / HTTPS):**  
-`ufw allow 22/tcp`  
-`ufw allow 3000/tcp`  
-`ufw allow 443/tcp`  
+`sudo ufw allow 22/tcp`  
+`sudo ufw allow 3000/tcp`  
+`sudo ufw allow 443/tcp`  
   
 **Enable the firewall:**  
-`ufw enable`  
+`sudo ufw enable`  
   
 **Check the Firewall status:**  
-`ufw status`  
+`sudo ufw status`  
   
 [![ufw status](https://i.imageforge.us/fd7844735e2885b5cbdcbc39c9950821.png)](https://www.imageforge.us/image/60KDL)  
   
 **If you ever add or delete rules you should reload the firewall:**  
-`ufw reload`  
+`sudo ufw reload`  
   
 **If you ever need to turn off the firewall:**  
-`ufw disable`  
+`sudo ufw disable`  
   
 ### 2. Securing the server: Fail2ban (optional, recommended)
 Fail2ban is an intrusion prevention software framework which protects computer servers from brute-force attacks.   
   
 **Install:**  
-`apt-get update`  
-`apt-get install fail2ban`  
+`sudo apt-get update`  
+`sudo apt-get install fail2ban`  
   
 Press **Y** when prompted to proceed with the install.  
   
@@ -73,15 +73,15 @@ Some VPS providers, such as OVH and others, provide pre-made images of Docker an
 https://docs.docker.com/linux/step_one/
   
 **Install Docker-Compose version 1.4.2 (64 bit) via cURL** (note: this is a one-line command, not two):  
-`curl -L https://github.com/docker/compose/releases/download/1.4.2/docker-compose-Linux-x86_64 > /usr/local/bin/docker-compose`  
+`sudo curl -L https://github.com/docker/compose/releases/download/1.4.2/docker-compose-Linux-x86_64 > /usr/local/bin/docker-compose`  
   
 We're using version 1.4.2 for this guide. If you wish to try a newer version, you will need to edit the cURL command to reflect the alternate version number.   
   
 **Set the executable permissions:**  
-`chmod +x /usr/local/bin/docker-compose`  
+`sudo chmod +x /usr/local/bin/docker-compose`  
   
 **Confirm docker-compose is properly installed:**  
-`docker-compose --version`  
+`sudo docker-compose --version`  
   
 [![docker-compose --version](https://i.imageforge.us/6e4edc088bb154065d8f11c584ccd108.png)](https://www.imageforge.us/image/60WFX)  
   
@@ -95,7 +95,7 @@ Our original hosts file looked like this:
 We need to change our publicly routed IP (165.114.165.21) to the local address. Your IP may be either public or private, and will be different than mine shown in the example. The important part is to change it from whatever it is, to the local address. Leave the line containing localhost undisturbed.  
   
 **Edit the hosts file:**  
-`nano /etc/hosts`  
+`sudo nano /etc/hosts`  
   
 [![/etc/hosts after](https://i.imageforge.us/07be886857616599fa0068a696f53fa4.png)](https://www.imageforge.us/image/60SxI)  
   
@@ -106,13 +106,13 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 NGINX (pronounced "Engine X") is a reverse proxy server that is installed in a server network. Typically, reverse proxies are used in front of web servers. In this case, we're installing nginx in front of the Rocket Chat docker instance. Nginx can act as SSL acceleration software and offload the web servers by caching static content, such as images, css, js, static html pages, and can optimize and compress the content to speed up the load time.  
   
 **First, we install Nginx:**  
-`apt-get install nginx`  
+`sudo apt-get install nginx`  
 
 #### 5a. Using a commercial SSL cert:  
 We'll install your commercial SSL cert by simply copy / pasting it into the appropriate files. If you haven't yet purchased one, you will first need to generate a CSR (Certificate Signing Request), which is outside the scope of this tutorial, however, any good SSL vendor will have detailed instructions on how to generate a CSR using openSSL. If you want to use a self-signed SSL cert instead, skip this part and continue at "Self-Signed SSL" below.  
   
 **Install the private key (created when you generated the CSR):**  
-`nano /etc/nginx/certificate.key`  
+`sudo nano /etc/nginx/certificate.key`  
   
 Open the private key and Copy the entire private key text-block from the file that was generated when you created the CSR. Right click on the terminal window and select paste to paste it into nano.
 
@@ -120,7 +120,7 @@ Open the private key and Copy the entire private key text-block from the file th
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename. 
 
 **Install the SSL certificate (note that this goes in certificate._crt_, not ._key_):**  
-`nano /etc/nginx/certificate.crt`  
+`sudo nano /etc/nginx/certificate.crt`  
 
 Open the SSL Certificate provided by the SSL vendor (should have a .crt extension) and copy the entire text-block. Right click on the terminal window and select paste to paste it into nano.
   
@@ -131,7 +131,7 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 If you bought an SSL cert and installed it via the steps above, skip this step. Warning: I tested this deployment use-case with a self-signed SSL for several weeks, and the results weren't pretty. The chat app performance was sluggish, things weren't working as expected, overall it was producing very undesirable results. As soon as I deployed a commercial SSL cert (in my case a wildcard SSL from comodo) the chat system performed much better, and several problems disappeared. Below, I will cover how to install a self-signed SSL cert, if you insist on that route.    
   
 **Create and install a self-signed SSL certificate:**  
-`openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/certificate.key -out /etc/nginx/certificate.crt`  
+`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/certificate.key -out /etc/nginx/certificate.crt`  
   
 **Follow the prompts.** Tip: It is very important that the Common Name be set appropriately. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
   
@@ -141,10 +141,10 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 **IMPORTANT:** Whether you bought an SSL cert, or created a self-signed one, we should lock down our private key. It's valuable, and should never be shared or disclosed with anyone. So, next lets...
 
 **Set permissions:**  
-`chmod 400 /etc/nginx/certificate.key`  
+`sudo chmod 400 /etc/nginx/certificate.key`  
   
 **Configure Nginx:**  
-`nano /etc/nginx/sites-enabled/default`  
+`sudo nano /etc/nginx/sites-enabled/default`  
   
 Delete the default config from this file first by selecting all, then delete (cut). Using nano, to select all text, place your cursor at the beginning of the text you want to select. Press **ALT-A** once, and then arrow down to move to the end of the text you want to select. Now press **CTRL-K** to delete / cut your selection.  
  
@@ -191,10 +191,10 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 [![nginx sites enabled example](https://i.imageforge.us/6d815fad20a0447e4e189ca6f00d5f29.png)](https://www.imageforge.us/image/60tNB)  
   
 **Restart nginx:**  
-`service nginx restart`  
+`sudo service nginx restart`  
   
 **Check for successful installation:**  
-`nginx -v`  
+`sudo nginx -v`  
   
 [![nginx version check](https://i.imageforge.us/1e7754b6c1fb32c92d07b2f424b3e658.png)](https://www.imageforge.us/image/60zcx)  
   
@@ -202,11 +202,11 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  
   
 **Create the directories:**  
-`mkdir /var/www`  
-`mkdir /var/www/rocket.chat`  	
+`sudo mkdir /var/www`  
+`sudo mkdir /var/www/rocket.chat`  	
   
 **Create the docker-compose.yml file:**  
-`nano /var/www/rocket.chat/docker-compose.yml`  
+`sudo nano /var/www/rocket.chat/docker-compose.yml`  
   
 Select the entire text-block from the example below, and copy it. Right click in the terminal and paste it into the blank file.  
       
@@ -255,7 +255,7 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 We want rocketchat and hubot to automatically come online after a server restart, or if something else causes the chat app to crash / exit. For these reasons we'll create an "upstart" script, telling it to launch our chat / bot apps once the docker main binary is finished loading. With the 'respawn' option, whenever the main script/exec exits, without the goal of the job having been changed to stop, the job will be started again. For all of the different upstart options available, see: http://upstart.ubuntu.com/cookbook/  
   
 **Create the upstart script:**  
-`nano /etc/init/rocketchat.conf`  
+`sudo nano /etc/init/rocketchat.conf`  
   
 Copy and paste the following example into the terminal window (nano):  
   
@@ -285,10 +285,10 @@ We're ready to start the show! With luck, you should be able to reboot, and the 
 After the downloadables are extracted, the total combined installation is around 800 MB, so this initial downloading may take it awhile. On a commercial server with a fast connection, this will typically take a few minutes.  
   
 **Restart the server:**  
-`reboot`  
+`sudo reboot`  
   
 **Reconnect via SSH, and do a systems check by viewing the docker containers:**  
-`docker ps -a`  
+`sudo docker ps -a`  
   
 [![docker ps -a](https://i.imageforge.us/c90bd55a7b357c20b18815a5560f43f3.png)](https://www.imageforge.us/image/60kNT)  
   
@@ -350,16 +350,16 @@ _I can't bring up my chat page in the browser using HTTPS!_
 If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 & 5 of this guide. Make sure you've correctly entered the data in the hosts file, as well as in the nginx sites-enabled default file.  
   
 **Check the hosts file:**   
-`nano /etc/hosts`  
+`sudo nano /etc/hosts`  
   
 **Check the nginx sites-enabled default file:**    
-`nano /etc/nginx/sites-enabled/default`  
+`sudo nano /etc/nginx/sites-enabled/default`  
   
 **Check to make sure the private key isn't empty, or malformed:**  
 `nano /etc/nginx/certificate.key`  
     
 **Check to make sure the SSL cert isn't empty, or malformed:**  
-`nano /etc/nginx/certificate.crt`  
+`sudo nano /etc/nginx/certificate.crt`  
 
 ### 11. TODO:  
 * Add section for updating & backing up  

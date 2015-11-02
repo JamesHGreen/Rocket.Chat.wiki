@@ -215,34 +215,34 @@ This is the directory where we'll create the docker-compose.yml file. The docker
 Select the entire text-block from the example below, and copy it. Right click in the terminal and paste it into the blank file.  
       
 ```
-    db:
-      image: mongo
-      volumes:
-        - ./data/runtime/db:/data/db
-        - ./data/dump:/dump
-      command: mongod --smallfiles
+db:
+  image: mongo
+  volumes:
+    - ./data/runtime/db:/data/db
+    - ./data/dump:/dump
+  command: mongod --smallfiles
 
-    rocketchat:
-      image: rocketchat/rocket.chat
-      environment:
-        - MONGO_URL=mongodb://db:27017/rocketchat
-        - ROOT_URL=https://chat.inumio.com
-      links:
-        - db:db
-      ports:
-        - 3000:3000
-    
-    hubot:
-      image: rocketchat/hubot-rocketchat
-      environment:
-        - ROCKETCHAT_URL=165.114.165.21:3000
-        - ROCKETCHAT_ROOM=GENERAL
-        - ROCKETCHAT_USER=Botname
-        - ROCKETCHAT_PASSWORD=BotPassw0rd
-        - BOT_NAME=Botname
-        - EXTERNAL_SCRIPTS=hubot-help,hubot-seen,hubot-links,hubot-greetings
-      links:
-        - rocketchat:rocketchat
+rocketchat:
+  image: rocketchat/rocket.chat
+  environment:
+    - MONGO_URL=mongodb://db:27017/rocketchat
+    - ROOT_URL=https://chat.inumio.com
+  links:
+    - db:db
+  ports:
+    - 3000:3000
+
+hubot:
+  image: rocketchat/hubot-rocketchat
+  environment:
+    - ROCKETCHAT_URL=165.114.165.21:3000
+    - ROCKETCHAT_ROOM=GENERAL
+    - ROCKETCHAT_USER=Botname
+    - ROCKETCHAT_PASSWORD=BotPassw0rd
+    - BOT_NAME=Botname
+    - EXTERNAL_SCRIPTS=hubot-help,hubot-seen,hubot-links,hubot-greetings
+  links:
+    - rocketchat:rocketchat
 ```  
   
 * Edit the ROOT_URL value to be your FQDN. 

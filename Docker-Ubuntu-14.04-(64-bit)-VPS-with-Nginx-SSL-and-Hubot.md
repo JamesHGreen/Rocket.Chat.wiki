@@ -365,6 +365,19 @@ If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 &
 **Check to make sure the SSL cert isn't empty, or malformed:**  
 `sudo nano /etc/nginx/certificate.crt`  
 
+**PROBLEM:**  
+I rebooted and waited forever for docker to download everything and start the chat room. NOTHING happened. It's like it didn't even try!  
+  
+**POSSIBLE SOLUTION:**  
+The entire show happens when the init script is called at boot. Commonly if the script tells docker-compose to spin up an instance, and that instance has errors in the docker-compose.yml file, it will fail. The yml file is picky about formatting! If you have too much indent before the entries: fail. Too few: fail. Accidentally sneeze and hit a key: fail.  
+  
+If you copy the example above exactly, (editing where it says, of course) it should work. The next place to check would be to see what the output is when you tell docker-compose to spin it up manually:  
+  
+`cd /var/www/rocket.chat`  
+`/usr/local/bin/docker-compose up`  
+  
+Check for errors. If you're in doubt, try editing the docker-compose.yml file again, checking for broken formatting, or illegal characters, etc. If docker-compose doesn't throw an error, and instead launches the job, then the problem is somewhere in your restart script. Go back and check it for errors.  
+  
 ### 11. TODO:  
 * Add section for updating & backing up  
   

@@ -135,8 +135,10 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 If you bought an SSL cert and installed it via the steps above, skip this step. Warning: I tested this deployment use-case with a self-signed SSL for several weeks, and the results weren't pretty. The chat app performance was sluggish, things weren't working as expected, overall it was producing very undesirable results. As soon as I deployed a commercial SSL cert (in my case a wildcard SSL from comodo) the chat system performed much better, and several problems disappeared. Below, I will cover how to install a self-signed SSL cert, if you insist on that route.    
   
 **Create and install a self-signed SSL certificate:**  
-`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/certificate.key -out /etc/nginx/certificate.crt`  
-  
+```  
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/certificate.key -out /etc/nginx/certificate.crt
+```  
+    
 **Follow the prompts.** Tip: It is very important that the Common Name be set appropriately. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
   
 **Save and Exit:**  

@@ -8,17 +8,17 @@ On a clean install of Ubuntu Linux, run this as root:
 # SYSTEM CONFIGURATION
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
-apt-get update
-apt-get install -y git nodejs npm mongodb-org curl
+sudo apt-get update
+sudo apt-get install -y git nodejs npm mongodb-org curl
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
-npm install nave -g
-nave usemain 0.10.40
+sudo npm install nave -g
+sudo nave usemain 0.10.40
 
 curl https://install.meteor.com/ | sh
 
-npm install pm2 -g
+sudo npm install pm2 -g
 pm2 startup
 
 ```
@@ -77,14 +77,6 @@ mongo
 ```
 replication:
       replSetName:  "001-rs"
-```
-
-**Mongo 3.0.6:** (Solution for [issue 1026](https://github.com/RocketChat/Rocket.Chat/issues/1026)) Append `replicaSet=001-rs` into mongod.conf file:
-
-```
-echo replSet=001-rs >> /etc/mongod.conf
-service mongod restart
-mongo
 ```
 
 If this last part fails you must ensure your hostname has been properly set!

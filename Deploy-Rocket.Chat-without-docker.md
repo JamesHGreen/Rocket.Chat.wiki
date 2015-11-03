@@ -2,30 +2,30 @@
 
 ### Ubuntu
 
-On a clean install of Ubuntu Linux, run this as root:
+On a clean install of Ubuntu Linux, **run this as root**:
 
 ```shell
 # SYSTEM CONFIGURATION
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
-echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
-sudo apt-get update
-sudo apt-get install -y git nodejs npm mongodb-org curl
+apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-3.0.list
+apt-get update
+apt-get install -y git nodejs npm mongodb-org curl
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
-sudo npm install nave -g
-sudo nave usemain 0.10.40
+npm install nave -g
+nave usemain 0.12.7
 
 curl https://install.meteor.com/ | sh
 
-sudo npm install pm2 -g
+npm install pm2 -g
 pm2 startup
 
 ```
 
 ### Amazon Linux
 
-On a clean install of Amazon Linux, run this as root:
+On a clean install of Amazon Linux, **run this as root**:
 
 ```shell
 # SYSTEM CONFIGURATION
@@ -39,7 +39,7 @@ yum clean all
 yum install -y nodejs npm git mongodb-org curl --enablerepo=epel
 
 npm install nave -g
-nave usemain 0.10.40
+nave usemain 0.12.7
 
 curl https://install.meteor.com/ | sh
 

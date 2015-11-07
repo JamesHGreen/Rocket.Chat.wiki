@@ -81,7 +81,13 @@ replication:
 
 If this last part fails you must ensure your hostname has been properly set!
 
-**All versions:** Once you've edited mongod.conf, On the MongoDB shell do:
+**All versions:** Once you've edited mongod.conf, fire up the mongoDB shell
+
+```
+mongo
+```
+
+and do:
 
 ```
 rs.initiate()
@@ -99,6 +105,9 @@ The result should look like this
 ```
 
 After a few seconds, your print should turn into `001-rs:PRIMARY> `
+
+note: If mongo fails to connect, restart the mongod service and check the logs 
+/var/log/mongodb/mongod.log.
 
 Type `exit` to exit ;)
 

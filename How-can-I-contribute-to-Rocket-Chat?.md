@@ -13,3 +13,5 @@ If you see some issue you are willing to work on, just comment on it. We will ad
 ### But you don't necessarily have to write code to contribute
 
 We are always looking for help with creating or updating documentation (including this wiki), testing our apps (web, desktop and mobile) and reporting bugs. 
+
+You can also place a bounty on an issue you care about: https://www.bountysource.com/teams/rocketchat

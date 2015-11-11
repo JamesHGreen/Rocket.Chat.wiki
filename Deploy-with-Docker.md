@@ -1,15 +1,25 @@
 Make sure you have docker and docker-compose installed and operational.
 
+Note: as stated by Docker, docker-compose is [not yet recommended for production use](https://docs.docker.com/compose/production/) at this time.
+
 Look for the `docker-compose.yml` file at the top level of the source directory.
 
 Open it with an editor and modify:
 
 *  `ROOT_URL` to match your domain name or IP address
 
-Run:
+Start the mongodb server by:
 
 ````
-docker-compose up
+docker-compose up -d db
 ````
 
-Optionally, if you want to save your messages and configuration information between runs, edit the file again to uncomment the volume mounts.   Make sure you have a `data` subdirectory to mount and store the data.
+Mongo supports 24 x 7 operations and live backup.  You should not need to restart it too frequently.  See  [mongodb documentations](https://docs.mongodb.org/manual/) for proper operation and management of a mongo server.
+
+Once you're sure that mongodb is up and running:
+
+````
+docker-compose up -d rocketchat
+````
+
+Optionally, if you want to manage your messages and configuration information, edit the file again to uncomment the volume mounts.   Make sure you have a `data` subdirectory to mount and store the data.

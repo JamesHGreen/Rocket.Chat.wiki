@@ -37,3 +37,7 @@ Here are some nice blog posts about our project for you to get some inspiration:
 * https://sameroom.io/blog/self-hosted-team-chat-options-and-alternatives
 * http://blog.geekgonecrazy.com/2015/09/19/osx-setup/#rocketchat
 * https://snowulf.com/2015/09/25/why-slack-when-you-can-rocket-chat/
+
+## Presentations
+
+http://slides.com/gabrielengel/meteordevshop#/

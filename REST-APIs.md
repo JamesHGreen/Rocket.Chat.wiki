@@ -20,6 +20,8 @@ For security reasons, if you are deploying in production, make sure you have:
 
 #### Adding permissions for the caller
 
+TBD
+
 ## Obtaining the running Rocket.Chat version via REST API
 
 This is the only API you can call without logging in.  It is useful to ensure that you have activated REST API properly.

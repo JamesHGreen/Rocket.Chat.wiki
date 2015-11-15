@@ -20,7 +20,33 @@ For security reasons, if you are deploying in production, make sure you have:
 
 #### Adding permissions for the caller
 
-TBD
+The bulk register user and bulk create channel methods require the logged in user to have the following permissions:
+* bulk/register - 'bulk-register-user'
+* bulk/createRoom - 'bulk-create-c'
+
+> By default, any user with the, "admin", role can execute the methods.
+
+Users are assigned roles, and roles are assigned permissions.  Thus, to execute the above method(s), a user must have a role that is assigned the required permission(s).  
+
+> Assigning permissions must be done via the MongoDB command line until the roles & permissions UI is built.
+
+To assign a role to a user, insert the role's name into the user's, "roles.__global_roles__", field in the users collection. 
+```
+# replace 'someuser' and 'therolename'
+db.users.update({username:'someuser'}, {$push: {'roles.__global_roles__' : 'therolename'}});
+```
+To assign a permission to a role, insert the role's name in the permission's, "roles", field in the rocketchat_permissions collection. 
+```
+# replace 'therolename' and 'bulk-create-c'
+db.rocketchat_permissions.update({_id:'bulk-create-c'}, {$push: {'roles' : 'therolename'}});
+```
+
+If you need to create a new role, insert it into the roles collection. 
+```
+# replace 'therolename'
+db.roles.insert({_id:'newroleid',name:'therolename'})
+```
+.  
 
 ## Obtaining the running Rocket.Chat version via REST API
 

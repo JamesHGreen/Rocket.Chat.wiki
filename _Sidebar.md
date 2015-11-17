@@ -20,6 +20,7 @@
 - [Aliyun](https://github.com/RocketChat/Deploy.to.Cloud/blob/master/Aliyun/README.md)
 - [Docker Ubuntu 14.04 (64 bit) VPS with Nginx SSL and Hubot](https://github.com/RocketChat/Rocket.Chat/wiki/Docker-Ubuntu-14.04-%2864-bit%29-VPS-with-Nginx-SSL-and-Hubot)
 - [Deploy with docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-with-Docker)
+- [FreeBSD](https://github.com/RocketChat/Rocket.Chat/wiki/FreeBSD)
 - [UBUNTU](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-to-UBUNTU)
 - [Other Linux distributions](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
 - [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)

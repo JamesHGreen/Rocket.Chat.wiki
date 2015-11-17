@@ -29,7 +29,7 @@ Please provide as many relevant details as you can. In particular:
 
 Rocket.Chat is very grateful for the following people who have responsibly disclosed vulnerabilities to us:
 
-- [Matt Austin](http://m-austin.com)
-- [Kamran Saifullah](https://pk.linkedin.com/in/kamransaifullah786), 11/2015.
+- [Matt Austin](http://m-austin.com), October/2015.
+- [Kamran Saifullah](https://pk.linkedin.com/in/kamransaifullah786), November/2015.
 
 Thank you all very much!

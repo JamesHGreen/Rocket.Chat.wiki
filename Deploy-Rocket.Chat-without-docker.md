@@ -36,10 +36,10 @@ echo 'gpgcheck=0' >> /etc/yum.repos.d/mongodb-org-3.0.repo
 echo 'enabled=1' >> /etc/yum.repos.d/mongodb-org-3.0.repo
 
 yum clean all
-yum install -y nodejs npm git mongodb-org curl --enablerepo=epel
+yum install -y nodejs npm git mongodb-org curl graphicsmagick --enablerepo=epel
 
 npm install nave -g
-nave usemain 0.12.7
+nave usemain 0.12
 
 curl https://install.meteor.com/ | sh
 

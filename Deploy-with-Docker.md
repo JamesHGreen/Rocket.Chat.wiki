@@ -2,7 +2,7 @@ Make sure you have docker and docker-compose installed and operational.
 
 Note: as stated by Docker, docker-compose is [not yet recommended for production use](https://docs.docker.com/compose/production/) at this time.
 
-Look for the `docker-compose.yml` file at the top level of the [Git repos](https://github.com/RocketChat/Rocket.Chat).  This is the ONLY file you will need from the repos.  You can create this file on your own machine by copy and pasting the content.
+Look for the `docker-compose.yml` file at the top level of the [Rocket.Chat Git repo](https://github.com/RocketChat/Rocket.Chat).  This is the ONLY file you will need from the repo.  You can create this file on your own machine by copy and pasting the content.
 
 Open it with an editor and modify:
 

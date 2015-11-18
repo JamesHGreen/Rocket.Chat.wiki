@@ -7,18 +7,19 @@ This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linu
 - `curl`
 - `nave`
 - `pm2`
+- `graphicsmagick`
 
 ```shell
 # SYSTEM CONFIGURATION
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 apt-get update
-apt-get install -y git nodejs npm mongodb-org curl
+apt-get install -y git nodejs npm mongodb-org curl graphicsmagick
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
 npm install nave -g
-nave usemain 0.10.40
+nave usemain 0.12
 
 curl https://install.meteor.com/ | sh
 

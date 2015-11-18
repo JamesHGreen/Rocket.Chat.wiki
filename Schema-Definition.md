@@ -7,7 +7,7 @@
   "ts": new Date(1432937851208),           // Date             Room Creation Timestamp
   "name": "general",                       // String           Room Name (t:d -> empty)
   "lm": new Date(1432937851208),           // Date             Last Message Timestamp
-  "msgs": 2345,                            // Ineger           Messages Counter
+  "msgs": 2345,                            // Integer          Messages Counter
   "cl": true,                              // Boolean          If users can leave room
   "usernames": [                           // Array(String)    Room Users
       "username1",                         // String           User Username

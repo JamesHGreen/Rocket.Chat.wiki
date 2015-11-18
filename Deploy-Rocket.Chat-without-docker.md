@@ -9,7 +9,7 @@ On a clean install of Ubuntu Linux, **run this as root**:
 apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 apt-get update
-apt-get install -y git nodejs npm mongodb-org curl
+apt-get install -y git nodejs npm mongodb-org curl graphicsmagick
 
 ln -s /usr/bin/nodejs /usr/bin/node
 

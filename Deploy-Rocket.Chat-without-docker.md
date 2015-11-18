@@ -14,7 +14,7 @@ apt-get install -y git nodejs npm mongodb-org curl graphicsmagick
 ln -s /usr/bin/nodejs /usr/bin/node
 
 npm install nave -g
-nave usemain 0.12.7
+nave usemain 0.12
 
 curl https://install.meteor.com/ | sh
 

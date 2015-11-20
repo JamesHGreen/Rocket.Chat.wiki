@@ -90,7 +90,7 @@ mongo
 and do:
 
 ```
-rs.initiate()
+rs.initiate({_id:"001-rs",members:[{_id:0,host:"localhost:27017"}]})
 ```
 
 The result should look like this

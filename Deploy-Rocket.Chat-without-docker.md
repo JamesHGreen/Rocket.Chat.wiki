@@ -97,9 +97,6 @@ The result should look like this
 
 ```
 {
-	"info2" : "no configuration explicitly specified -- making one",
-	"me" : "localhost:27017",
-	"info" : "Config now saved locally.  Should come online in about a minute.",
 	"ok" : 1
 }
 ```

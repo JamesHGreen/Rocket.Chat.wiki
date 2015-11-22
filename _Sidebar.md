@@ -33,6 +33,7 @@
 
 ### Developer Documentation
 - [Branches and Releases](https://github.com/RocketChat/Rocket.Chat/wiki/Branches-and-Releases)
+- [Understanding the Code](https://github.com/RocketChat/Rocket.Chat/wiki/Understanding-the-Code)
 - [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
 - [REST APIs](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)
 - [Real time messaging APIs](https://github.com/RocketChat/Rocket.Chat/wiki/Real-time-messaging-APIs)

@@ -68,26 +68,28 @@ Be careful and pay attention to the distinction between mongodb.conf and mongod.
 
 ```
 echo replSet=001-rs >> /etc/mongodb.conf
-service mongodb restart
-mongo
 ```
 
 **Mongo 2.6+:** using YAML syntax add this section into /etc/mongod.conf:
 
 ```
 replication:
-      replSetName:  "001-rs"
+  replSetName:  "001-rs"
 ```
 
-If this last part fails you must ensure your hostname has been properly set!
+**All versions:** Once you've edited mongod.conf, restart the service:
 
-**All versions:** Once you've edited mongod.conf, fire up the mongoDB shell
+```
+service mongod restart
+```
+
+and fire up the mongoDB shell:
 
 ```
 mongo
 ```
 
-and do:
+and initiate the Replica Set:
 
 ```
 rs.initiate({_id:"001-rs",members:[{_id:0,host:"localhost:27017"}]})

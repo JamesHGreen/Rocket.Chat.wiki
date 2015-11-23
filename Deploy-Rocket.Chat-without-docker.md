@@ -39,7 +39,7 @@ yum clean all
 yum install -y nodejs npm git mongodb-org curl graphicsmagick --enablerepo=epel
 
 npm install nave -g
-nave usemain 0.12
+nave usemain 0.10
 
 curl https://install.meteor.com/ | sh
 

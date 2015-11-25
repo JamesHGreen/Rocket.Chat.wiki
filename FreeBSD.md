@@ -100,6 +100,7 @@ If you run into problems with `fibers` check your `node` and `npm` version. Then
 
 # Thanks
 
+* Filias Heidt
 * Matt Olander
 * William Grzybowski
 * Cory Smelosky

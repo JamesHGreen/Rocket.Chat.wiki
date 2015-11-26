@@ -60,6 +60,9 @@ to
 Set your hostname with hostnamectl:
 `hostnamectl set-hostname my_hostname`
 
+This whole step can also be done trough
+`echo -e "127.0.0.1\t$(hostname)" >> /etc/hosts`
+
 ## 2. Setup MongoDB Replica Set
 
 Be careful and pay attention to the distinction between mongodb.conf and mongod.conf:

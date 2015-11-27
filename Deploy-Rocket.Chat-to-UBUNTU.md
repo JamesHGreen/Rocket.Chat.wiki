@@ -132,6 +132,8 @@ pm2 start pm2-rocket-chat.json
 pm2 save
 ```
 
+If you run into issues starting up, it might be [this](https://github.com/RocketChat/Rocket.Chat/issues/1347) issue in which case you will need to downgrade Node to V0.10. The symptoms would be constant restarts via pm2 and you would see an error in `/var/log/rocket.chat/err-0.log` that says: `Error: Module did not self-register`.
+
 ## 4. Configure Rocket.Chat
 
 Rocket.Chat is installed and needs to be configured. Follow these guides to properly configure everything your instance needs: 

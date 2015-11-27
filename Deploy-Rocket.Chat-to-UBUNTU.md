@@ -56,6 +56,13 @@ replication:
       replSetName:  "001-rs"
 ```
 
+Restart Mongo: 
+
+```shell
+$ service mongod restart
+$ mongo
+```
+
 Start the MongoDB shell and initiate the replica set:
 
 ```shell

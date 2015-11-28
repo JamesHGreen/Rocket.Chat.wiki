@@ -144,6 +144,7 @@ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/cert
 **Save and Exit:**  
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
+#### 5c. Set Permissions & Configure NGINX  
 **IMPORTANT:** Whether you bought an SSL cert, or created a self-signed one, we should lock down our private key. It's valuable, and should never be shared or disclosed with anyone. So, next lets...
 
 **Set permissions:**  
@@ -196,8 +197,8 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
   
 [![nginx sites enabled example](https://www.imageforge.us/images/6d815fad20a0447e4e189ca6f00d5f29.png)](https://www.imageforge.us/image/60tNB)  
   
-**Restart nginx:**  
-`sudo service nginx restart`  
+**Test the config & Restart nginx:**  
+`sudo service nginx configtest && service nginx restart`  
   
 **Check for successful installation:**  
 `sudo nginx -v`  

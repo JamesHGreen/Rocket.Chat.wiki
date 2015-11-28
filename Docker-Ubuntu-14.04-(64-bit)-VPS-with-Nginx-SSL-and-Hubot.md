@@ -48,7 +48,7 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
 **Check the Firewall status:**  
 `sudo ufw status`  
   
-[![ufw status](https://i.imageforge.us/fd7844735e2885b5cbdcbc39c9950821.png)](https://www.imageforge.us/image/60KDL)  
+[![ufw status](https://www.imageforge.us/images/fd7844735e2885b5cbdcbc39c9950821.png)](https://www.imageforge.us/image/60KDL)  
   
 **If you ever add or delete rules you should reload the firewall:**  
 `sudo ufw reload`  
@@ -87,21 +87,21 @@ Note: We're using version 1.4.2 for this guide. If you wish to try a newer versi
 **Confirm docker-compose is properly installed:**  
 `sudo docker-compose --version`  
   
-[![docker-compose --version](https://i.imageforge.us/6e4edc088bb154065d8f11c584ccd108.png)](https://www.imageforge.us/image/60WFX)  
+[![docker-compose --version](https://www.imageforge.us/images/6e4edc088bb154065d8f11c584ccd108.png)](https://www.imageforge.us/image/60WFX)  
   
 ### 4. Editing the hosts file  
 In order for our chat app to properly function, we need to change our hosts file by editing the IP address for our hostname, mapping it to the local address. This file will probably have two entries.  One will map the IP 127.0.0.1 to localhost, the other will map your publicly routable IP to your hostname.  
   
 Our original hosts file looked like this:  
   
-[![/etc/hosts before](https://i.imageforge.us/839e0cbd0fd33a3ad532bd58aa6d47ff.png)](https://www.imageforge.us/image/60Czd)  
+[![/etc/hosts before](https://www.imageforge.us/images/839e0cbd0fd33a3ad532bd58aa6d47ff.png)](https://www.imageforge.us/image/60Czd)  
   
 We need to change our publicly routed IP (165.114.165.21) to the local address. Your IP may be either public or private, and will be different than mine shown in the example. The important part is to change it from whatever it is, to the local address. Leave the line containing localhost undisturbed.  
   
 **Edit the hosts file:**  
 `sudo nano /etc/hosts`  
   
-[![/etc/hosts after](https://i.imageforge.us/07be886857616599fa0068a696f53fa4.png)](https://www.imageforge.us/image/60SxI)  
+[![/etc/hosts after](https://www.imageforge.us/images/07be886857616599fa0068a696f53fa4.png)](https://www.imageforge.us/image/60SxI)  
   
 **Save and Exit:**  
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
@@ -194,7 +194,7 @@ upstream backend {
 **Save and Exit:**
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
-[![nginx sites enabled example](https://i.imageforge.us/6d815fad20a0447e4e189ca6f00d5f29.png)](https://www.imageforge.us/image/60tNB)  
+[![nginx sites enabled example](https://www.imageforge.us/images/6d815fad20a0447e4e189ca6f00d5f29.png)](https://www.imageforge.us/image/60tNB)  
   
 **Restart nginx:**  
 `sudo service nginx restart`  
@@ -202,7 +202,7 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 **Check for successful installation:**  
 `sudo nginx -v`  
   
-[![nginx version check](https://i.imageforge.us/1e7754b6c1fb32c92d07b2f424b3e658.png)](https://www.imageforge.us/image/60zcx)  
+[![nginx version check](https://www.imageforge.us/images/1e7754b6c1fb32c92d07b2f424b3e658.png)](https://www.imageforge.us/image/60zcx)  
   
 ### 6. Create the docker-compose.yml file  
 This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  
@@ -254,7 +254,7 @@ hubot:
 **Save and Exit:**  
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
-[![docker-compose.yml](https://i.imageforge.us/eb21ece2052d7c2bdec5dc218c3b2a52.png)](https://www.imageforge.us/image/60FSj)  
+[![docker-compose.yml](https://www.imageforge.us/images/eb21ece2052d7c2bdec5dc218c3b2a52.png)](https://www.imageforge.us/image/60FSj)  
   
   
 ### 7. Automatic Startup & Crash Recovery
@@ -296,7 +296,7 @@ After the downloadables are extracted, the total combined installation is around
 **Reconnect via SSH, and do a systems check by viewing the docker containers:**  
 `sudo docker ps -a`  
   
-[![docker ps -a](https://i.imageforge.us/c90bd55a7b357c20b18815a5560f43f3.png)](https://www.imageforge.us/image/60kNT)  
+[![docker ps -a](https://www.imageforge.us/images/c90bd55a7b357c20b18815a5560f43f3.png)](https://www.imageforge.us/image/60kNT)  
   
 As you can see, our three docker containers are up and running: Rocket Chat, MongoDB, and Hubot. NOTE: You may see only one, or none at all if the downloads are still in progress. Be patient, and check it periodically. 
 Eventually, it should look similar to our sample screenshot. If it does, congratulations, you did it! GREAT JOB!   

@@ -24,7 +24,12 @@ For people new to docker here's a quick primer: Docker is a program to allow oth
   
   
 ### Prerequisites:
-This guide is written assuming that you're starting with a clean new installation of Ubuntu 14.04 (64 bit). Basic knowledge of how to connect to a linux host via SSH, and how to use the terminal for entering commands, etc. is required. It is recommended to **first install and test your rocket chat deployment** before adding or changing the server role(s). In other words, lets get Rocket Chat working properly before you add other stuff, like an email server, etc.  
+This guide is written assuming that you're starting with:  
+* a clean new installation of Ubuntu 14.04 (64 bit)
+* properly configured DNS that resolves requests to your domain name
+* basic knowledge of how to connect to a linux host via SSH, and how to use the terminal for entering commands
+  
+It is recommended to **first install and test your rocket chat deployment** before adding or changing the server role(s). In other words, lets get Rocket Chat working properly before you add other stuff, like an email server, etc.  
   
   
 ### 1. Securing the server: Firewall basics (optional, recommended)

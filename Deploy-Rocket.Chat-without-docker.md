@@ -83,7 +83,7 @@ replication:
 **All versions:** Once you've edited mongod.conf, restart the service:
 
 ```
-service mongodb restart
+service mongod restart
 ```
 
 and fire up the mongoDB shell:

@@ -2,7 +2,7 @@
 ### Basic
 - [Home](https://github.com/RocketChat/Rocket.Chat/wiki)
 - [How can I contribute to Rocket Chat?](https://github.com/RocketChat/Rocket.Chat/wiki/How-can-I-contribute-to-Rocket-Chat%3F)
-- [How can I help promote Rocket Chat?](https://github.com/RocketChat/Rocket.Chat/wiki/How-can-I-help-promote-Rocket-Chat%3F)
+- [How can I help promote Rocket Chat?](https://github.com/RocketChat/Rocket.Chat/wiki/How-can-I-help-promote-Rocket-Chat)
 - [How can I report Security Issues?](https://github.com/RocketChat/Rocket.Chat/wiki/How-can-I-report-Security-Issues%3F)
 
 ### User Guides

@@ -11,11 +11,13 @@ graphicsmagick: http://www.graphicsmagick.org/INSTALL-windows.html#prerequisites
 ghostscript(Optional for PDF render): http://ghostscript.com/download/
 
 ---
+
 7zip Unarchiver: http://www.7-zip.org/
 
 OR
 
 tar for windows: http://gnuwin32.sourceforge.net/packages/gtar.htm
+
 ---
 
 Download either the latest development executable of Rocket.Chat server:

@@ -122,3 +122,32 @@ Rocket.Chat is installed and needs to be configured. Follow these guides to prop
 
 1. [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 2. [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)
+
+### 4. Update an already installed instance
+
+Do the following:
+
+1. Make sure server is down
+1. Change into the directory where you have the `bundle` directory
+1. remove the old server executables
+```
+rm -rf bundle
+```
+Download and expand the new server executables
+```
+curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
+tar zxvf rocket.chat-develop.tgz
+
+```
+or `rocket.chat-master.tgz` if you are using the stable release on master.
+
+Finally, install the server dependencies and run again:
+```
+cd bundle/programs/server
+npm install
+cd ../..
+
+ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
+MONGO_URL=mongodb://localhost:27017/rocketchat
+node main.js
+```

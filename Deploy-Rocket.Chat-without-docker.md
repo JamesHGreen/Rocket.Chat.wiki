@@ -123,7 +123,7 @@ Rocket.Chat is installed and needs to be configured. Follow these guides to prop
 1. [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 2. [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)
 
-### 4. Update an already installed instance
+## 4. Update an already installed instance
 
 Do the following:
 

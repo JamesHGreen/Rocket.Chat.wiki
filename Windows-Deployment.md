@@ -4,18 +4,30 @@ node: https://nodejs.org/en/download/
 
 mongo: https://www.mongodb.org/downloads#production
 
-meteor: https://install.meteor.com/windows
-
 graphicsmagick: http://www.graphicsmagick.org/INSTALL-windows.html#prerequisites
 
 ---
 
 ghostscript(Optional for PDF render): http://ghostscript.com/download/
 
-git cli (Optional to clone rocket.chat repo): https://git-scm.com/download/win
+---
+7zip Unarchiver: http://www.7-zip.org/
 
+OR
+
+tar for windows: http://gnuwin32.sourceforge.net/packages/gtar.htm
 ---
 
+Download either the latest development executable of Rocket.Chat server:
+
+https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
+
+OR the last stable release:
+
+https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
+
+---
+ 
 
 #### Steps ####
 Open PowerShell
@@ -26,11 +38,10 @@ Open PowerShell
 
 ```
 npm install nave -g
-npm install pm2 -g
-pm2 startup
+
 ```
 
-NOTE: pm2 crashes on Windows, but this should be fixed somehow
+If you need your server to survive reboot, you will need to craft your own restart powershell scripts or use a working process manager.
 
 ```
 ...\AppData\Roaming\npm\node_modules\pm2\lib\CLI.js:601
@@ -69,11 +80,18 @@ dbpath = C:\Program Files\MongoDB\data\db\
 19. Enable SSL offloading, forward requests to ```localhost:3000```
 20. Under SSL settings: Require SSL, ignore client certs
 21. cd in PS back to C:
-22. ```git clone https://github.com/RocketChat/Rocket.Chat.git```
-23. ```cd .\Rocket.Chat```
-24. ```meteor```
+22. Set the environment variables:
+```
+ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
+MONGO_URL=mongodb://localhost:27017/rocketchat
+MONGO_OPLOG_URL=mongodb://localhost:27017/local
+```
+23. Unarchive the downloaded tgz -  Use 7zip or ```tar zxvf rocket.chat-develop.tgz```23. ```cd bundle/programs/server```
+24. ```npm install```
+25. ```cd ../..```
+26. ```node main.js```
 
-This boots up the development of rocket.chat, this is rather buggy and crashes often (primarily around ldap and mailer features)
+This starts the server running.
 
 TODO: get LDAP working, proper mail setup working, both currently crash server
 
@@ -81,5 +99,5 @@ TODO: run in a proper release mode, not debug mode
 
 TODO: test other features
 
-TODO: get pm to work properly, as it's likely to support process management for rocket.chat
+TODO: get  process management working for rocket.chat to survive reboot
 

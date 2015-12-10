@@ -36,7 +36,7 @@ then  (replace xxxx with your executable's name)
 tar zxvf rocket.chat-xxxxxx.tgz
 ```
 
-this will expand into a `bundle` directory with all the code, then:
+this will expand everything into a `bundle` directory.  Next, set environment variables and run the server:
 
 ```
 cd bundle
@@ -46,10 +46,11 @@ MONGO_URL=mongodb://localhost:27017/rocketchat
 
 node main.js
 ```
-You **MUST** set the ROOT_URL to the Internet accessible URL to your server.
+You **MUST** set the `ROOT_URL` environment variable to the Internet accessible URL to your server.
 
-This will start the server running.   If you need to keep the server up and running across reboots, use a task manager such as PM2, forever, or write your own shell management scripts.
+This will start the server running.   
 
+NOTE:  If you need to keep the server up and running across reboots, use a task manager such as forever, PM2 or write your own shell management scripts.
 
 ## 2. Setup MongoDB Replica Set
 

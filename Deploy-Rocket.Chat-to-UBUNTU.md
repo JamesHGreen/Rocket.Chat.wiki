@@ -39,7 +39,9 @@ tar zxvf rocket.chat-xxxxxx.tgz
 this will expand everything into a `bundle` directory.  Next, set environment variables and run the server:
 
 ```
-cd bundle
+cd bundle/programs/server
+npm install
+cd ../..
 
 ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
 MONGO_URL=mongodb://localhost:27017/rocketchat

@@ -1,3 +1,124 @@
-### Temporarily OFFLINE
+This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linux machine. 
 
-####  Pending update.  Thanks for your understanding.
+## 1. Install Dependencies
+
+- `Node.js`
+- `MongoDB`
+- `curl`
+- `nave`
+- `graphicsmagick`
+
+```shell
+# SYSTEM CONFIGURATION
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
+apt-get update
+apt-get install -y nodejs npm mongodb-org curl graphicsmagick
+
+ln -s /usr/bin/nodejs /usr/bin/node
+
+npm install nave -g
+nave usemain 0.12
+
+curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
+
+```
+
+OR if you want the last stable executable
+
+```
+curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
+```
+
+then  (replace xxxx with your executable's name)
+
+```
+tar zxvf rocket.chat-xxxxxx.tgz
+```
+
+this will expand everything into a `bundle` directory.  Next, set environment variables and run the server:
+
+```
+cd bundle/programs/server
+npm install
+cd ../..
+
+ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
+MONGO_URL=mongodb://localhost:27017/rocketchat
+
+node main.js
+```
+You **MUST** set the `ROOT_URL` environment variable to the Internet accessible URL to your server.
+
+This will start the server running.   
+
+NOTE:  If you need to keep the server up and running across reboots, use a task manager such as forever, PM2 or write your own shell management scripts.
+
+## 2. Setup MongoDB Replica Set
+
+Rocket.Chat uses the [MongoDB replica set](http://docs.mongodb.org/manual/replication/) **OPTIONALLY** to improve performance via Meteor Oplog tailing.  To configure the replica set: 
+
+### For older MongoDB versions (2.4 and bellow)
+
+Append `replSet=001-rs` into `mongod.conf` file: 
+
+```shell
+$ echo replSet=001-rs >> /etc/mongod.conf
+```
+
+And restart Mongo: 
+
+```shell
+$ service mongod restart
+$ mongo
+```
+
+### For new MongoDB versions (2.6 and above)
+
+Using YAML syntax add this section into `mongod.conf`:
+
+```
+replication:
+      replSetName:  "001-rs"
+```
+
+Restart Mongo: 
+
+```shell
+$ service mongod restart
+$ mongo
+```
+
+Start the MongoDB shell and initiate the replica set:
+
+```shell
+$ mongo
+> rs.initiate()
+```
+
+The result should look like this
+
+```
+{
+  "info2" : "no configuration explicitly specified -- making one",
+  "me" : "localhost:27017",
+  "info" : "Config now saved locally.  Should come online in about a minute.",
+  "ok" : 1
+}
+```
+
+After a few seconds, you should see your prompt turn into `001-rs:PRIMARY> `, this indicates the replica set is being used. Type `exit` to get back to your regular shell. 
+
+After you configured replica set, you **MUST** add the following environment variable before restarting Rocket.Chat server for it to take effect:
+
+```
+MONGO_OPLOG_URL=mongodb://localhost:27017/local
+```
+
+
+## 3. Configure Rocket.Chat
+
+Rocket.Chat is installed and needs to be configured. Follow these guides to properly configure everything your instance needs: 
+
+1. [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
+2. [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)

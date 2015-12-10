@@ -6,7 +6,6 @@ This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linu
 - `MongoDB`
 - `curl`
 - `nave`
-- `pm2`
 - `graphicsmagick`
 
 ```shell
@@ -14,23 +13,47 @@ This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linu
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 apt-get update
-apt-get install -y git nodejs npm mongodb-org curl graphicsmagick
+apt-get install -y nodejs npm mongodb-org curl graphicsmagick
 
 ln -s /usr/bin/nodejs /usr/bin/node
 
 npm install nave -g
 nave usemain 0.12
 
-curl https://install.meteor.com/ | sh
-
-npm install pm2 -g
-pm2 startup
+curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
 
 ```
 
+OR if you want the last stable executable
+
+```
+curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
+```
+
+then  (replace xxxx with your executable's name)
+
+```
+tar zxvf rocket.chat-xxxxxx.tgz
+```
+
+this will expand into a `bundle` directory with all the code, then:
+
+```
+cd bundle
+
+ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
+MONGO_URL=mongodb://localhost:27017/rocketchat
+
+node main.js
+```
+You **MUST** set the ROOT_URL to the Internet accessible URL to your server.
+
+This will start the server running.   If you need to keep the server up and running across reboots, use a task manager such as PM2, forever, or write your own shell management scripts.
+
+
 ## 2. Setup MongoDB Replica Set
 
-Rocket.Chat uses the [MongoDB replica set](http://docs.mongodb.org/manual/replication/) to provide redundancy and high availability. We need to configure the replica set 
+Rocket.Chat uses the [MongoDB replica set](http://docs.mongodb.org/manual/replication/) **OPTIONALLY** to improve performance via Meteor Oplog tailing.  To configure the replica set: 
 
 ### For older MongoDB versions (2.4 and bellow)
 
@@ -83,58 +106,14 @@ The result should look like this
 
 After a few seconds, you should see your prompt turn into `001-rs:PRIMARY> `, this indicates the replica set is being used. Type `exit` to get back to your regular shell. 
 
-## 3. Download Rocket.Chat
+After you configured replica set, you **MUST** add the following environment variable before restarting Rocket.Chat server for it to take effect:
 
-**Note:** If running behind a reverse Nginx SSL proxy, see [[Section 6|Deploy-Rocket.Chat-without-docker#6-running-behind-an-nginx-ssl-reverse-proxy]] first for important information on setting the  ```ROOT_URL``` value below as it needs to be adjusted _before_ deployment.
-
-Then to deploy Rocket.Chat:
-
-```shell
-HOST=http://your_hostname.com
-MONGO_URL=mongodb://localhost:27017/rocketchat
+```
 MONGO_OPLOG_URL=mongodb://localhost:27017/local
-ROOT_URL=http://localhost:3000
-PORT=3000
-
-mkdir -p /var/www/
-mkdir -p /var/log/rocket.chat
-cd /var/www/
-wget https://github.com/RocketChat/Rocket.Chat/archive/master.tar.gz
-tar -xvzf master.tar.gz
-mv Rocket.Chat-master rocket.chat
-
-cd ./rocket.chat
-meteor build --server "$HOST" --directory .
-
-cd ./bundle/programs/server
-npm install
-
-cd ../..
-
-rm -f pm2-rocket-chat.json
-echo '{'                                                     > pm2-rocket-chat.json
-echo '  "apps": [{'                                         >> pm2-rocket-chat.json
-echo '    "name": "rocket.chat",'                           >> pm2-rocket-chat.json
-echo '    "script": "/var/www/rocket.chat/bundle/main.js",' >> pm2-rocket-chat.json
-echo '    "out_file": "/var/log/rocket.chat/app.log",'      >> pm2-rocket-chat.json
-echo '    "error_file": "/var/log/rocket.chat/err.log",'    >> pm2-rocket-chat.json
-echo "    \"port\": \"$PORT\","                             >> pm2-rocket-chat.json
-echo '    "env": {'                                         >> pm2-rocket-chat.json
-echo "      \"MONGO_URL\": \"$MONGO_URL\","                 >> pm2-rocket-chat.json
-echo "      \"MONGO_OPLOG_URL\": \"$MONGO_OPLOG_URL\","     >> pm2-rocket-chat.json
-echo "      \"ROOT_URL\": \"$ROOT_URL\","                   >> pm2-rocket-chat.json
-echo "      \"PORT\": \"$PORT\""                            >> pm2-rocket-chat.json
-echo '    }'                                                >> pm2-rocket-chat.json
-echo '  }]'                                                 >> pm2-rocket-chat.json
-echo '}'                                                    >> pm2-rocket-chat.json
-
-pm2 start pm2-rocket-chat.json
-pm2 save
 ```
 
-If you run into issues starting up, it might be [this](https://github.com/RocketChat/Rocket.Chat/issues/1347) issue in which case you will need to downgrade Node to V0.10. The symptoms would be constant restarts via pm2 and you would see an error in `/var/log/rocket.chat/err-0.log` that says: `Error: Module did not self-register`.
 
-## 4. Configure Rocket.Chat
+## 3. Configure Rocket.Chat
 
 Rocket.Chat is installed and needs to be configured. Follow these guides to properly configure everything your instance needs: 
 

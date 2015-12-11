@@ -170,12 +170,11 @@ upstream backend {
 
     # HTTPS Server
     server {
-        listen 443;
+        listen 443 ssl;
         server_name chat.inumio.com;
     
         error_log /var/log/nginx/rocketchat.error.log;
-    
-        ssl on;
+
         ssl_certificate /etc/nginx/certificate.crt;
         ssl_certificate_key /etc/nginx/certificate.key;
         ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # don’t use SSLv3 ref: POODLE

@@ -164,7 +164,7 @@ Rocket.Chat is installed and needs to be configured. Follow these guides to prop
 
 ## 4. Update an already installed instance
 
-Repeat Installation [step](#install_rocketchat)
+Repeat Installation [step](#install-rocketchat)
 
 In summary do the following:
 

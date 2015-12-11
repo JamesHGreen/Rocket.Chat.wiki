@@ -97,7 +97,7 @@ NOTE:  If you need to keep the server up and running across reboots, use a task 
 
 Rocket.Chat uses the [MongoDB replica set](http://docs.mongodb.org/manual/replication/) **OPTIONALLY** to improve performance via Meteor Oplog tailing.  To configure the replica set: 
 
-### For older MongoDB versions (2.4 and bellow)
+#### For older MongoDB versions (2.4 and bellow)
 
 Append `replSet=001-rs` into `mongod.conf` file: 
 
@@ -112,7 +112,7 @@ $ service mongod restart
 $ mongo
 ```
 
-### For new MongoDB versions (2.6 and above)
+#### For new MongoDB versions (2.6 and above)
 
 Using YAML syntax add this section into `mongod.conf`:
 

@@ -32,7 +32,7 @@ sudo npm install -g n
 sudo n 0.10.40
 ```
 
-## Install Rocket.Chat
+# 2. Install Rocket.Chat
 
 Download Stable version of Rocket.Chat
 
@@ -93,7 +93,7 @@ node main.js
 
 NOTE:  If you need to keep the server up and running across reboots, use a task manager such as forever, PM2 or write your own shell management scripts.
 
-## 2. Setup MongoDB Replica Set
+## 3. Setup MongoDB Replica Set
 
 Rocket.Chat uses the [MongoDB replica set](http://docs.mongodb.org/manual/replication/) **OPTIONALLY** to improve performance via Meteor Oplog tailing.  To configure the replica set: 
 
@@ -155,41 +155,19 @@ MONGO_OPLOG_URL=mongodb://localhost:27017/local
 ```
 
 
-## 3. Configure Rocket.Chat
+## 4. Configure Rocket.Chat
 
 Rocket.Chat is installed and needs to be configured. Follow these guides to properly configure everything your instance needs: 
 
 1. [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 2. [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)
 
-## 4. Update an already installed instance
-
-Repeat Installation [step](#install-rocketchat)
+## 5. Update an already installed instance
 
 In summary do the following:
 
 1. Make sure server is down
 1. Change into the directory where you have the `Rocket.Chat` directory
 1. remove the old server executables
-```
-rm -rf Rocket.Chat
-```
-Download and expand the new server executables
-```
-curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
-tar zxvf rocket.chat-master.tgz Rocket.Chat
-
-```
-or `rocket.chat-develop.tgz` if you are using the unstable release.
-
-Finally, install the server dependencies and run again:
-```
-mv bundle Rocket.Chat
-cd Rocket.Chat/programs/server
-npm install
-cd ../..
-
-ROOT_URL="http://your-host-name-.com-as-accessed-from-internet/"
-MONGO_URL=mongodb://localhost:27017/rocketchat
-node main.js
-```
+  * `rm -rf Rocket.Chat`
+1. Repeat Installation [step](#2-install-rocketchat)

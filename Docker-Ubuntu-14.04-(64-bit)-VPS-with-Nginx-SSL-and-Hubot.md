@@ -137,7 +137,7 @@ Open the SSL Certificate provided by the SSL vendor (will probably have a .crt o
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
 
 #### 5b. Self-Signed SSL:  
-If you bought an SSL cert and installed it via the steps above, skip this step. Warning: I tested this deployment use-case with a self-signed SSL for several weeks, and the results weren't pretty. The chat app performance was sluggish, things weren't working as expected, overall it was producing very undesirable results. As soon as I deployed a commercial SSL cert (in my case a wildcard SSL from comodo) the chat system performed much better, and several problems disappeared. Below, I will cover how to install a self-signed SSL cert, if you insist on that route.    
+If you bought an SSL cert and installed it via the steps above, skip this step. Below, I will cover how to install a self-signed SSL cert.    
   
 **Create and install a self-signed SSL certificate:**  
 ```  
@@ -150,7 +150,7 @@ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/cert
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
 #### 5c. Set Permissions & Configure NGINX  
-**IMPORTANT:** Whether you bought an SSL cert, or created a self-signed one, we should lock down our private key. It's valuable, and should never be shared or disclosed with anyone. So, next lets...
+**IMPORTANT:** Whether you bought an SSL cert, or created a self-signed one, you should lock down your private key. It's valuable, and should never be shared or disclosed with anyone. So, next lets...
 
 **Set permissions:**  
 `sudo chmod 400 /etc/nginx/certificate.key`  

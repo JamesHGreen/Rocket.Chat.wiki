@@ -5,7 +5,6 @@ This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linu
 - `Node.js`
 - `MongoDB`
 - `curl`
-- `nave`
 - `graphicsmagick`
 
 ```shell
@@ -16,9 +15,6 @@ apt-get update
 apt-get install -y nodejs npm mongodb-org curl graphicsmagick
 
 ln -s /usr/bin/nodejs /usr/bin/node
-
-npm install nave -g
-nave usemain 0.12
 
 curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
 

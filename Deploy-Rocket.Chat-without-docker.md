@@ -1,8 +1,10 @@
-NOTE:  If you are not a Linux administrator, not familiar with Ubuntu, or you do not know shell or shell scripting, please *DO NOT USE* this guide to deploy a Rocket.Chat server.  There are many other beginners friendly ways to install, operate, and run a Rocket.Chat server -- see all the other deployment alternatives on this wiki. 
+### NOTE:  
 
-With [Sandstorm](),  you can have a server for your family and friends running in 4 seconds.
+If you are not a Linux administrator, not familiar with Ubuntu, or you do not know shell or shell scripting, please *DO NOT USE* this guide to deploy a Rocket.Chat server.  There are many other beginners friendly ways to install, operate, and run a Rocket.Chat server -- see all the other deployment alternatives on this wiki. 
 
-With [Heroku one click deploy](), you can run and operate a small server instance on their FREE (or low cost) plans.   
+With [Sandstorm](https://apps.sandstorm.io/app/vfnwptfn02ty21w715snyyczw0nqxkv3jvawcah10c6z7hj1hnu0),  you can have a server for your family and friends running in 4 seconds.
+
+With [Heroku one click deploy](https://heroku.com/deploy?template=https://github.com/RocketChat/Rocket.Chat/tree/master), you can run and operate a small server instance on their FREE (or low cost) plans.   
 
 In addition, you might want to request for a beta of Rocket.Chat hosting service - you can have a server up and running, professionally managed, without installations, configuration, maintenance and management head-aches.   Just send an email to support@rocket.chat and request for _"Hosting beta"_.
 

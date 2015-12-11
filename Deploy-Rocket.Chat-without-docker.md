@@ -32,7 +32,7 @@ sudo npm install -g n
 sudo n 0.10.40
 ```
 
-# 2. Install Rocket.Chat
+## 2. Install Rocket.Chat
 
 Download Stable version of Rocket.Chat
 

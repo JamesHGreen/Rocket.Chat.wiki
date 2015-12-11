@@ -390,5 +390,5 @@ Check for errors. If you're in doubt, try editing the docker-compose.yml file ag
 * Add section for updating & backing up  
   
 ### 12. KNOWN ISSUES:  
-* Avatars not saving, or crashing the server. Work-around: https://github.com/RocketChat/Rocket.Chat/issues/978#issuecomment-148912974  
+* [FIXED] Issue #978: Avatars not saving, or crashing the server. Work-around: https://github.com/RocketChat/Rocket.Chat/issues/978#issuecomment-148912974  
 * If you are saving your avatars inside the container, they will be lost after a "docker pull" update job

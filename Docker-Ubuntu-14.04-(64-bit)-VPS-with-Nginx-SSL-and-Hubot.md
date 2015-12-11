@@ -44,6 +44,7 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
   
 **Set the service rules (SSH / HTTP / HTTPS):**  
 `sudo ufw allow 22/tcp`  
+`sudo ufw allow 3000/tcp` (This is only needed for troubleshooting and can be skipped for now)
 `sudo ufw allow 443/tcp`  
   
 **Enable the firewall:**  

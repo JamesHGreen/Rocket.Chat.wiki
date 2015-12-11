@@ -1,4 +1,12 @@
-This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linux machine. 
+NOTE:  If you are not a Linux administrator, not familiar with Ubuntu, or you do not know shell or shell scripting, please *DO NOT USE* this guide to deploy a Rocket.Chat server.  There are many other beginners friendly ways to install, operate, and run a Rocket.Chat server -- see all the other deployment alternatives on this wiki. 
+
+With [Sandstorm](),  you can have a server for your family and friends running in 4 seconds.
+
+With [Heroku one click deploy](), you can run and operate a small server instance on their FREE (or low cost) plans.   
+
+In addition, you might want to request for a beta of Rocket.Chat hosting service - you can have a server up and running, professionally managed, without installations, configuration, maintenance and management head-aches.   Just send an email to support@rocket.chat and request for _"Hosting beta"_.
+
+This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linux machine for experienced Linux administrators. 
 
 ## 1. Install Dependencies
 

@@ -1,14 +1,15 @@
 ### NOTE:  
 
-If you are not a Linux administrator, not familiar with Ubuntu, or you do not know shell or shell scripting, please *DO NOT USE* this guide to deploy a Rocket.Chat server.  There are many other beginners friendly ways to install, operate, and run a Rocket.Chat server -- see all the other deployment alternatives on this wiki. 
+Please only use this guide if you are comfortable with deploying applications to Ubuntu using the command line.
 
-With [Sandstorm](https://apps.sandstorm.io/app/vfnwptfn02ty21w715snyyczw0nqxkv3jvawcah10c6z7hj1hnu0),  you can have a server for your family and friends running in 4 seconds.
+There are easier deployment options such as:
 
-With [Heroku one click deploy](https://heroku.com/deploy?template=https://github.com/RocketChat/Rocket.Chat/tree/master), you can run and operate a small server instance on their FREE (or low cost) plans.   
+* [Sandstorm](https://apps.sandstorm.io/app/vfnwptfn02ty21w715snyyczw0nqxkv3jvawcah10c6z7hj1hnu0), you can have a server for your family and friends running in 4 seconds.
+* [Heroku one click deploy](https://heroku.com/deploy?template=https://github.com/RocketChat/Rocket.Chat/tree/master), you can run and operate a small server instance on their FREE (or low cost) plans.   
 
-In addition, you might want to request for a beta of Rocket.Chat hosting service - you can have a server up and running, professionally managed, without installations, configuration, maintenance and management head-aches.   Just send an email to support@rocket.chat and request for _"Hosting beta"_.
+Another option, you can request for a beta of Rocket.Chat hosting service - you can have a server up and running, professionally managed, without installations, configuration, maintenance and management head-aches.   Just send an email to support@rocket.chat and request for _"Hosting beta"_.
 
-This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linux machine for experienced Linux administrators. 
+This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linux machine using the command line. 
 
 ## 1. Install Dependencies
 
@@ -21,19 +22,26 @@ This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linu
 # SYSTEM CONFIGURATION
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
-apt-get update
-apt-get install -y nodejs npm mongodb-org curl graphicsmagick
+sudo apt-get update
+sudo apt-get install -y nodejs npm mongodb-org curl graphicsmagick
 
-ln -s /usr/bin/nodejs /usr/bin/node
+# Install a tool to let us change the node version.
+sudo npm install -g n
 
-curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
+# Meteor needs at least this version of node to work.
+sudo n 0.10.40
 
-```
-
-OR if you want the last stable executable
-
-```
+# Download Stable version of Rocket.Chat
 curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
+
+```
+
+OR if you want the bleeding edge executable
+
+**Note: Things may not be fully functional.  Use at your own risk**
+
+```
+curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
 ```
 
 then  (replace xxxx with your executable's name)
@@ -45,18 +53,36 @@ tar zxvf rocket.chat-xxxxxx.tgz
 this will expand everything into a `bundle` directory.  Next, set environment variables and run the server:
 
 ```
-cd bundle/programs/server
+mv bundle Rocket.Chat
+cd Rocket.Chat/programs/server
 npm install
 cd ../..
 
-ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
-MONGO_URL=mongodb://localhost:27017/rocketchat
+export ROOT_URL=http://your-host-name.com-as-accessed-from-internet:3000/
+export MONGO_URL=mongodb://localhost:27017/rocketchat
 
 node main.js
 ```
 You **MUST** set the `ROOT_URL` environment variable to the Internet accessible URL to your server.
 
-This will start the server running.   
+This will start the server running.
+
+If you would like to start Rocket.Chat on an alternative port, use the environment variable PORT.
+
+**Note: If using port 80 you will have to run as root.  This is because it is a privileged port.**
+
+If you choose to do this.  You need to do something like this:
+```
+sudo ROOT_URL=http://your-host-name.com-as-accessed-from-internet:3000/ MONGO_URL=mongodb://localhost:27017/rocketchat PORT=80 node main.js
+
+# Or...
+sudo su
+export ROOT_URL=http://your-host-name.com-as-accessed-from-internet:3000/
+export MONGO_URL=mongodb://localhost:27017/rocketchat
+export PORT=80
+
+node main.js
+```
 
 NOTE:  If you need to keep the server up and running across reboots, use a task manager such as forever, PM2 or write your own shell management scripts.
 

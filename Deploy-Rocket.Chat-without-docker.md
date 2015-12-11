@@ -80,7 +80,7 @@ sudo ROOT_URL=http://your-host-name.com-as-accessed-from-internet/ \
 
 # Or...
 sudo su
-export ROOT_URL=http://your-host-name.com-as-accessed-from-internet:3000/
+export ROOT_URL=http://your-host-name.com-as-accessed-from-internet/
 export MONGO_URL=mongodb://localhost:27017/rocketchat
 export PORT=80
 

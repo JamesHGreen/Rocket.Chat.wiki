@@ -30,10 +30,14 @@ sudo npm install -g n
 
 # Meteor needs at least this version of node to work.
 sudo n 0.10.40
+```
 
-# Download Stable version of Rocket.Chat
+## Install Rocket.Chat
+
+Download Stable version of Rocket.Chat
+
+```
 curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
-
 ```
 
 OR if you want the bleeding edge executable
@@ -160,29 +164,32 @@ Rocket.Chat is installed and needs to be configured. Follow these guides to prop
 
 ## 4. Update an already installed instance
 
-Do the following:
+Repeat Installation [step](#install_rocketchat)
+
+In summary do the following:
 
 1. Make sure server is down
-1. Change into the directory where you have the `bundle` directory
+1. Change into the directory where you have the `Rocket.Chat` directory
 1. remove the old server executables
 ```
-rm -rf bundle
+rm -rf Rocket.Chat
 ```
 Download and expand the new server executables
 ```
 curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
-tar zxvf rocket.chat-develop.tgz
+tar zxvf rocket.chat-master.tgz Rocket.Chat
 
 ```
-or `rocket.chat-master.tgz` if you are using the stable release on master.
+or `rocket.chat-develop.tgz` if you are using the unstable release.
 
 Finally, install the server dependencies and run again:
 ```
-cd bundle/programs/server
+mv bundle Rocket.Chat
+cd Rocket.Chat/programs/server
 npm install
 cd ../..
 
-ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
+ROOT_URL="http://your-host-name-.com-as-accessed-from-internet/"
 MONGO_URL=mongodb://localhost:27017/rocketchat
 node main.js
 ```

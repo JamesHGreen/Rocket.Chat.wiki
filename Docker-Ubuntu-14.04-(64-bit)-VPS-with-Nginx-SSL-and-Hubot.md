@@ -131,7 +131,7 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 **Install the SSL certificate (note that this goes in certificate._crt_, not ._key_):**  
 `sudo nano /etc/nginx/certificate.crt`  
 
-Open the SSL Certificate provided by the SSL vendor (should have a .crt extension) and copy the entire text-block. Right click on the terminal window and select paste to paste it into nano.
+Open the SSL Certificate provided by the SSL vendor (will probably have a .crt or .pem extension) and copy the entire text-block. Right click on the terminal window and select paste to paste it into nano.
   
 **Save and Exit:**  
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  

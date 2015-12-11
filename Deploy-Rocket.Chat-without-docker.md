@@ -73,7 +73,7 @@ If you would like to start Rocket.Chat on an alternative port, use the environme
 
 If you choose to do this.  You need to do something like this:
 ```
-sudo ROOT_URL=http://your-host-name.com-as-accessed-from-internet:3000/ MONGO_URL=mongodb://localhost:27017/rocketchat PORT=80 node main.js
+sudo ROOT_URL=http://your-host-name.com-as-accessed-from-internet/ MONGO_URL=mongodb://localhost:27017/rocketchat PORT=80 node main.js
 
 # Or...
 sudo su

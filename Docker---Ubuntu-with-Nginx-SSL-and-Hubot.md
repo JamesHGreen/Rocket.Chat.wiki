@@ -197,11 +197,6 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 **Test the config & Restart nginx:**  
 `sudo service nginx configtest && service nginx restart`  
   
-**Check for successful installation:**  
-`sudo nginx -v`  
-  
-[![nginx version check](https://www.imageforge.us/images/1e7754b6c1fb32c92d07b2f424b3e658.png)](https://www.imageforge.us/image/60zcx)  
-  
 ### 6. Create the docker-compose.yml file  
 This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  
   

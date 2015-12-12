@@ -5,8 +5,9 @@ By [McLaren](https://github.com/MuhClaren)
 ### Introduction:
 This guide will walk you through installation and configuration of a Docker based Rocket Chat instance on Ubuntu 14.04 (64 bit) VPS, using Nginx as a reverse SSL proxy, Hubot chatbot, and necessary scripts for automatic restart and crash recovery.   
   
-For people new to docker here's a quick primer: Docker is a program to allow other programs and their dependencies to be run in a type of virtual container. Using this deployment guide, you do not need to download any of the rocket chat program files manually whatsoever. Docker will get everything that is needed for Rocket Chat to run. If you follow this guide closely, it provides everything from start to finish needed to install, create, and run your own Rocket Chat web instance.  
+For people new to docker here's a quick primer: Docker is a program to allow other programs and their dependencies to be run in a type of virtual container. Using this deployment guide, you do not need to download any of the rocket chat program files manually whatsoever. Docker will get everything that is needed for Rocket Chat to run. If you follow this guide closely, it provides everything from start to finish needed to install, create, and run your own Rocket Chat web instance with nginx handling SSL termination, and a hubot chatbot keeping your general chat channel warm on those cold winter mornings.  
   
+This guide is designed for everyone, however, it is intentionally detailed to help new users who may need a little extra guidance. If you're experienced with things like docker, nginx, etc. you may prefer one of the other deployment guides found elsewhere on this wiki.    
   
 ### What we'll cover in this guide:
 1. Securing the server: Firewall basics (optional)
@@ -31,7 +32,6 @@ This guide is written assuming that you're starting with:
   
 It is recommended to **first install and test your rocket chat deployment** before adding or changing the server role(s). In other words, lets get Rocket Chat working properly before you add other stuff, like an email server, etc.  
   
-  
 ### 1. Securing the server: Firewall basics (optional, recommended)
 First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be installed by default in Ubuntu, but if it’s not, you can install the package using apt-get. **IMPORTANT:** We're going to add a firewall rule to permit your SSH connection on port 22/tcp. That is the default SSH port. If you have changed it to something else, you must modify the rule below to reflect your required port number. Failure to do so will break your SSH connection and lock you out of the server as soon as you enable the firewall! 
 
@@ -52,15 +52,12 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
   
 **Check the Firewall status:**  
 `sudo ufw status`  
-  
-[![ufw status](https://www.imageforge.us/images/fd7844735e2885b5cbdcbc39c9950821.png)](https://www.imageforge.us/image/60KDL)  
-  
+    
 **If you ever add or delete rules you should reload the firewall:**  
 `sudo ufw reload`  
   
 **If you ever need to turn off the firewall:**  
 `sudo ufw disable`  
-  
   
 ### 2. Securing the server: Fail2ban (optional, recommended)
 Fail2ban is an intrusion prevention software framework which protects computer servers from brute-force attacks.   
@@ -70,7 +67,6 @@ Fail2ban is an intrusion prevention software framework which protects computer s
 `sudo apt-get install fail2ban`  
   
 Press **Y** when prompted to proceed with the install.  
-  
   
 ### 3. Installing Docker and Docker-Compose
 Some VPS providers, such as OVH and others, provide pre-made images of Docker and Ubuntu 14.04 (64 bit) Server available for installation on your VPS when you set it up. I'm using the OVH "Docker ubuntu 14.04 server" image. If you don't have any pre-made images available, that's OK, you can install docker and docker-compose manually.  

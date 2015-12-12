@@ -194,8 +194,6 @@ Next, from the example below, copy & paste the entire configuration. Right click
 **Save and Exit:**
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
-[![nginx sites enabled example](https://www.imageforge.us/images/6d815fad20a0447e4e189ca6f00d5f29.png)](https://www.imageforge.us/image/60tNB)  
-  
 **Test the config & Restart nginx:**  
 `sudo service nginx configtest && service nginx restart`  
   

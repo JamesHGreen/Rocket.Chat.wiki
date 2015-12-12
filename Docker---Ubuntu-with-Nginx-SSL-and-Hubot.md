@@ -253,9 +253,7 @@ Save and Exit.
 ### 7. Automatic Startup & Crash Recovery  
 **Create the upstart script for MongoDB**  
 `sudo nano /etc/init/rocketchat_mongo.conf`  
-  
-Copy and paste the following example:  
-  
+    
 ```
 description "MongoDB service manager for rocketchat"
 
@@ -280,8 +278,6 @@ Save and Exit.
   
 **Create the upstart script for Rocketchat**  
 `sudo nano /etc/init/rocketchat_app.conf`  
-  
-Copy and paste the following example:  
   
 ```
 description "Rocketchat service manager"

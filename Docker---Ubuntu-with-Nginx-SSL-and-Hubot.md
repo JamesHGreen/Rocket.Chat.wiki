@@ -239,6 +239,9 @@ hubot:
     - EXTERNAL_SCRIPTS=hubot-help,hubot-seen,hubot-links,hubot-greetings
   links:
     - rocketchat:rocketchat
+# this is used to expose the hubot port for notifications on the host on port 3001, e.g. for hubot-jenkins-notifier
+  ports:
+    - 3001:8080
 ```  
   
 * Edit the ROOT_URL value to be your FQDN. 
@@ -248,26 +251,57 @@ hubot:
 Save and Exit.  
   
 ### 7. Automatic Startup & Crash Recovery  
-**Create the upstart script:**  
-`sudo nano /etc/init/rocketchat.conf`  
+**Create the upstart script for MongoDB**  
+`sudo nano /etc/init/rocketchat_mongo.conf`  
   
-Copy and paste the following example into the terminal window (nano):  
+Copy and paste the following example:  
   
 ```
-description "www.iNumio.com chat service runner"
-start on filesystem and started docker
+description "MongoDB service manager for rocketchat"
+
+# Start MongoDB after docker is running
+start on (started docker)
 stop on runlevel [!2345]
+
+# Automatically Respawn with finite limits
 respawn
+respawn limit 99 5
+
+# Path to our app
 chdir /var/www/rocket.chat
+
 script
-# Wait for docker to finish starting up first.
-FILE=/var/run/docker.sock
-while [ ! -e $FILE ] ; do
-inotifywait -t 2 -e create $(dirname $FILE)
-done
-/usr/local/bin/docker-compose up
-end script  
+    # Showtime
+    exec /usr/local/bin/docker-compose up -d mongo  >> /var/log/rocketchat_mongo.log 2>&1
+end script
 ```  
+  
+Save and Exit.    
+  
+**Create the upstart script for Rocketchat**  
+`sudo nano /etc/init/rocketchat_app.conf`  
+  
+Copy and paste the following example:  
+  
+```
+description "Rocketchat service manager"
+
+# Start Rocketchat only after mongo job is running
+start on (started rocketchat_mongo)
+stop on runlevel [!2345]
+
+# Automatically Respawn with finite limits
+respawn
+respawn limit 99 5
+
+# Path to our app
+chdir /var/www/rocket.chat
+
+script
+    # Do the thing
+    exec /usr/local/bin/docker-compose up -d rocketchat  >> /var/log/rocketchat_app.log 2>&1
+end script
+```
   
 Save and Exit.    
   

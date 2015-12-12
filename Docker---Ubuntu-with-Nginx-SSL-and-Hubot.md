@@ -199,7 +199,7 @@ Save and Exit.
 **Test the config & Restart nginx:**  
 `sudo service nginx configtest && sudo service nginx restart`  
   
-**TIP: You can pinpoint problems in your nginx config using the following command**  
+**TIP:** You can pinpoint problems in your nginx config using the following command  
 `sudo nginx -t`  
   
 ### 6. Create the docker-compose.yml file  

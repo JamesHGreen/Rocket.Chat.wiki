@@ -250,8 +250,7 @@ Save and Exit.
 [![docker-compose.yml](https://www.imageforge.us/images/eb21ece2052d7c2bdec5dc218c3b2a52.png)](https://www.imageforge.us/image/60FSj)  
   
 ### 7. Automatic Startup & Crash Recovery
-We want rocketchat and hubot to automatically come online after a server restart, or if something else causes the chat app to crash / exit. For these reasons we'll create an "upstart" script, telling it to launch our chat / bot apps once the docker main binary is finished loading. With the 'respawn' option, whenever the main script/exec exits, without the goal of the job having been changed to stop, the job will be started again. For all of the different upstart options available, see: http://upstart.ubuntu.com/cookbook/  
-  
+    
 **Create the upstart script:**  
 `sudo nano /etc/init/rocketchat.conf`  
   

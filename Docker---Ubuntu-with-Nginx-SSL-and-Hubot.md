@@ -110,9 +110,7 @@ We need to change our publicly routed IP (165.114.165.21) to the local address. 
   
 [![/etc/hosts after](https://www.imageforge.us/images/07be886857616599fa0068a696f53fa4.png)](https://www.imageforge.us/image/60SxI)  
   
-**Save and Exit:**  
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
-  
+Save and Exit. (Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.)    
   
 ### 5. Installing Nginx SSL Reverse Proxy
 NGINX (pronounced "Engine X") is a reverse proxy server that is installed in a server network. Typically, reverse proxies are used in front of web servers. In this case, we're installing nginx in front of the Rocket Chat docker instance. Nginx can act as SSL acceleration software and offload the web servers by caching static content, such as images, css, js, static html pages, and can optimize and compress the content to speed up the load time.  
@@ -128,15 +126,14 @@ We'll install your commercial SSL cert by simply copy / pasting it into the appr
   
 Open the private key and Copy the entire private key text-block from the file that was generated when you created the CSR. Right click on the terminal window and select paste to paste it into nano.
 
-**Save and Exit:**  
+Save and Exit.  
 
 **Install the SSL certificate (note that this goes in certificate._crt_, not ._key_):**  
 `sudo nano /etc/nginx/certificate.crt`  
 
 Open the SSL Certificate provided by the SSL vendor (will probably have a .crt or .pem extension) and copy the entire text-block. Right click on the terminal window and select paste to paste it into nano.
   
-**Save and Exit:**  
-  
+Save and Exit.  
   
 #### 5b. Self-Signed SSL:  
 If you bought an SSL cert and installed it via the steps above, skip this step. Below, I will cover how to install a self-signed SSL cert.    
@@ -148,8 +145,7 @@ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/cert
     
 **Follow the prompts.** Tip: It is very important that the Common Name be set appropriately. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
   
-**Save and Exit:**  
-  
+Save and Exit.  
   
 #### 5c. Set Permissions & Configure NGINX  
 **Set permissions:**  
@@ -198,12 +194,10 @@ Delete everything in this file, then paste in the following:
 **Edit the config**  
 Edit the server name and proxy_pass to reflect your own details.   
   
-**Save and Exit:**  
-  
+Save and Exit.    
   
 **Test the config & Restart nginx:**  
 `sudo service nginx configtest && service nginx restart`  
-  
   
 ### 6. Create the docker-compose.yml file  
 This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  
@@ -252,11 +246,9 @@ hubot:
 * Edit the ROCKETCHAT_URL to be your *public* IP address. Keep the port (3000) the same.
 * Edit ROCKETCHAT_USER, ROCKETCHAT_PASSWORD, and BOT_NAME.  
   
-**Save and Exit:**  
-  
+Save and Exit.  
   
 [![docker-compose.yml](https://www.imageforge.us/images/eb21ece2052d7c2bdec5dc218c3b2a52.png)](https://www.imageforge.us/image/60FSj)  
-  
   
 ### 7. Automatic Startup & Crash Recovery
 We want rocketchat and hubot to automatically come online after a server restart, or if something else causes the chat app to crash / exit. For these reasons we'll create an "upstart" script, telling it to launch our chat / bot apps once the docker main binary is finished loading. With the 'respawn' option, whenever the main script/exec exits, without the goal of the job having been changed to stop, the job will be started again. For all of the different upstart options available, see: http://upstart.ubuntu.com/cookbook/  
@@ -282,8 +274,7 @@ done
 end script  
 ```  
   
-**Save and Exit:**  
-  
+Save and Exit.    
   
 ### 8. Reboot and Status check
 We're ready to start the show! With luck, you should be able to reboot, and the chat system will come online by itself. The first time the system runs, it will have to download a bunch of docker image files. You won't see this occurring when you log back in. It's important to allow the downloads to complete without interruption.   

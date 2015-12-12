@@ -251,7 +251,7 @@ hubot:
 Save and Exit.  
   
 ### 7. Automatic Startup & Crash Recovery  
-**Create the upstart script for MongoDB**  
+**Create the upstart job for MongoDB**  
 `sudo nano /etc/init/rocketchat_mongo.conf`  
     
 ```
@@ -276,7 +276,7 @@ end script
   
 Save and Exit.    
   
-**Create the upstart script for Rocketchat**  
+**Create the upstart job for Rocketchat**  
 `sudo nano /etc/init/rocketchat_app.conf`  
   
 ```

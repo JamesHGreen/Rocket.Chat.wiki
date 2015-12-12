@@ -163,15 +163,10 @@ Delete the default config from this file first by selecting all, then delete (cu
 Next, from the example below, copy & paste the entire configuration. Right click on the terminal in nano, and paste it into the now-blank file. Edit the server name and proxy_pass to reflect your own details.   
  
 ```   
-# Upstreams
-upstream backend {
-    server 127.0.0.1:3000;
-}
-
-    # HTTPS Server
+# HTTPS Server
     server {
         listen 443 ssl;
-        server_name chat.inumio.com;
+        server_name chat.inum.io;
     
         error_log /var/log/nginx/rocketchat.error.log;
 
@@ -180,7 +175,7 @@ upstream backend {
         ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # don’t use SSLv3 ref: POODLE
     
         location / {
-            proxy_pass http://chat.inumio.com:3000/;
+            proxy_pass http://chat.inum.io:3000/;
             proxy_http_version 1.1;
             proxy_set_header Upgrade $http_upgrade;
             proxy_set_header Connection "upgrade";

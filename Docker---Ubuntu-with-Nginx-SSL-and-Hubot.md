@@ -61,6 +61,7 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
 **If you ever need to turn off the firewall:**  
 `sudo ufw disable`  
   
+  
 ### 2. Securing the server: Fail2ban (optional, recommended)
 Fail2ban is an intrusion prevention software framework which protects computer servers from brute-force attacks.   
   
@@ -94,6 +95,7 @@ Note: We're using version 1.4.2 for this guide. If you wish to try a newer versi
   
 [![docker-compose --version](https://www.imageforge.us/images/6e4edc088bb154065d8f11c584ccd108.png)](https://www.imageforge.us/image/60WFX)  
   
+  
 ### 4. Editing the hosts file  
 In order for our chat app to properly function, we need to change our hosts file by editing the IP address for our hostname, mapping it to the local address. This file will probably have two entries.  One will map the IP 127.0.0.1 to localhost, the other will map your publicly routable IP to your hostname.  
   
@@ -111,6 +113,7 @@ We need to change our publicly routed IP (165.114.165.21) to the local address. 
 **Save and Exit:**  
 Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
+  
 ### 5. Installing Nginx SSL Reverse Proxy
 NGINX (pronounced "Engine X") is a reverse proxy server that is installed in a server network. Typically, reverse proxies are used in front of web servers. In this case, we're installing nginx in front of the Rocket Chat docker instance. Nginx can act as SSL acceleration software and offload the web servers by caching static content, such as images, css, js, static html pages, and can optimize and compress the content to speed up the load time.  
   
@@ -126,7 +129,6 @@ We'll install your commercial SSL cert by simply copy / pasting it into the appr
 Open the private key and Copy the entire private key text-block from the file that was generated when you created the CSR. Right click on the terminal window and select paste to paste it into nano.
 
 **Save and Exit:**  
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename. 
 
 **Install the SSL certificate (note that this goes in certificate._crt_, not ._key_):**  
 `sudo nano /etc/nginx/certificate.crt`  
@@ -134,8 +136,8 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 Open the SSL Certificate provided by the SSL vendor (will probably have a .crt or .pem extension) and copy the entire text-block. Right click on the terminal window and select paste to paste it into nano.
   
 **Save and Exit:**  
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
-
+  
+  
 #### 5b. Self-Signed SSL:  
 If you bought an SSL cert and installed it via the steps above, skip this step. Below, I will cover how to install a self-signed SSL cert.    
   
@@ -147,7 +149,7 @@ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/cert
 **Follow the prompts.** Tip: It is very important that the Common Name be set appropriately. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
   
 **Save and Exit:**  
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
+  
   
 #### 5c. Set Permissions & Configure NGINX  
 **Set permissions:**  
@@ -159,9 +161,7 @@ Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filen
 **Configure Nginx:**  
 `sudo nano /etc/nginx/sites-enabled/default`  
   
-Delete the default config from this file first by selecting all, then delete (cut). Using nano, to select all text, place your cursor at the beginning of the text you want to select. Press **ALT-A** once, and then arrow down to move to the end of the text you want to select. Now press **CTRL-K** to delete / cut your selection.  
- 
-Next, from the example below, copy & paste the entire configuration. Right click on the terminal in nano, and paste it into the now-blank file. Edit the server name and proxy_pass to reflect your own details.   
+Delete everything in this file, then paste in the following:   
  
 ```   
 # HTTPS Server
@@ -195,11 +195,15 @@ Next, from the example below, copy & paste the entire configuration. Right click
     }
 ```  
   
-**Save and Exit:**
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
+**Edit the config**  
+Edit the server name and proxy_pass to reflect your own details.   
+  
+**Save and Exit:**  
+  
   
 **Test the config & Restart nginx:**  
 `sudo service nginx configtest && service nginx restart`  
+  
   
 ### 6. Create the docker-compose.yml file  
 This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  
@@ -249,7 +253,7 @@ hubot:
 * Edit ROCKETCHAT_USER, ROCKETCHAT_PASSWORD, and BOT_NAME.  
   
 **Save and Exit:**  
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
+  
   
 [![docker-compose.yml](https://www.imageforge.us/images/eb21ece2052d7c2bdec5dc218c3b2a52.png)](https://www.imageforge.us/image/60FSj)  
   
@@ -279,7 +283,6 @@ end script
 ```  
   
 **Save and Exit:**  
-Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.  
   
   
 ### 8. Reboot and Status check

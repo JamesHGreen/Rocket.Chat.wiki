@@ -247,10 +247,7 @@ hubot:
   
 Save and Exit.  
   
-[![docker-compose.yml](https://www.imageforge.us/images/eb21ece2052d7c2bdec5dc218c3b2a52.png)](https://www.imageforge.us/image/60FSj)  
-  
-### 7. Automatic Startup & Crash Recovery
-    
+### 7. Automatic Startup & Crash Recovery  
 **Create the upstart script:**  
 `sudo nano /etc/init/rocketchat.conf`  
   

@@ -197,7 +197,10 @@ Edit the server name and proxy_pass to reflect your own details.
 Save and Exit.    
   
 **Test the config & Restart nginx:**  
-`sudo service nginx configtest && service nginx restart`  
+`sudo service nginx configtest && sudo service nginx restart`  
+  
+**TIP: You can pinpoint problems in your nginx config using the following command**  
+`sudo nginx -t`  
   
 ### 6. Create the docker-compose.yml file  
 This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  

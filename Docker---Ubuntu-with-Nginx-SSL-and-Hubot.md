@@ -143,7 +143,7 @@ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/cert
   
 Save and Exit.  
   
-#### 5c. Set Permissions & Configure NGINX  
+#### 5c. Set Key Permissions, Dhparams, Configure NGINX  
 **Set permissions:**  
 `sudo chmod 400 /etc/nginx/certificate.key`  
   

@@ -206,9 +206,7 @@ Save and Exit.
   
 **Create the docker-compose.yml file:**  
 `sudo nano /var/www/rocket.chat/docker-compose.yml`  
-  
-Select the entire text-block from the example below, and copy it. Right click in the terminal and paste it into the blank file.  
-      
+        
 ```
 db:
   image: mongo

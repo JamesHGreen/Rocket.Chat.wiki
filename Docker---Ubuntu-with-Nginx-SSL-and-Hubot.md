@@ -94,8 +94,6 @@ If your hostname.domain.tld is mapped to a publicly routable IP, it needs to be 
 127.0.0.1    chat.inumio.com          chat
 ```
   
-[![/etc/hosts after](https://www.imageforge.us/images/07be886857616599fa0068a696f53fa4.png)](https://www.imageforge.us/image/60SxI)  
-  
 Save and Exit. (Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.)    
   
 ### 5. Installing Nginx SSL Reverse Proxy

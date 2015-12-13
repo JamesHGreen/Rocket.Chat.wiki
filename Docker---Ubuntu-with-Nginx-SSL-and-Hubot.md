@@ -95,19 +95,17 @@ If your hostname.domain.tld is mapped to a publicly routable IP, it needs to be 
   
 Save and Exit. (Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.)    
   
-### 5. Installing Nginx SSL Reverse Proxy
-NGINX (pronounced "Engine X") is a reverse proxy server that is installed in a server network. Typically, reverse proxies are used in front of web servers. In this case, we're installing nginx in front of the Rocket Chat docker instance. Nginx can act as SSL acceleration software and offload the web servers by caching static content, such as images, css, js, static html pages, and can optimize and compress the content to speed up the load time.  
-  
-**First, we install Nginx:**  
+### 5. Installing Nginx & SSL certificate
+**Install Nginx**  
 `sudo apt-get install nginx`  
 
 #### 5a. Using a commercial SSL cert:  
-We'll install your commercial SSL cert by simply copy / pasting it into the appropriate files. If you haven't yet purchased one, you will first need to generate a CSR (Certificate Signing Request), which is outside the scope of this tutorial, however, any good SSL vendor will have detailed instructions on how to generate a CSR using openSSL. If you want to use a self-signed SSL cert instead, skip this part and continue at "Self-Signed SSL" below.  
+If you want to use a self-signed SSL cert instead, skip this part and continue at "Self-Signed SSL" below.  
   
 **Install the private key (created when you generated the CSR):**  
 `sudo nano /etc/nginx/certificate.key`  
   
-Open the private key and Copy the entire private key text-block from the file that was generated when you created the CSR. Right click on the terminal window and select paste to paste it into nano.
+Open the private key and Copy the entire private key text-block from the file that was generated when you created the CSR. Right click on the terminal window and select paste to paste it into nano. Alternatively, if you have a tool such as filezilla, you can use it via SSH over FTP to upload your cert and key files instead of copy / paste.
 
 Save and Exit.  
 
@@ -119,14 +117,16 @@ Open the SSL Certificate provided by the SSL vendor (will probably have a .crt o
 Save and Exit.  
   
 #### 5b. Self-Signed SSL:  
-If you bought an SSL cert and installed it via the steps above, skip this step. Below, I will cover how to install a self-signed SSL cert.    
-  
+If you bought an SSL cert and installed it via the steps above, skip this step.  
+    
 **Create and install a self-signed SSL certificate:**  
 ```  
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/certificate.key -out /etc/nginx/certificate.crt
 ```  
     
-**Follow the prompts.** Tip: It is very important that the Common Name be set appropriately. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
+**Follow the prompts.**  
+  
+Tip: It is important that the Common Name be set properly. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
   
 Save and Exit.  
   
@@ -146,7 +146,7 @@ Delete everything in this file, then paste in the following:
 # HTTPS Server
     server {
         listen 443 ssl;
-        server_name chat.inum.io;
+        server_name chat.inumio.com;
     
         error_log /var/log/nginx/rocketchat.error.log;
 
@@ -160,7 +160,7 @@ Delete everything in this file, then paste in the following:
         ssl_session_timeout 180m;
     
         location / {
-            proxy_pass http://chat.inum.io:3000/;
+            proxy_pass http://chat.inumio.com:3000/;
             proxy_http_version 1.1;
             proxy_set_header Upgrade $http_upgrade;
             proxy_set_header Connection "upgrade";
@@ -175,7 +175,7 @@ Delete everything in this file, then paste in the following:
 ```  
   
 **Edit the config**  
-Edit the server name and proxy_pass to reflect your own details.   
+Change the server name and proxy_pass to reflect your own details.   
   
 Save and Exit.    
   

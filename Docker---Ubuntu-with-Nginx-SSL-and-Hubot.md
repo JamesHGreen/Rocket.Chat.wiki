@@ -294,8 +294,8 @@ respawn limit 99 5
 chdir /var/www/rocket.chat
 
 script
-    # Do the thing
-    exec /usr/local/bin/docker-compose up -d rocketchat
+    # Bring up rocketchat app and hubot
+    exec /usr/local/bin/docker-compose up -d rocketchat hubot
 end script
 ```
   

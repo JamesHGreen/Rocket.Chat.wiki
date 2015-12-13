@@ -151,9 +151,9 @@ Save and Exit.
 `sudo openssl dhparam -out /etc/nginx/dhparams.pem 2048`  
   
 **Configure Nginx:**  
-`sudo nano /etc/nginx/sites-enabled/default`  
+`sudo nano /etc/nginx/sites-available/default`  
   
-Delete everything in this file, then paste in the following:   
+Delete the example in this file, and paste in the following:   
  
 ```   
 # HTTPS Server
@@ -378,7 +378,7 @@ A: You need to configure SMTP parameters via the Administration UI (from inside 
 _I can't bring up my chat page in the browser using HTTPS!_  
   
 **POSSIBLE SOLUTIONS:**  
-If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 & 5 of this guide. Make sure you've correctly entered the data in the hosts file, as well as in the nginx sites-enabled default file.  
+If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 & 5 of this guide. Make sure you've correctly entered the data in the hosts file, as well as in the /etc/nginx/sites-available/default file.  
   
 **Check the Firewall policy to make sure port 443 is open**   
 `sudo ufw status`  

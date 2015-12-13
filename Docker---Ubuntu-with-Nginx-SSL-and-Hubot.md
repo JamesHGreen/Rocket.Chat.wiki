@@ -30,8 +30,6 @@ This guide is written assuming that you're starting with:
 * properly configured DNS that resolves requests to your domain name
 * basic knowledge of how to connect to a linux host via SSH, and how to use the terminal for entering commands
   
-It is recommended to **first install and test your rocket chat deployment** before adding or changing the server role(s). In other words, lets get Rocket Chat working properly before you add other stuff, like an email server, etc.  
-  
 ### 1. Securing the server: Firewall basics (optional, recommended)
 First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be installed by default in Ubuntu, but if it’s not, you can install the package using apt-get. **IMPORTANT:** We're going to add a firewall rule to permit your SSH connection on port 22/tcp. That is the default SSH port. If you have changed it to something else, you must modify the rule below to reflect your required port number. Failure to do so will break your SSH connection and lock you out of the server as soon as you enable the firewall! 
 
@@ -44,7 +42,7 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
   
 **Set the service rules (SSH / HTTP / HTTPS):**  
 `sudo ufw allow 22/tcp`  
-`sudo ufw allow 3000/tcp` (This is only needed for troubleshooting and can be skipped for now)
+`sudo ufw allow 3000/tcp` (This is only needed for troubleshooting connectivity and can be skipped for now)
 `sudo ufw allow 443/tcp`  
   
 **Enable the firewall:**  
@@ -69,9 +67,7 @@ Fail2ban is an intrusion prevention software framework which protects computer s
 Press **Y** when prompted to proceed with the install.  
   
 ### 3. Installing Docker and Docker-Compose
-Some VPS providers, such as OVH and others, provide pre-made images of Docker and Ubuntu 14.04 (64 bit) Server available for installation on your VPS when you set it up. I'm using the OVH "Docker ubuntu 14.04 server" image. If you don't have any pre-made images available, that's OK, you can install docker and docker-compose manually.  
-  
-**If you didn't use a pre-made Docker-OS, install Docker:**  
+**Install Docker**  
 https://docs.docker.com/linux/step_one/
   
 **Install Docker-Compose version 1.4.2 (64 bit) via cURL**  
@@ -82,27 +78,21 @@ sudo curl -L https://github.com/docker/compose/releases/download/1.4.2/docker-co
 **Set the executable permissions:**  
 `sudo chmod +x /usr/local/bin/docker-compose`  
   
-Note: If you get a "Permission denied" error, your `/usr/local/bin` directory probably isn't writable and you'll need to install Compose as the superuser. Run `sudo -i`, then the two commands above, then `exit`. (credit: docker compose docs)  
-
-Note: We're using version 1.4.2 for this guide. If you wish to try a newer version, you will need to edit the cURL command to reflect the alternate version number.   
+Notes: We're using version 1.4.2 for this guide. If you wish to try a newer version, you will need to edit the cURL command to reflect the alternate version number. If you get a "Permission denied" error, your `/usr/local/bin` directory probably isn't writable and you'll need to install Compose as the superuser. Run `sudo -i`, then the two commands above, then `exit`. (credit: docker compose docs)  
   
-**Confirm docker-compose is properly installed:**  
+**Confirm docker-compose is properly installed**  
 `sudo docker-compose --version`  
-  
-[![docker-compose --version](https://www.imageforge.us/images/6e4edc088bb154065d8f11c584ccd108.png)](https://www.imageforge.us/image/60WFX)  
-  
-  
+   
 ### 4. Editing the hosts file  
-In order for our chat app to properly function, we need to change our hosts file by editing the IP address for our hostname, mapping it to the local address. This file will probably have two entries.  One will map the IP 127.0.0.1 to localhost, the other will map your publicly routable IP to your hostname.  
-  
-Our original hosts file looked like this:  
-  
-[![/etc/hosts before](https://www.imageforge.us/images/839e0cbd0fd33a3ad532bd58aa6d47ff.png)](https://www.imageforge.us/image/60Czd)  
-  
-We need to change our publicly routed IP (165.114.165.21) to the local address. Your IP may be either public or private, and will be different than mine shown in the example. The important part is to change it from whatever it is, to the local address. Leave the line containing localhost undisturbed.  
-  
+If your hostname.domain.tld is mapped to a publicly routable IP, it needs to be set to your local address, for example, 127.0.0.1. Please note that the order in which localhost and your hostname are placed in this file is important; make sure localhost is first.
+ 
 **Edit the hosts file:**  
 `sudo nano /etc/hosts`  
+  
+```
+127.0.0.1    localhost.localdomain    localhost
+127.0.0.1    chat.inumio.com          chat
+```
   
 [![/etc/hosts after](https://www.imageforge.us/images/07be886857616599fa0068a696f53fa4.png)](https://www.imageforge.us/image/60SxI)  
   

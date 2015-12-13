@@ -202,7 +202,6 @@ Save and Exit.
   
 ### 6. Create the docker-compose.yml file & local directories 
 **Create the directories:**  
-`sudo mkdir -p /var/www/rocket.chat/uploads`  
 `sudo mkdir -p /var/www/rocket.chat/data/runtime/db`  
 `sudo mkdir -p /var/www/rocket.chat/data/dump`  
   
@@ -219,8 +218,6 @@ db:
 
 rocketchat:
   image: rocketchat/rocket.chat
-  volumes:
-    - ./uploads:/app/uploads
   environment:
     - MONGO_URL=mongodb://db:27017/rocketchat
     - ROOT_URL=https://chat.inumio.com

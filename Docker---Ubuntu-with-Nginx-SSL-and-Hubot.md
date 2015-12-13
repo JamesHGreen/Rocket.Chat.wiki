@@ -384,7 +384,7 @@ http://www.yamllint.com/ simply copy the contents of docker-compose.yml and past
 `cd /var/www/rocket.chat`  
 `/usr/local/bin/docker-compose up`  
   
-Check for errors. If you're in doubt, try editing the docker-compose.yml file again, checking for broken formatting, or illegal characters, etc. If docker-compose doesn't throw an error, and instead launches the job, then the problem is somewhere in the upstart script. 
+If docker-compose doesn't throw an error, and instead launches the job, then the problem is possibly in the upstart script. 
   
 **Check upstart jobs for log errors**  
 `cd /var/log/upstart`  

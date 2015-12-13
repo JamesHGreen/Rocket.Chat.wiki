@@ -29,6 +29,8 @@ This guide is written assuming that you're starting with:
 * properly configured DNS that resolves requests to your domain name
 * basic knowledge of how to connect to a linux host via SSH, and how to use the terminal for entering commands
   
+---------------------------------------------------------------  
+  
 ### 1. Securing the server: Firewall basics (optional, recommended)
 First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be installed by default in Ubuntu, but if it’s not, you can install the package using apt-get. **IMPORTANT:** We're going to add a firewall rule to permit your SSH connection on port 22/tcp. That is the default SSH port. If you have changed it to something else, you must modify the rule below to reflect your required port number. Failure to do so will break your SSH connection and lock you out of the server as soon as you enable the firewall! 
 
@@ -423,8 +425,12 @@ If you're running low on system resources, such as RAM, this can cause problems 
   
 With TOP running, try to replicate the problem while watching TOP for high loads, overloaded CPU, etc.  While Rocketchat can be run on a single core with 512MB of memory, that's really not enough for stable performance. If you're seeing high values in TOP, consider upgrading your server to at least 1GB or RAM, or more.  
   
+---------------------------------------------------------------  
+  
 ### 11. TODO:  
 * Add section for updating & backing up  
+  
+---------------------------------------------------------------  
   
 ### 12. KNOWN ISSUES:  
 * [FIXED] Issue #978: Avatars not saving, or crashing the server. https://github.com/RocketChat/Rocket.Chat/issues/978

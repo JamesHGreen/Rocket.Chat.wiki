@@ -10,18 +10,18 @@ For people new to docker here's a quick primer: Docker is a program to allow oth
 This guide is designed for everyone, however, it is intentionally detailed to help new users who may need a little extra guidance. If you're experienced with things like docker, nginx, etc. you may prefer one of the other deployment guides found elsewhere on this wiki.    
   
 ### What we'll cover in this guide:
-[1. Securing the server: Firewall basics (optional)] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#1-securing-the-server-firewall-basics-optional-recommended)  
-[2. Securing the server: Fail2Ban IDS (optional)] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#2-securing-the-server-fail2ban-optional-recommended)  
-[3. Installing Docker and Docker-Compose] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#3-installing-docker-and-docker-compose)  
-[4. Editing the hosts file] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#4-editing-the-hosts-file)  
-[5. Installing Nginx SSL Reverse Proxy] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#5-installing-nginx--ssl-certificate)  
-[6. Creating docker-compose.yml] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#6-create-the-docker-composeyml-file--local-directories)  
-[7. Automatic start-up, and crash recovery] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#7-automatic-startup--crash-recovery)  
-[8. Reboot & Status check] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#8-reboot-and-status-check)  
-[9. Registering & Configuring Hubot, the chat robot] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#9-registering--configuring-hubot-the-chat-robot)  
-[10. FAQ & Troubleshooting] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#10-trouble-shooting--faq)  
-[11. TODO] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#11-todo)  
-[12. Known Issues] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#12-known-issues)  
+1. [Securing the server: Firewall basics (optional)] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#1-securing-the-server-firewall-basics-optional-recommended)  
+2. [Securing the server: Fail2Ban IDS (optional)] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#2-securing-the-server-fail2ban-optional-recommended)  
+3. [Installing Docker and Docker-Compose] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#3-installing-docker-and-docker-compose)  
+4. [Editing the hosts file] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#4-editing-the-hosts-file)  
+5. [Installing Nginx SSL Reverse Proxy] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#5-installing-nginx--ssl-certificate)  
+6. [Creating docker-compose.yml] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#6-create-the-docker-composeyml-file--local-directories)  
+7. [Automatic start-up, and crash recovery] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#7-automatic-startup--crash-recovery)  
+8. [Reboot & Status check] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#8-reboot-and-status-check)  
+9. [Registering & Configuring Hubot, the chat robot] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#9-registering--configuring-hubot-the-chat-robot)  
+10. [FAQ & Troubleshooting] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#10-trouble-shooting--faq)  
+11. [TODO] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#11-todo)  
+12. [Known Issues] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#12-known-issues)  
   
 ### Prerequisites:
 This guide is written assuming that you're starting with:  
@@ -371,7 +371,7 @@ If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 &
 https://www.digicert.com/help/  
   
 **PROBLEM:**  
-I rebooted and waited forever for docker to download everything and start the chat room. NOTHING happened. It's like it didn't even try!  
+_I rebooted and waited forever for docker to download everything and start the chat room. NOTHING happened. It's like it didn't even try!_  
   
 **POSSIBLE SOLUTION:**  
 If there are errors in the docker-compose.yml file, it will fail to bring up the rocketchat app. Improperly formatted yml will cause problems. 
@@ -391,6 +391,16 @@ If docker-compose doesn't throw an error, and instead launches the job, then the
 `sudo cat rocketchat_app.log`  
   
 Look for any errors in the output of those last two commands, which show the log contents of the upstart jobs we created in step 7.  
+  
+**PROBLEM:**  
+_When I upload a file the server crashes!_
+  
+**POSSIBLE SOLUTION:**  
+If you're running low on system resources, such as RAM, this can cause problems with not just performance, but stability. Make sure that you're not running out of memory, or have any other choke points, like not enough CPU, etc. One way to check, is to issue the following command via SSH (or console) which runs TOP, a utility that will show valuable information about system resources and processes.  
+  
+`sudo TOP`  
+  
+With TOP running, try to replicate the problem while watching TOP for high loads, overloaded CPU, etc.  While Rocketchat can be run on a single core with 512MB of memory, that's really not enough for stable performance. If you're seeing high values in TOP, consider upgrading your server to at least 1GB or RAM, or more.  
   
 ### 11. TODO:  
 * Add section for updating & backing up  

@@ -311,9 +311,12 @@ Next, let's try opening the web browser and going to your new chat room. Provide
 `https://chat.inumio.com`  
   
 **If for some reason that fails, try HTTP:**  
-`sudo ufw allow 3000/tcp` (allow it in the firewall ACL first)  
-`sudo ufw reload` (Make sure the policy is updated)  
-`http://chat.inumio.com:3000` (try this in your browser)  
+**Open port 3000/tcp in the firewall, and reload to set the new policy**  
+`sudo ufw allow 3000/tcp`  
+`sudo ufw reload`   
+  
+**Try accessing in your web browser via HTTP**  
+`http://chat.inumio.com:3000`  
   
 **PROBLEM?** See Section 10: Troubleshooting 
   
@@ -323,8 +326,7 @@ By default, the first account to register on Rocket Chat becomes the admin, so i
 _Great! I'm in, but the bot is nowhere to be seen!_   
   
 No worries! In order to get your bot up and running, we must register it…   
-  
-  
+    
 ### 9. Registering & Configuring Hubot, the chat robot  
 Previously, we created the docker-compose.yml file. It's this file where we defined the basic attributes for hubot. We set the bot name, password, room to join, and scripts to run. Before the bot can join the chat room, we must manually register the bot using the configuration details we provided in docker-compose.yml. Log out, if you're logged in to the chat room.  
   

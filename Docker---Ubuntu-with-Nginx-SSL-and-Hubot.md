@@ -351,10 +351,12 @@ For basic command help, in the chat message box, type BOTNAME help (where BOTNAM
 Q: _It works! But how do I add more functionality to the bot?_  
 A: You can add more scripts to the bot by adding them to the EXTERNAL_SCRIPTS definitions: `nano /var/www/rocket.chat/docker-compose.yml`  
   
-Q: _What else can the bot do?_  
-A: Find out more about hubot scripts here: https://github.com/RocketChat/hubot-rocketchat and here:https://github.com/hubot-scripts  
+Find out more about hubot scripts here: https://github.com/RocketChat/hubot-rocketchat and here:https://github.com/hubot-scripts. Some of the available scripts for example: hubot-help, hubot-isup, hubot-4chan, hubot-strawpoll, hubot-seen, hubot-weather, hubot-hackerman, hubot-links, hubot-greetings, hubot-tell, hubot-geo, hubot-decides, hubot-praise, hubot-hello-ninja, hubot-thank-you, hubot-cool-ascii-faces, hubot-insulter, hubot-reddit
+
+Q: _How do I get email working?_  
+A: You need to configure SMTP parameters via the Administration UI (from inside rocketchat).
   
-Some of the available scripts for example: hubot-help, hubot-isup, hubot-4chan, hubot-strawpoll, hubot-seen, hubot-weather, hubot-hackerman, hubot-links, hubot-greetings, hubot-tell, hubot-geo, hubot-decides, hubot-praise, hubot-hello-ninja, hubot-thank-you, hubot-cool-ascii-faces, hubot-insulter, hubot-reddit  
+
   
 #### TROUBLESHOOTING  
 **PROBLEM:**  
@@ -363,30 +365,33 @@ _I can't bring up my chat page in the browser using HTTPS!_
 **POSSIBLE SOLUTIONS:**  
 If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 & 5 of this guide. Make sure you've correctly entered the data in the hosts file, as well as in the nginx sites-enabled default file.  
   
-**Check the hosts file:**   
-`sudo nano /etc/hosts`  
+**Check the Firewall policy to make sure port 443 is open**   
+`sudo ufw status`  
   
-**Check the nginx sites-enabled default file:**    
-`sudo nano /etc/nginx/sites-enabled/default`  
+**Check your SSL installation**  
+https://www.digicert.com/help/  
   
-**Check to make sure the private key isn't empty, or malformed:**  
-`nano /etc/nginx/certificate.key`  
-    
-**Check to make sure the SSL cert isn't empty, or malformed:**  
-`sudo nano /etc/nginx/certificate.crt`  
-
 **PROBLEM:**  
 I rebooted and waited forever for docker to download everything and start the chat room. NOTHING happened. It's like it didn't even try!  
   
 **POSSIBLE SOLUTION:**  
-The entire show happens when the init script is called at boot. Commonly if the script tells docker-compose to spin up an instance, and that instance has errors in the docker-compose.yml file, it will fail. The yml file is picky about formatting! If you have too much indent before the entries: fail. Too few: fail. Accidentally sneeze and hit a key: fail.  
+If there are errors in the docker-compose.yml file, it will fail to bring up the rocketchat app. Improperly formatted yml will cause problems. 
   
-If you copy the example above exactly, (editing where it says, of course) it should work. The next place to check would be to see what the output is when you tell docker-compose to spin it up manually:  
+**Test your YML**  
+http://www.yamllint.com/ simply copy the contents of docker-compose.yml and paste into the tool.  
   
+**Try to start it manually**  
 `cd /var/www/rocket.chat`  
 `/usr/local/bin/docker-compose up`  
   
-Check for errors. If you're in doubt, try editing the docker-compose.yml file again, checking for broken formatting, or illegal characters, etc. If docker-compose doesn't throw an error, and instead launches the job, then the problem is somewhere in your restart script. Go back and check it for errors.  
+Check for errors. If you're in doubt, try editing the docker-compose.yml file again, checking for broken formatting, or illegal characters, etc. If docker-compose doesn't throw an error, and instead launches the job, then the problem is somewhere in the upstart script. 
+  
+**Check upstart jobs for log errors**  
+`cd /var/log/upstart`  
+`cat rocketchat_mongo.log`  
+`cat rocketchat_app.log`  
+  
+Look for any errors in the output of those last two commands, which show the log contents of the upstart jobs we created in step 7.  
   
 ### 11. TODO:  
 * Add section for updating & backing up  

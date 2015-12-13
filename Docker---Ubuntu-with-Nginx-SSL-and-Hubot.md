@@ -270,7 +270,7 @@ chdir /var/www/rocket.chat
 
 script
     # Showtime
-    exec /usr/local/bin/docker-compose up -d mongo
+    exec /usr/local/bin/docker-compose up db
 end script
 ```  
   
@@ -295,7 +295,7 @@ chdir /var/www/rocket.chat
 
 script
     # Bring up rocketchat app and hubot
-    exec /usr/local/bin/docker-compose up -d rocketchat hubot
+    exec /usr/local/bin/docker-compose up rocketchat hubot
 end script
 ```
   

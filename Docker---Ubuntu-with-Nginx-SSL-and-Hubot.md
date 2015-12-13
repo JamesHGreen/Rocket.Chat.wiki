@@ -55,6 +55,8 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
 **If you ever need to turn off the firewall:**  
 `sudo ufw disable`  
   
+---------------------------------------------------------------  
+  
 ### 2. Securing the server: Fail2ban (optional, recommended)
 Fail2ban is an intrusion prevention software framework which protects computer servers from brute-force attacks.   
   
@@ -63,6 +65,8 @@ Fail2ban is an intrusion prevention software framework which protects computer s
 `sudo apt-get install fail2ban`  
   
 Press **Y** when prompted to proceed with the install.  
+  
+---------------------------------------------------------------  
   
 ### 3. Installing Docker and Docker-Compose
 **Install Docker**  
@@ -80,7 +84,9 @@ sudo curl -L https://github.com/docker/compose/releases/download/1.4.2/docker-co
   
 **Confirm docker-compose is properly installed**  
 `sudo docker-compose --version`  
-   
+  
+---------------------------------------------------------------  
+  
 ### 4. Editing the hosts file  
 If your hostname.domain.tld is mapped to a publicly routable IP, it needs to be set to your local address, for example, 127.0.0.1. Please note that the order in which localhost and your hostname are placed in this file is important; make sure localhost is first.
  
@@ -93,6 +99,8 @@ If your hostname.domain.tld is mapped to a publicly routable IP, it needs to be 
 ```
   
 Save and Exit. (Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save as current filename.)    
+  
+---------------------------------------------------------------  
   
 ### 5. Installing Nginx & SSL certificate
 **Install Nginx**  
@@ -115,6 +123,8 @@ Open the SSL Certificate provided by the SSL vendor (will probably have a .crt o
   
 Save and Exit.  
   
+---------------------------------------------------------------  
+  
 #### 5b. Self-Signed SSL:  
 If you bought an SSL cert and installed it via the steps above, skip this step.  
     
@@ -128,6 +138,8 @@ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/cert
 Tip: It is important that the Common Name be set properly. Enter your fully qualified domain name (FQDN) here or, if you don’t have FQDN, use your public IP address. For example, my FQDN for the chat server is `chat.inumio.com`  
   
 Save and Exit.  
+  
+---------------------------------------------------------------  
   
 #### 5c. Set Key Permissions, Dhparams, Configure NGINX  
 **Set permissions:**  
@@ -184,6 +196,8 @@ Save and Exit.
 **TIP:** You can pinpoint problems in your nginx config using the following command  
 `sudo nginx -t`  
   
+---------------------------------------------------------------  
+  
 ### 6. Create the docker-compose.yml file & local directories 
 **Create the directories:**  
 `sudo mkdir -p /var/www/rocket.chat/uploads`  
@@ -237,6 +251,8 @@ hubot:
   
 Save and Exit.  
   
+---------------------------------------------------------------  
+  
 ### 7. Automatic Startup & Crash Recovery  
 **Create the upstart job for MongoDB**  
 `sudo nano /etc/init/rocketchat_mongo.conf`  
@@ -288,6 +304,8 @@ end script
   
 Save and Exit.    
   
+---------------------------------------------------------------  
+  
 ### 8. Reboot and Status check
 We're ready to start the show! With luck, you should be able to reboot, and the chat system will come online by itself. The first time the system runs, it will have to download a bunch of docker image files. You won't see this occurring when you log back in. It's important to allow the downloads to complete without interruption.   
   
@@ -325,7 +343,9 @@ By default, the first account to register on Rocket Chat becomes the admin, so i
 _Great! I'm in, but the bot is nowhere to be seen!_   
   
 No worries! In order to get your bot up and running, we must register it…   
-    
+  
+---------------------------------------------------------------  
+  
 ### 9. Registering & Configuring Hubot, the chat robot  
 Previously, we created the docker-compose.yml file. It's this file where we defined the basic attributes for hubot. We set the bot name, password, room to join, and scripts to run. Before the bot can join the chat room, we must manually register the bot using the configuration details we provided in docker-compose.yml. Log out, if you're logged in to the chat room.  
   
@@ -342,6 +362,8 @@ Once you're logged in with the new bot account, you can go ahead and set some of
 With the bot account registered, you can force it to join by simply rebooting the server, upon which the init script should automatically launch your chat room, and the bot should join the “General” room.   
   
 For basic command help, in the chat message box, type BOTNAME help (where BOTNAME is your bot's name).  
+  
+---------------------------------------------------------------  
   
 ### 10. Trouble Shooting & FAQ  
   

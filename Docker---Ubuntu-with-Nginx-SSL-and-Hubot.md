@@ -148,7 +148,7 @@ Delete everything in this file, then paste in the following:
         listen 443 ssl;
         server_name chat.inumio.com;
     
-        error_log /var/log/nginx/rocketchat.error.log;
+        error_log /var/log/nginx/rocketchat_error.log;
 
         ssl_certificate /etc/nginx/certificate.crt;
         ssl_certificate_key /etc/nginx/certificate.key;

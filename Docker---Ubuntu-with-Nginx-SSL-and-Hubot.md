@@ -343,7 +343,6 @@ With the bot account registered, you can force it to join by simply rebooting th
   
 For basic command help, in the chat message box, type BOTNAME help (where BOTNAME is your bot's name).  
   
-  
 ### 10. Trouble Shooting & FAQ  
   
 #### FAQ:  
@@ -353,9 +352,7 @@ A: You can add more scripts to the bot by adding them to the EXTERNAL_SCRIPTS de
 Find out more about hubot scripts here: https://github.com/RocketChat/hubot-rocketchat and here:https://github.com/hubot-scripts. Some of the available scripts for example: hubot-help, hubot-isup, hubot-4chan, hubot-strawpoll, hubot-seen, hubot-weather, hubot-hackerman, hubot-links, hubot-greetings, hubot-tell, hubot-geo, hubot-decides, hubot-praise, hubot-hello-ninja, hubot-thank-you, hubot-cool-ascii-faces, hubot-insulter, hubot-reddit
 
 Q: _How do I get email working?_  
-A: You need to configure SMTP parameters via the Administration UI (from inside rocketchat).
-  
-
+A: You need to configure SMTP parameters via the Administration UI (from inside rocketchat).  
   
 #### TROUBLESHOOTING  
 **PROBLEM:**  
@@ -369,6 +366,8 @@ If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 &
   
 **Check your SSL installation**  
 https://www.digicert.com/help/  
+  
+---------------------------------------------------------------  
   
 **PROBLEM:**  
 _I rebooted and waited forever for docker to download everything and start the chat room. NOTHING happened. It's like it didn't even try!_  
@@ -391,6 +390,8 @@ If docker-compose doesn't throw an error, and instead launches the job, then the
 `sudo cat rocketchat_app.log`  
   
 Look for any errors in the output of those last two commands, which show the log contents of the upstart jobs we created in step 7.  
+  
+---------------------------------------------------------------  
   
 **PROBLEM:**  
 _When I upload a file the server crashes!_

@@ -10,19 +10,18 @@ For people new to docker here's a quick primer: Docker is a program to allow oth
 This guide is designed for everyone, however, it is intentionally detailed to help new users who may need a little extra guidance. If you're experienced with things like docker, nginx, etc. you may prefer one of the other deployment guides found elsewhere on this wiki.    
   
 ### What we'll cover in this guide:
-1. Securing the server: Firewall basics (optional)
-2. Securing the server: Fail2Ban IDS (optional)
-3. Installing Docker and Docker-Compose
-4. Editing the hosts file
-5. Installing Nginx SSL Reverse Proxy
-6. Creating docker-compose.yml
-7. Automatic start-up, and crash recovery
-8. Reboot & Status check
-9. Registering & Configuring Hubot, the chat robot
-10. FAQ & Troubleshooting
-11. TODO
-12. Known Issues  
-  
+[1. Securing the server: Firewall basics (optional)] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#1-securing-the-server-firewall-basics-optional-recommended)  
+[2. Securing the server: Fail2Ban IDS (optional)] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#2-securing-the-server-fail2ban-optional-recommended)  
+[3. Installing Docker and Docker-Compose] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#3-installing-docker-and-docker-compose)  
+[4. Editing the hosts file] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#4-editing-the-hosts-file)  
+[5. Installing Nginx SSL Reverse Proxy] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#5-installing-nginx--ssl-certificate)  
+[6. Creating docker-compose.yml] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#6-create-the-docker-composeyml-file--local-directories)  
+[7. Automatic start-up, and crash recovery] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#7-automatic-startup--crash-recovery)  
+[8. Reboot & Status check] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#8-reboot-and-status-check)  
+[9. Registering & Configuring Hubot, the chat robot] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#9-registering--configuring-hubot-the-chat-robot)  
+[10. FAQ & Troubleshooting] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#10-trouble-shooting--faq)  
+[11. TODO] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#11-todo)  
+[12. Known Issues] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#12-known-issues)  
   
 ### Prerequisites:
 This guide is written assuming that you're starting with:  

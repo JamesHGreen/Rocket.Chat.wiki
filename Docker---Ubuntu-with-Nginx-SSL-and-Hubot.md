@@ -40,9 +40,8 @@ First, make sure UFW (Uncomplicated Fire Wall) is installed. It should be instal
 `sudo ufw default deny incoming`  
 `sudo ufw default allow outgoing`  
   
-**Set the service rules (SSH / HTTP / HTTPS):**  
+**Set the service rules (SSH / HTTPS):**  
 `sudo ufw allow 22/tcp`  
-`sudo ufw allow 3000/tcp` (This is only needed for troubleshooting connectivity and can be skipped for now)
 `sudo ufw allow 443/tcp`  
   
 **Enable the firewall:**  
@@ -312,7 +311,9 @@ Next, let's try opening the web browser and going to your new chat room. Provide
 `https://chat.inumio.com`  
   
 **If for some reason that fails, try HTTP:**  
-`http://chat.inumio.com:3000`  
+`sudo ufw allow 3000/tcp` (allow it in the firewall ACL first)  
+`sudo ufw reload` (Make sure the policy is updated)  
+`http://chat.inumio.com:3000` (try this in your browser)  
   
 **PROBLEM?** See Section 10: Troubleshooting 
   

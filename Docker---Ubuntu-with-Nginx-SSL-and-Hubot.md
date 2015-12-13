@@ -198,12 +198,11 @@ Save and Exit.
 **TIP:** You can pinpoint problems in your nginx config using the following command  
 `sudo nginx -t`  
   
-### 6. Create the docker-compose.yml file  
-This is the directory where we'll create the docker-compose.yml file. The docker-compose.yml file is what defines the attributes of the docker instance that's created when it's called.  
-  
+### 6. Create the docker-compose.yml file & local directories 
 **Create the directories:**  
-`sudo mkdir /var/www`  
-`sudo mkdir /var/www/rocket.chat`  	
+`sudo mkdir -p /var/www/rocket.chat/uploads`  
+`sudo mkdir -p /var/www/rocket.chat/data/runtime/db`  
+`sudo mkdir -p /var/www/rocket.chat/data/dump`  
   
 **Create the docker-compose.yml file:**  
 `sudo nano /var/www/rocket.chat/docker-compose.yml`  
@@ -220,6 +219,8 @@ db:
 
 rocketchat:
   image: rocketchat/rocket.chat
+  volumes:
+    - ./uploads:/app/uploads
   environment:
     - MONGO_URL=mongodb://db:27017/rocketchat
     - ROOT_URL=https://chat.inumio.com

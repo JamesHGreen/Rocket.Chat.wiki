@@ -388,8 +388,8 @@ Check for errors. If you're in doubt, try editing the docker-compose.yml file ag
   
 **Check upstart jobs for log errors**  
 `cd /var/log/upstart`  
-`cat rocketchat_mongo.log`  
-`cat rocketchat_app.log`  
+`sudo cat rocketchat_mongo.log`  
+`sudo cat rocketchat_app.log`  
   
 Look for any errors in the output of those last two commands, which show the log contents of the upstart jobs we created in step 7.  
   

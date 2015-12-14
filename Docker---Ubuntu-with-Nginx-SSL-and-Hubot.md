@@ -394,6 +394,13 @@ _I rebooted and waited forever for docker to download everything and start the c
 **POSSIBLE SOLUTION:**  
 If there are errors in the docker-compose.yml file, it will fail to bring up the rocketchat app. Improperly formatted yml will cause problems. 
   
+**Check upstart jobs for log errors**  
+`cd /var/log/upstart`  
+`sudo cat rocketchat_mongo.log`  
+`sudo cat rocketchat_app.log`  
+  
+Look for any errors in the output of those last two commands, which show the log contents of the upstart jobs we created in step 7.  
+    
 **Test your YML**  
 http://www.yamllint.com/ simply copy the contents of docker-compose.yml and paste into the tool.  
   
@@ -402,13 +409,6 @@ http://www.yamllint.com/ simply copy the contents of docker-compose.yml and past
 `/usr/local/bin/docker-compose up`  
   
 If docker-compose doesn't throw an error, and instead launches the job, then the problem is possibly in the upstart script. 
-  
-**Check upstart jobs for log errors**  
-`cd /var/log/upstart`  
-`sudo cat rocketchat_mongo.log`  
-`sudo cat rocketchat_app.log`  
-  
-Look for any errors in the output of those last two commands, which show the log contents of the upstart jobs we created in step 7.  
   
 ---------------------------------------------------------------  
   

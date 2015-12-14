@@ -332,7 +332,7 @@ Next, let's try opening the web browser and going to your new chat room. Provide
 **Try accessing in your web browser via HTTP**  
 `http://chat.inumio.com:3000`  
   
-**PROBLEM?** See Section 10: Troubleshooting 
+**PROBLEM?** See [Section 10: Troubleshooting] (https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot#10-trouble-shooting--faq)  
   
 Once you've successfully reached your chat room login page, you need to register your admin account. 
 By default, the first account to register on Rocket Chat becomes the admin, so if your chat room is public, do this immediately in order to prevent someone else from registering and becoming the administrator.  

@@ -380,6 +380,9 @@ _I can't bring up my chat page in the browser using HTTPS!_
 **POSSIBLE SOLUTIONS:**  
 If you're able to resolve HTTP, but not HTTPS, you need to re-visit sections 4 & 5 of this guide. Make sure you've correctly entered the data in the hosts file, as well as in the /etc/nginx/sites-available/default file.  
   
+**Check the nginx logs for any errors or other clues**  
+`sudo cat /var/log/nginx/error.log`  
+
 **Check the Firewall policy to make sure port 443 is open**   
 `sudo ufw status`  
   

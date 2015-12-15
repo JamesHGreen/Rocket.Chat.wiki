@@ -1,6 +1,5 @@
 # RocketChat Deployment Guide
 ## Docker-Ubuntu 14.04 (64 bit) VPS with Nginx SSL and Hubot
-By [McLaren](https://github.com/MuhClaren)  
   
 ### Introduction:
 This guide will walk you through installation and configuration of a Docker based Rocket Chat instance on Ubuntu 14.04 (64 bit) VPS, using Nginx as a reverse SSL proxy, Hubot chatbot, and necessary scripts for automatic restart and crash recovery.   

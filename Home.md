@@ -20,6 +20,7 @@
 ### Deployment
 - [Docker w/Nginx SSL & Hubot](https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot)
 - [Deploy with docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-with-Docker)
+- [Easy, hands off deployment with Ansible](https://github.com/RocketChat/Rocket.Chat/wiki/Easy,-hands-off-deployment-with-Ansible)
 - [UBUNTU](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-to-UBUNTU)
 - [Other Linux distributions](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
 - [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)

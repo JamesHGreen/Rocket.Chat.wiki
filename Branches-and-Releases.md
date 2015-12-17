@@ -5,9 +5,9 @@ Rocket.Chat maintains two branches for release builds:
 
 The default branch is `develop`.
 
-All contributors create PR against `develop` branch.   Core team will merge these PRs after review down to `develop` branch.
+All contributors create PR against `develop` branch.   Core team (or owners/maintainers of the repository in the case of projects such as iOS and Android native clients) will merge these PRs after review down to `develop` branch.
 
-Every few weeks, core team will:
+Every few weeks, core team (or owners/maintainers) will:
 
 * stop PR merges
 * test features on `develop` branch for a few days

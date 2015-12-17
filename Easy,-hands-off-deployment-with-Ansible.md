@@ -148,7 +148,7 @@ To run the playbook, use the `ansible-playbook` command, like so:
 
 This command could be expressed as "Run the `rocket_chat.yml` playbook with the inventory file `inventory`.".  
 
-Now we just run one command, sit back and watch the magic happen ;)
+Now we just sit back and watch the magic happen ;)
 
 When it's all done, provided all went well and no parameters were changed, you should be able to visit [https://chat.my.domain](.) and be greeted by a wonderful Rocket.Chat logo and login screen!  
 

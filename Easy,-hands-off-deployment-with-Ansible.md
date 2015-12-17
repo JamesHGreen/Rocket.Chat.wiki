@@ -146,7 +146,7 @@ Deploy Rocket.Chat using Ansible
 To run the playbook, use the `ansible-playbook` command, like so:  
 `~/ansible $ ansible-playbook -i inventory rocket_chat.yml`  
 
-This command could be expressed as "Run the `rocket_chat_yml` playbook with the inventory file `inventory`.".  
+This command could be expressed as "Run the `rocket_chat.yml` playbook with the inventory file `inventory`.".  
 
 Now we just run one command, sit back and watch the magic happen ;)
 

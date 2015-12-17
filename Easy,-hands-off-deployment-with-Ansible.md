@@ -57,10 +57,10 @@ So, now you've got Ansible installed, you can get ready to deploy Rocket.Chat!
 - You must have SSH access to the system you want to deploy to as the `root` user.  
 - The system you're deploying to must have Python installed (pretty much comes with most operating systems nowadays, easy to install if not).  
 - The system you're deploying to must run one of the following operating systems:  
-  \-  EL 7 (RHEL/CentOS) 
-  \-  Debian 8 (Jessie) LTS 
+  \-  EL 7 (RHEL/CentOS)  
+  \-  Debian 8 (Jessie) LTS  
   \-  Ubuntu 14.04 LTS  
-  \-  Ubuntu 15.04
+  \-  Ubuntu 15.04  
   
   Future releases of the [official Rocket.Chat Ansible role](https://galaxy.ansible.com/detail#/role/6478) will include other Linux distributions/releases and other operating systems. If you'd like to see your OS of choice supported, feel free to [raise an issue](https://github.com/RocketChat/Rocket.Chat.Ansible/issues) to ask if it can be added.
 

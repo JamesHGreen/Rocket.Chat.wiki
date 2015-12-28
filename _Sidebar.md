@@ -34,6 +34,7 @@
 
 ### Developer Documentation
 - [Branches and Releases](https://github.com/RocketChat/Rocket.Chat/wiki/Branches-and-Releases)
+- [Docker Images Available](https://github.com/RocketChat/Rocket.Chat/wiki/Docker-Images-Available)
 - [Understanding the Code](https://github.com/RocketChat/Rocket.Chat/wiki/Understanding-the-Code)
 - [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)
 - [REST APIs](https://github.com/RocketChat/Rocket.Chat/wiki/REST-APIs)

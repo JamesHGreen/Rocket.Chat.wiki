@@ -12,7 +12,7 @@ Official image - stable, reviewed by Docker committee
 
 ### Latest master build image
 
-This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated from our master (stable) branch.
+This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated from our `master` (stable) branch.
 
 Latest - stable, tested, latest available off our master branch 
 
@@ -24,7 +24,7 @@ https://github.com/RocketChat/Rocket.Chat/wiki/Branches-and-Releases
 
 ### Breeding-edge untested develop build image
 
-This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated from our develop (untested) branch.
+This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated from our `develop` (untested) branch.
 
 Develop - absolute latest, untested, for those who needs to work with latest code 
 

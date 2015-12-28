@@ -6,7 +6,7 @@ At the Official Docker Images repository, we have the Official image.  This repo
  
 https://docs.docker.com/docker-hub/official_repos/
 
-Official image - stable, reviewed by Docker committee rocket.chat
+Official image - stable, reviewed by Docker committee
 
 `docker pull rocket.chat`
 

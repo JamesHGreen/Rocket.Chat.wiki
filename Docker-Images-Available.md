@@ -14,7 +14,7 @@ Official image - stable, reviewed by Docker committee
 
 This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated from our `master` (stable) branch.
 
-Latest - stable, tested, latest available off our master branch 
+Latest - stable and tested
 
 `docker pull rocketchat/rocket.chat:latest`
 

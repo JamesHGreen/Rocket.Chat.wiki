@@ -22,7 +22,7 @@ For a description of our current branching strategy, see:
 
 https://github.com/RocketChat/Rocket.Chat/wiki/Branches-and-Releases
 
-### Breeding-edge untested develop build image
+### Bleeding-edge untested develop build image
 
 This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated from our `develop` (untested) branch.
 

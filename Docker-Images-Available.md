@@ -2,7 +2,7 @@ Rocket.Chat is a rapidly-moving FOSS project. We maintain THREE Docker images fo
 
 ### Official Image
 
-At the Official Docker Images repository, we have the Official image.  This repository is maintained and controlled by Docker:
+In the *Official Docker Images Repository*, we have Rocket.Chat's Official image.  This repository is maintained and controlled by Docker:
  
 https://docs.docker.com/docker-hub/official_repos/
 

@@ -31,7 +31,7 @@
 - [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)
 - [Deploy Rocket.Chat without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
 - [Windows Deployment](https://github.com/RocketChat/Rocket.Chat/wiki/Windows-Deployment)
-- [Updating Docker RC and keep old data](https://github.com/RocketChat/Rocket.Chat/wiki/Updating-old-(Nov-2015)-Docker-setup-without-losing-data)
+- [Update Docker RC and keep old data](https://github.com/RocketChat/Rocket.Chat/wiki/Updating-old-(Nov-2015)-Docker-setup-without-losing-data)
 
 ### Developer Documentation
 - [Branches and Releases](https://github.com/RocketChat/Rocket.Chat/wiki/Branches-and-Releases)

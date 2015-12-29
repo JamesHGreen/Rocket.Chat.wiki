@@ -1,8 +1,6 @@
 If you have been using Docker or Docker Compose for deployment, and have problem with maintaining data across Rocket.Chat updates - this may apply to you.
 
-Mid November, we have made a change in the mongodb database name on dockerfile: 
-
-https://github.com/RocketChat/Rocket.Chat/commit/d4839952f8067e0301e1efe12c5b95a9742d6e80
+Mid November, we have made a change in the mongodb database name in the Docker image.  From _meteor_ to _rocketchat_.
 
 #### Recovery of old existing data
 

@@ -28,6 +28,6 @@ This is an image that is maintained at Rocket.Chat's own docker repository.  It 
 
 `docker pull rocketchat/rocket.chat:vX.X.X`
 
-### Discovering existing releases
+#### Discovering existing releases
 
 You can select the release you need from our [GitHub Release Page](https://github.com/RocketChat/Rocket.Chat/releases)

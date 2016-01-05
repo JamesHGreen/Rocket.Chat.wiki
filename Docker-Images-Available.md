@@ -12,7 +12,7 @@ Official image - stable, reviewed by Docker committee
 
 ### Latest build image
 
-This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated with our latest build.  The build may be from the develop or master branch.
+This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated with our latest release build.  The release may be from the develop or master branch.
 
 Latest 
 

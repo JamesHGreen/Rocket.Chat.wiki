@@ -10,7 +10,7 @@ Official image - stable, reviewed by Docker committee
 
 `docker pull rocket.chat`
 
-### Latest build image
+### Latest release image
 
 This is an image that is maintained at Rocket.Chat's own docker repository.  It is updated with our latest release build.  The release may be from the develop or master branch.
 

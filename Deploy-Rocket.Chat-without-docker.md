@@ -34,24 +34,20 @@ sudo n 0.10.40
 
 ## 2. Install Rocket.Chat
 
-Download Stable version of Rocket.Chat
+Select a release of Rocket.Chat from this page to install(in most cases, you will want to select the latest release):
+
+https://github.com/RocketChat/Rocket.Chat/releases
+
+Download the selected release, replace `vX.X.X` with your selected release version:
 
 ```
-curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
+curl -O https://github.com/RocketChat/Rocket.Chat/releases/download/vX.X.X/rocket.chat.tgz
 ```
 
-OR if you want the bleeding edge executable
-
-**Note: Things may not be fully functional.  Use at your own risk**
+Then untar the binary release:
 
 ```
-curl -O https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
-```
-
-then  (replace xxxx with your executable's name)
-
-```
-tar zxvf rocket.chat-xxxxxx.tgz
+tar zxvf rocket.chat.tgz
 ```
 
 this will expand everything into a `bundle` directory.  Next, set environment variables and run the server:

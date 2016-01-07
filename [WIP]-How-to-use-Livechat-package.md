@@ -1,10 +1,16 @@
-_Warning: livechat package is still under heavy development, it's not ready for production._
+Rocket.Chat had LiveChat integration as a feature for a long time.  
+
+Recently, the demand for production-grade LiveChat has increased, and we started a completely rewrite of the package.
+
+This document is instructions on setting up the new LiveChat  work-in-progress version.
+ 
+_IMPORTANT Warning: this new livechat package is still under heavy development, it's not recommended for production._
 
 **Livechat package is only on develop builds at the moment**
 
 # Introduction
 
-Livechat package adds the ability to embed a small support chat in your website.
+Livechat package adds the ability to embed a pop-up support chat to your website.
 
 # How to use it
 

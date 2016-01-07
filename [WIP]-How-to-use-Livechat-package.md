@@ -30,6 +30,12 @@ You can have the following behavior according on how many department you have cr
 
 ## Triggers
 
+You can configure one trigger to your livechat widget. Fill the condition field and the action field.
+
 ## Installation
 
+Grab the code and put on the website you wish to provide support.
+
 ## Appearance
+
+Edit the appearence of the livechat widget.

@@ -12,36 +12,42 @@ This document is instructions on setting up the new LiveChat  _work-in-progress_
 
 Livechat package adds the ability to embed a pop-up support chat to your website.
 
-# How to use it
+# Activation and Configuration
 
-First, you have enable Livechat support on your Rocket.Chat instance. Go to `Administration > Settings > Livechat` and enable it.
+## Enable Livechat feature
 
-After enabled, the admin will have access to *Livechat manager* through a new menu called `Livechat` at the top left corner drop down menu.
+First, you have enable the Livechat feature on your Rocket.Chat instance. Go to `Administration > Settings > Livechat` and enable it.
 
-At *Livechat manager* you'll have the following options:
+Now the admin will have access to *Livechat manager* through a new menu called `Livechat` at the top left corner drop down menu.
 
-## User management
+## Configure Livechat feature
+
+At *Livechat manager* you'll have the following configuration options:
+
+### Add Managers and Agents
 
 You can add new livechat manager users and agents.
 
-In order to start receiving incoming live chats you need to include some livechat agents.
+In order to start receiving incoming live chats you need to add livechat agents.
 
-## Departments
+### Add Departments
 
 You can have the following behavior according on how many department you have created:
 
-* No departments: all livechat agents will receive incoming chats using a round robin rule;
-* One department: all incoming chats will be offered to agents **only** on that deparment using a round robin rule; 
+* No departments: all Livechat agents will receive incoming chats using a round robin rule;
+* One department: all incoming chats will be offered to agents **only** on that department using a round robin rule; 
 * More than one department: the visitor will have to choose with what department he wants to talk to at registration.
 
-## Triggers
+### Configure Triggers
 
-You can configure one trigger to your livechat widget. Fill the condition field and the action field.
+You can configure how your Livechat widget will be triggered on your website. 
 
-## Installation
+Fill in the condition field and the action field.
 
-Grab the code and put on the website you wish to provide support.
+### Client Installation Script
 
-## Appearance
+Use this JavaScript code to add the Livechat widget to your website.  You may modifying it to your specific requirements.
 
-Edit the appearence of the livechat widget.
+### Appearance
+
+Customize the appearance of your Livechat widget

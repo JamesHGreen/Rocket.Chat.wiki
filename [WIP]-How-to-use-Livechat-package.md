@@ -44,10 +44,10 @@ You can configure how your Livechat widget will be triggered on your website.
 
 Fill in the condition field and the action field.
 
-### Client Installation Script
+### Add Client Installation Script
 
 Use this JavaScript code to add the Livechat widget to your website.  You may modifying it to your specific requirements.
 
-### Appearance
+### Customize Appearance
 
 Customize the appearance of your Livechat widget

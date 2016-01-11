@@ -107,8 +107,10 @@ Save and Exit. (Press **CTRL-X** to save, **Y** for yes, then **ENTER** to save 
 **Install Nginx**  
 `sudo apt-get install nginx`  
 
-#### 5a. Using a commercial SSL cert:  
-If you want to use a self-signed SSL cert instead, skip this part and continue at "Self-Signed SSL" below.  
+#### 5a. Using a commercial SSL cert (recommended):
+If don't have a certificate you can grab one for free at [Let's Encrypt](https://letsencrypt.org/).
+
+Of if you want to use a self-signed SSL cert instead, skip this part and continue at [Self-Signed SSL](#5b-self-signed-ssl) below.
   
 **Install the private key (created when you generated the CSR):**  
 `sudo nano /etc/nginx/certificate.key`  

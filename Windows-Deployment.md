@@ -22,11 +22,11 @@ tar for windows: http://gnuwin32.sourceforge.net/packages/gtar.htm
 
 Download either the latest development executable of Rocket.Chat server:
 
-https://s3.amazonaws.com/rocketchatbuild/rocket.chat-develop.tgz
+https://rocket.chat/releases/develop/download
 
 OR the last stable release:
 
-https://s3.amazonaws.com/rocketchatbuild/rocket.chat-master.tgz
+https://rocket.chat/releases/latest/download
 
 ---
  
@@ -88,7 +88,7 @@ ROOT_URL="http:// your-host-name-.com-as-accessed-from-internet/"
 MONGO_URL=mongodb://localhost:27017/rocketchat
 MONGO_OPLOG_URL=mongodb://localhost:27017/local
 ```
-23. Unarchive the downloaded tgz -  Use 7zip or ```tar zxvf rocket.chat-develop.tgz```23. ```cd bundle/programs/server```
+23. Unarchive the downloaded tgz -  Use 7zip or ```tar zxvf rocket.chat.tgz```23. ```cd bundle/programs/server```
 24. ```npm install```
 25. ```cd ../..```
 26. ```node main.js```

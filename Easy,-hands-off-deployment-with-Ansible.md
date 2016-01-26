@@ -110,9 +110,25 @@ You can download roles you want to use using a commandline tool that was install
 First off, our roles need somewhere to live, so, let's make a `roles` directory:  
 `~/ansible $ mkdir roles`
 
+Then, we need to create a `requirements.yml` file that will describe to `ansible-galaxy` how we want to fetch the role. So, create and open the file `roles/requirements.yml` using your favorite editor.  
+The contents of `requirements.yml` will vary based on which version of Ansible you're running.  
+Run `ansible --version` to find out.
+
+If you're running Ansible 1.9.4, paste the following into your `requirements.yml`:
+``` yaml
+- src: RocketChat.Server
+  version: master
+```
+
+If you're running Ansible 2.0, paste the following into your `requirements.yml`:
+``` yaml
+  - src: RocketChat.Server
+    version: v2.0
+```
+
 Next, let's fetch the Rocket.Chat Ansible role using the `ansible-galaxy` command:    
-`~/ansible $ ansible-galaxy install RocketChat.Server -p roles/`  
-This command says "Hey, I want to install the RocketChat.Server role to the `roles` directory".  
+`~/ansible $ ansible-galaxy install -r roles/requirements.yml`  
+This command says "Hey, I want to install any roles I have defined in `requirements.yml`".  
 Hopefully, after a couple seconds, you should have the `RocketChat.Server` role in your `roles` directory:  
 ```
 ~/ansible $ ls roles

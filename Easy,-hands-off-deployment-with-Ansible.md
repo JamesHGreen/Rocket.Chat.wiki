@@ -10,7 +10,7 @@ Ansible helps you build a strong foundation for DevOps.
 
 Quick Links
 -----------
-- [Rocket.Chat official Ansible role](https://galaxy.ansible.com/RocketChat/Server/)
+- [Rocket.Chat official Ansible role](https://galaxy.ansible.com/RocketChat/Server/#readme)
 - [Ansible official install guide](http://docs.ansible.com/ansible/intro_installation.html)
 
 About
@@ -62,7 +62,7 @@ So, now you've got Ansible installed, you can get ready to deploy Rocket.Chat!
   \-  Ubuntu 14.04 LTS  
   \-  Ubuntu 15.04  
   
-  Future releases of the [official Rocket.Chat Ansible role](https://galaxy.ansible.com/RocketChat/Server/) will include other Linux distributions/releases and other operating systems. If you'd like to see your OS of choice supported, feel free to [raise an issue](https://github.com/RocketChat/Rocket.Chat.Ansible/issues) to ask if it can be added.
+  Future releases of the [official Rocket.Chat Ansible role](https://galaxy.ansible.com/RocketChat/Server/#readme) will include other Linux distributions/releases and other operating systems. If you'd like to see your OS of choice supported, feel free to [raise an issue](https://github.com/RocketChat/Rocket.Chat.Ansible/issues) to ask if it can be added.
 
 ### Inventory set-up
 Make a directory somewhere, perhaps in your home directory, or somewhere you keep Git repositories or code. It doesn't really matter what it's called, but for example's sake, we'll call ours `ansible`:  

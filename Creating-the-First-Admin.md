@@ -26,7 +26,7 @@ This will print the object:
 ```
 Using the ID we just found, let's grant this user admin rights:
 
-    db.users.update( { "_id" : "wtZXffQZwvNXMzcTm" }, { $addToSet: { "roles" : "admin" } } )
+    db.users.update( { "_id" : "wtZXffQZwvNXMzcTm" }, { $set: { "roles" : "admin" } } )
 
 ## Log out and Log into Rocket.Chat 
 

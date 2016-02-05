@@ -12,6 +12,7 @@
 - [Remote Video Monitoring](https://github.com/RocketChat/Rocket.Chat/wiki/Remote-Video-Monitoring)
 
 ### Technical Guides 
+- [Roles and Permissions](https://github.com/RocketChat/Rocket.Chat/wiki/Roles-and-Permissions)
 - [LDAP Authentication](https://github.com/RocketChat/Rocket.Chat/wiki/LDAP-Authentication)
 - [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 - [How to Build Rocket.Chat for Android](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android)

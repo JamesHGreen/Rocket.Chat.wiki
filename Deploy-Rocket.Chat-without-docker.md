@@ -165,3 +165,11 @@ In summary do the following:
 1. remove the old server executables
   * `rm -rf Rocket.Chat`
 1. Repeat Installation [step](#2-install-rocketchat)
+
+
+## Errors:
+On: Unable to Deploy, requires Node v0.10.40 or later
+curl -sL https://deb.nodesource.com/setup_0.10 | sudo -E bash -
+sudo apt-get install -y nodejs
+
+(Source: https://github.com/nodesource/distributions#installation-instructions)

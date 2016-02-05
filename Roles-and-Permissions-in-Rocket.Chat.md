@@ -20,7 +20,7 @@ Permissions are broken down into the following:
 * access-mailer = Accessible from Administration -> Mailer.  Permission to send mass email to all users. 
 * access-permissions = Accessible from Administration -> Permissions module.  Modify permissions for various roles.  
 * add-oauth-service
-* add-user
+* add-user = Accessible from Administration -> Users module.  Click the + sign found on the top right hand corner of the Users list to create a new user. 
 * assign-admin-role = Accessible from Administration -> Users module.  Permission to promote user to Admin.  Requires view-user-administration permission.
 * ban-user
 * bulk-create-c
@@ -49,7 +49,7 @@ Permissions are broken down into the following:
 * set-owner = Ability to set other users as owner of a public channel.
 * view-c-room = Ability to view public chat rooms. 
 * view-d-room = Ability to view direct messages.  Does not affect ability to begin / start a direct message with another user. 
-* view-full-other-user-info = View full profile of other users including account creation date, last login, etc..
+* view-full-other-user-info = View full profile of other users including account creation date, last login, etc.  
 * view-l-room
 * view-livechat-manager
 * view-other-user-channels
@@ -57,6 +57,7 @@ Permissions are broken down into the following:
 * view-privileged-setting = 
 * view-room-administration = Enables Administration -> Rooms module.  Enables ability to view public, private and direct message statistics.  Does not include the ability to view conversations or archives. 
 * view-statistics = Enables Administration -> Info module. Enables ability to view system statistics such as number of users logged in, number of rooms, operating system information.
-* view-user-administration = Enables Administration -> Users module.  Only includes read-only list view of other user accounts.  No user account information is accessible with this permission.
+* view-user-administration = Enables Administration -> Users module.  Only includes partial, read-only list view of other user accounts currently logged into the system.  No user account information is accessible with this permission.  Add view-full-other-user-info to see complete list of other users via the Administration -> Users module.
+
 
 

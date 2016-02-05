@@ -2,7 +2,7 @@
 
 Permission changes are immediate and transparent.  Users do not need to logout, login or refresh to permission changes. 
 
-Roles available:
+### Roles Available
 
 * admin
 * moderator
@@ -13,7 +13,7 @@ Roles available:
 * livechat-manager
 * livechat-guest
 
-Permissions available:
+### Permissions Available
 
 |  Permission    | Purpose  
 |  :---  | :---- 

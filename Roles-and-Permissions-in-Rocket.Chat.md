@@ -2,6 +2,8 @@
 
 If you can fill in some of the missing details in this article then please do so. 
 
+Permission changes are immediate and transparent.  Users do not need to logout, login or refresh to permission changes. 
+
 Roles are broken down into the following:
 
 * admin

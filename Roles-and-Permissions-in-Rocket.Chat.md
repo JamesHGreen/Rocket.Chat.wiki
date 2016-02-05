@@ -17,7 +17,7 @@ Roles are broken down into the following:
 
 Permissions are broken down into the following:
 
-* access-mailer
+* access-mailer = Accessible from Administration -> Mailer.  Permission to send mass email to all users. 
 * access-permissions = Accessible from Administration -> Permissions module.  Modify permissions for various roles.  
 * add-oauth-service
 * add-user
@@ -27,9 +27,9 @@ Permissions are broken down into the following:
 * bulk-register-user
 * create-c = Permission to create a public channel.
 * create-p = Permission to create a private group.
-* delete-c = 
+* delete-c
 * delete-d
-* delete-message
+* delete-message = Permission to delete a message within a room.  If this permission is assigned then hold your mouse over the message until you see a gear appear.  Click the gear then click the trash can to remove the message from the conversation.  
 * delete-p
 * delete-user
 * edit-message
@@ -37,13 +37,13 @@ Permissions are broken down into the following:
 * edit-other-user-info = Accessible from Administration -> Users module.  Permission to change other user's name, username or email address.
 * edit-other-user-password = Accessible from Administration -> Users module.  Permission to modify other user's passwords.  Requires edit-other-user-info permission.
 * edit-privileged-setting
-* edit-room
+* edit-room = Permission to edit a room's name, topic, type (private or public status) and status (active or archived).  This menu is visible by clicking the INFO icon on the top right hand corner of the screen while inside a room.   
 * mail-messages
 * manage-assets
 * manage-integrations
 * manage-oauth-apps
-* mute-user = Mute another user
-* remove-user 
+* mute-user = Permission to mute other users in the same channel.  
+* remove-user = Permission to remove a user from a room. 
 * run-migration
 * set-moderator
 * set-owner = Ability to set other users as owner of a public channel.

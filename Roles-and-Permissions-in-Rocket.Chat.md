@@ -18,10 +18,10 @@ Roles are broken down into the following:
 Permissions are broken down into the following:
 
 * access-mailer
-* access-permissions
+* access-permissions = Accessible from Administration -> Permissions module.  Modify permissions for various roles.  
 * add-oauth-service
 * add-user
-* assign-admin-role
+* assign-admin-role = Accessible from Administration -> Users module.  Permission to promote user to Admin.  Requires view-user-administration permission.
 * ban-user
 * bulk-create-c
 * bulk-register-user
@@ -33,9 +33,9 @@ Permissions are broken down into the following:
 * delete-p
 * delete-user
 * edit-message
-* edit-other-user-active-status = Modify the status of other active users.
-* edit-other-user-info = Modify the profile information for other users.
-* edit-other-user-password = Reset or modify the password for other users.
+* edit-other-user-active-status = Accessible from Administration -> Users module.  Permission to enable or disable other accounts.
+* edit-other-user-info = Accessible from Administration -> Users module.  Permission to change other user's name, username or email address.
+* edit-other-user-password = Accessible from Administration -> Users module.  Permission to modify other user's passwords.  Requires edit-other-user-info permission.
 * edit-privileged-setting
 * edit-room
 * mail-messages
@@ -54,7 +54,7 @@ Permissions are broken down into the following:
 * view-livechat-manager
 * view-other-user-channels
 * view-p-room
-* view-privileged-setting
+* view-privileged-setting = 
 * view-room-administration = Enables Administration -> Rooms module.  Enables ability to view public, private and direct message statistics.  Does not include the ability to view conversations or archives. 
 * view-statistics = Enables Administration -> Info module. Enables ability to view system statistics such as number of users logged in, number of rooms, operating system information.
 * view-user-administration = Enables Administration -> Users module.  Only includes read-only list view of other user accounts.  No user account information is accessible with this permission.

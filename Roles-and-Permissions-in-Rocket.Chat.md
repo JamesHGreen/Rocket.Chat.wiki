@@ -32,7 +32,7 @@ Permissions are broken down into the following:
 * delete-message = Permission to delete a message within a room.  If this permission is assigned then hold your mouse over the message until you see a gear appear.  Click the gear then click the trash can to remove the message from the conversation.  
 * delete-p
 * delete-user
-* edit-message
+* edit-message = Permission to edit a message.  If this permission is assigned then hold your mouse over the message until you see a gear appear.  Click the gear then click the pencil icon to edit the message.
 * edit-other-user-active-status = Accessible from Administration -> Users module.  Permission to enable or disable other accounts.
 * edit-other-user-info = Accessible from Administration -> Users module.  Permission to change other user's name, username or email address.
 * edit-other-user-password = Accessible from Administration -> Users module.  Permission to modify other user's passwords.  Requires edit-other-user-info permission.

@@ -1,6 +1,6 @@
 **_\*\*NOTE\*\*_** : _Please help fill in  the missing details on this page!_
 
-Permission changes are immediate and transparent.  Users do not need to logout, login or refresh to permission changes. 
+Permission changes are immediate and transparent.  Users do not need to logout, login or refresh to change permissions. 
 
 ### Roles Available
 

@@ -34,4 +34,4 @@ TBD.
 
 ## Twitter
 
-* Callback url: `<<website_url>>/_oauth/twitter'
+* Callback url: `<<website_url>>/_oauth/twitter`

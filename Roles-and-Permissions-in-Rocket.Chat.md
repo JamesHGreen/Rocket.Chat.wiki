@@ -44,7 +44,7 @@ Permissions are broken down into the following:
 * remove-user 
 * run-migration
 * set-moderator
-* set-owner
+* set-owner = Ability to set other users as owner of a public channel
 * view-c-room
 * view-d-room
 * view-full-other-user-info = View full profile of other users

@@ -168,8 +168,10 @@ In summary do the following:
 
 
 ## Errors:
-On: Unable to Deploy, requires Node v0.10.40 or later
+On: Unable to Deploy, requires Node v0.10.40 or later.
+
 curl -sL https://deb.nodesource.com/setup_0.10 | sudo -E bash -
+
 sudo apt-get install -y nodejs
 
 (Source: https://github.com/nodesource/distributions#installation-instructions)

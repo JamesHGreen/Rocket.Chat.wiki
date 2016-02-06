@@ -13,8 +13,7 @@
 ### Technical Guides 
 - [Roles and Permissions](https://github.com/RocketChat/Rocket.Chat/wiki/Roles-and-Permissions)
 - [LDAP Authentication](https://github.com/RocketChat/Rocket.Chat/wiki/LDAP-Authentication)
-- [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
-- [How to Build Rocket.Chat for Android](https://github.com/RocketChat/Rocket.Chat/wiki/How-to-Build-Rocket.Chat-for-Android)
+- [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin
 - [Build the Android Cordova Web App and connect to your own Rocket.Chat Server](https://github.com/RocketChat/Rocket.Chat/wiki/Build-the-Android-Cordova-Web-App-and-connect-to-your-own-Rocket.Chat-Server)
 - [Mobile Notifications Gateway Configuration](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-Notifications-Gateway-Configuration)
 

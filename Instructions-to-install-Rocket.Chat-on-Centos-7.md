@@ -1,5 +1,7 @@
 # Install Rocket.Chat on Centos 7
 
+The following was tested with Vultr and Digital Ocean.  Should work on Linode too. 
+
 permissions issues with mongodb from the repository
 
 `echo "selinux=disabled" > /etc/selinux/config && reboot`

@@ -47,7 +47,9 @@ Then untar the binary release:
 tar zxvf rocket.chat.tgz
 ```
 
-this will expand everything into a `bundle` directory.  Next, set environment variables and run the server:
+this will expand everything into a `bundle` directory.  
+
+Next, make sure MongoDB server is already up and running.  Then, set environment variables and run the Rocket.Chat server:
 
 ```
 mv bundle Rocket.Chat
@@ -63,7 +65,7 @@ node main.js
 ```
 You **MUST** set the `ROOT_URL` environment variable to the Internet accessible URL to your server.
 
-This will start the server running.
+This will start the Rocket.Chat server running.
 
 If you would like to start Rocket.Chat on an alternative port, use the environment variable PORT.
 

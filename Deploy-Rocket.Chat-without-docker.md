@@ -23,7 +23,6 @@ This guide explains how to deploy your own Rocket.Chat instance to a Ubuntu Linu
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
 echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 sudo apt-get update
-apt-get install nodejs-legacy
 sudo apt-get install -y npm mongodb-org curl graphicsmagick
 
 # Install a tool to let us change the node version.
@@ -167,13 +166,3 @@ In summary do the following:
 1. remove the old server executables
   * `rm -rf Rocket.Chat`
 1. Repeat Installation [step](#2-install-rocketchat)
-
-
-## Errors:
-On: Unable to Deploy, requires Node v0.10.40 or later.
-
-curl -sL https://deb.nodesource.com/setup_0.10 | sudo -E bash -
-
-sudo apt-get install -y nodejs
-
-(Source: https://github.com/nodesource/distributions#installation-instructions)

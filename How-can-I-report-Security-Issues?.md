@@ -32,6 +32,6 @@ Rocket.Chat is very grateful for the following people who have responsibly discl
 - [Matt Austin](http://m-austin.com), October/2015.
 - [Kamran Saifullah](https://pk.linkedin.com/in/kamransaifullah786), November/2015.
 - [Sabri Haddouche](https://github.com/pwnsdx), November/2015.
-- [Dennis Brakhane](http://inoio.de), February/2016.
+- [Dennis Brakhane](https://inoio.de), February/2016.
 
 Thank you all very much!

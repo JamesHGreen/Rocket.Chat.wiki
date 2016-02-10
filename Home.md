@@ -25,6 +25,7 @@
 - [CentOS 7 without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Instructions-to-install-Rocket.Chat-on-Centos-7)
 - [Other Linux distributions](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/GenericLinux)
 - [IBM Bluemix](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Bluemix)
+- [Sandstorm.io] (https://apps.sandstorm.io/app/vfnwptfn02ty21w715snyyczw0nqxkv3jvawcah10c6z7hj1hnu0)
 - [Heroku](https://github.com/RocketChat/Rocket.Chat/wiki/Heroku)
 - [Nitrous.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/Nitrous)
 - [sloppy.io](https://github.com/RocketChat/Deploy.to.Cloud/tree/master/sloppy.io)

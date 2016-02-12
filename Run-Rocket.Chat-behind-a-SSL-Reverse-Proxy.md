@@ -105,3 +105,18 @@ SSLCertificateChainFile /etc/ssl/certs/intermediate.ca.pem
 ```
 
 Restart Apache: ```service apache2 restart```
+
+## Running behind a Caddy Reverse Proxy with Free SSL
+
+caddyserver.com
+
+You must have ports 80 and 443 open so the Caddy server will request an SSL certificate from Let's Encrypt
+
+Open Caddyfile
+
+Insert
+
+```
+www.YourDomainName.com
+proxy / 127.0.0.1:3000
+```

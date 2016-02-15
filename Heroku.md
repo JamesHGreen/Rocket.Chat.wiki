@@ -68,7 +68,18 @@ Finally, deploy and stage your app by:
 git push heroku master
 ~~~
 
-Rocket.Chat should now be running.  If you encounter problems, please raise an issue.
+Rocket.Chat should now be running.
+
+### Got Problems?
+* Set the repository as the buildpack URL:
+~~~
+heroku buildpacks:set https://github.com/AdmitHub/meteor-buildpack-horse.git
+~~~
+* Then try again
+~~~
+git push heroku master
+~~~
+* Still got problems, please raise an issue.
 
 
 ### Caveats

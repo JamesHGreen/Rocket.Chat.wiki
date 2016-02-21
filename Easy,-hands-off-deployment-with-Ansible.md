@@ -18,7 +18,7 @@ About
 This document will explain, to those unfamiliar with Ansible, how they can get an Ansible environment set-up quickly, with the end goal of deploying Rocket.Chat to a (or multiple) server(s).
 
 It is a quick, dirty HowTo format, not intended to teach you Ansible's full capabilities.
-Ansible is an incredible tool, with great documentation, a welcoming community, and it's all very easy to pick up - not to mention extremely powerful and suited for just about any situation.
+Ansible is an incredible tool, with great documentation, a welcoming comminity, and it's all very easy to pick up - not to mention extremely powerful and suited for just about any situation.
 
 Operational Overview
 --------------------

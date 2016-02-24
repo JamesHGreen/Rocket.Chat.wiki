@@ -12,13 +12,13 @@ add the epel repository, update everything and reboot
 
 populate the yum repo with the mongodb repository (probably a faster way to automated this)
 
-`nano /etc/yum.repos.d/mongodb-org-3.2.repo`
+`nano /etc/yum.repos.d/mongodb.repo`
 
 paste this into the new file
 
->     [mongodb-org-3.2]
+>     [mongodb]
 >     name=MongoDB Repository
->     baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/3.2/x86_64/
+>     baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
 >     gpgcheck=0
 >     enabled=1
 
@@ -28,7 +28,7 @@ write and save
 
 install everything
 
-`yum -y install -y nodejs curl GraphicsMagick npm mongodb-org`
+`yum -y install -y nodejs curl GraphicsMagick npm mongodb-server mongodb`
 
 `npm install -g inherits`
 
@@ -68,6 +68,11 @@ if you have not setup DNS then enter the IP in place of the hostname.  You can c
 
 start mongod server
 
+`systemctl start mongod`
+
+or  for CentOs 6.X
+
+
 `/etc/init.d/mongod start`
 
 `chkconfig mongod on`
@@ -102,4 +107,3 @@ then press CTRL-C, re-launch with the & sign therefore shoving rocket.chat to th
 `node main.js &`
 
 do not forget to fix your iptables firewall
-

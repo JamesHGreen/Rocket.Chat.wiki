@@ -56,7 +56,6 @@ Additional information here: https://cordova.apache.org/docs/en/4.0.0/guide_cli_
 
 ## Install dependencies
 
-    $ sudo npm install -g ticons
     $ sudo npm install -g underscore
     $ sudo npm install -g coffee
 
@@ -72,6 +71,10 @@ Clone the `Rocket.Chat.Cordova` repo:
 
     $ echo 'Bugsnag.apiKey = "YOUR-API-KEY-HERE";' > www/js/bugsnag_apikey.js
     $ echo 'window.ANDROID_SENDER_ID = "YOUR-ANDROID-ID-HERE";' > www/shared/js/android_sender_id.js
+
+## Install app dependencies
+
+    $ sudo npm install
 
 ## Build the Android App
 

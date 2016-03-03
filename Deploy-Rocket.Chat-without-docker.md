@@ -196,3 +196,5 @@ In summary do the following:
 1. remove the old server executables
   * `rm -rf Rocket.Chat`
 1. Repeat Installation [step](#2-install-rocketchat)
+
+You can always [update directly](https://github.com/RocketChat/Rocket.Chat/issues/2408) to the newest version, the database migrations will execute from the old version to the new version.

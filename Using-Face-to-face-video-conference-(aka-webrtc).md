@@ -32,11 +32,3 @@ Glad you asked! The answer is *yes* - as long as you have the bandwidth (WiFi or
 
 * if you're on iPad or iPhone, you'll have to use Apple's FaceTime - sorry
 * code has been tested with Chrome browser running on Android tablets (and even phones) and they work quite well, especially in full screen mode with device in landscape orientation
-
-#### Stability issues
-
-If it works for you only sometimes, and you know your PC/devices are capable, try this:
-
-* in the Rocket.Chat directory, with the server stopped, run `meteor remove rocketchat:webrtc`
-* then run `meteor add rocketchat:webrtc-ib`.   This replaces the standard driver with a 
-slower but more stable one. 

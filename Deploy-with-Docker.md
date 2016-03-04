@@ -8,19 +8,15 @@ Open it with an editor and modify:
 
 *  `ROOT_URL` to match your domain name or IP address
 
-Start the mongodb server by:
-
-````
-docker-compose up -d mongo
-````
-
 Mongo supports 24 x 7 operations and live backup.  You should not need to restart it too frequently.  See  [mongodb documentations](https://docs.mongodb.org/manual/) for proper operation and management of a mongo server.
 
-Once you're sure that mongodb is up and running:
+Start Rocket.Chat by single command:
 
 ````
 docker-compose up -d rocketchat
 ````
+
+The command starts all dependency containers too.
 
 Optionally, if you want to manage your messages and configuration information, edit the file again to uncomment the volume mounts.   Make sure you have a `data` subdirectory to mount and store the data.
 
@@ -35,8 +31,6 @@ docker-compose up -d hubot
 To update the `rocketchat` docker image to the latest version, you can use the following commands. Your data should not be affected by this, since it's located in the `mongo` image.
 
 ```
-docker pull rocketchat/rocket.chat:develop
-docker-compose stop rocketchat
-docker-compose rm rocketchat
+docker pull rocketchat/rocket.chat:latest
 docker-compose up -d rocketchat
 ```

@@ -46,7 +46,10 @@ If you need to create a new role, insert it into the roles collection.
 # replace 'therolename'
 db.roles.insert({_id:'newroleid',name:'therolename'})
 ```
-.  
+## Language specific wrappers 
+
+### Java
+* [rocket-chat-rest-client](https://github.com/baloise/rocket-chat-rest-client)
 
 ## Obtaining the running Rocket.Chat version via REST API
 

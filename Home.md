@@ -32,7 +32,7 @@
 - [Run Rocket.Chat behind a SSL Reverse Proxy](https://github.com/RocketChat/Rocket.Chat/wiki/Run-Rocket.Chat-behind-a-SSL-Reverse-Proxy)
 - [Deploy Rocket.Chat without docker](https://github.com/RocketChat/Rocket.Chat/wiki/Deploy-Rocket.Chat-without-docker)
 - [Windows Deployment](https://github.com/RocketChat/Rocket.Chat/wiki/Windows-Deployment)
-- [Install on a Cloudron at a custom domain](https://cloudron.io/appstore.html#chat.rocket.cloudronapp)
+- [Cloudron.io](https://cloudron.io/appstore.html#chat.rocket.cloudronapp)
 
 ### Developer Documentation
 - [Schema Definition](https://github.com/RocketChat/Rocket.Chat/wiki/Schema-Definition)

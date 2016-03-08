@@ -8,10 +8,18 @@ We can do 2 types of integrations with GitHub:
 * Select the channel were you will receive the alerts
 * Use this script to receive alerts from new issues, closed issues and comments
 ```javascript
+if (headers['x-github-event'] === 'ping') {
+  return {
+    content: {
+      text: ':thumbsup: ' + content.zen
+    }
+  };
+}
+
 if (headers['x-github-event'] === 'issues' && content.action === 'opened') {
   var attachment = {
     color: 'red',
-    author_name: 'by '+content.issue.user.login,
+    author_name: 'by ' + content.issue.user.login,
     author_link: content.issue.user.html_url,
     author_icon: content.issue.user.avatar_url,
     fields: []
@@ -37,8 +45,7 @@ if (headers['x-github-event'] === 'issues' && content.action === 'opened') {
   }
   return {
     content: {
-      icon_emoji: ':warning:',
-      text: 'Issue created [#'+content.issue.number+' - '+content.issue.title+']('+content.issue.html_url+')',
+      text: ':triangular_flag_on_post: Issue created [#' + content.issue.number + ' - ' + content.issue.title + '](' + content.issue.html_url + ')',
       attachments: [attachment]
     }
   };
@@ -46,14 +53,13 @@ if (headers['x-github-event'] === 'issues' && content.action === 'opened') {
 
 if (headers['x-github-event'] === 'issues' && content.action === 'closed') {
   var attachment = {
-    author_name: 'by '+content.sender.login,
+    author_name: 'by ' + content.sender.login,
     author_link: content.sender.html_url,
     author_icon: content.sender.avatar_url
   };
   return {
     content: {
-      icon_emoji: ':white_check_mark:',
-      text: 'Issue closed [#'+content.issue.number+' - '+content.issue.title+']('+content.issue.html_url+')',
+      text: ':white_check_mark: Issue closed [#' + content.issue.number + ' - ' + content.issue.title + '](' + content.issue.html_url + ')',
       attachments: [attachment]
     }
   };
@@ -62,14 +68,13 @@ if (headers['x-github-event'] === 'issues' && content.action === 'closed') {
 if (headers['x-github-event'] === 'issue_comment' && content.action === 'created') {
   var attachment = {
     text: content.comment.body,
-    author_name: 'by '+content.comment.user.login,
+    author_name: 'by ' + content.comment.user.login,
     author_link: content.comment.user.html_url,
     author_icon: content.comment.user.avatar_url
   };
   return {
     content: {
-      icon_emoji: ':place_of_worship:',
-      text: 'Comment on issue [#'+content.issue.number+' - '+content.issue.title+']('+content.issue.html_url+')',
+      text: ':speech_balloon: Comment on issue [#' + content.issue.number + ' - ' + content.issue.title + '](' + content.issue.html_url + ')',
       attachments: [attachment]
     }
   };

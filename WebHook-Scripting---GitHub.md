@@ -95,7 +95,7 @@ return {
 * Create a new **outgoing webhook**
 * Select the channel where you will use the commands and receive the responses
 * Set **URLs** as `https://api.github.com/repos/User-Or-Org-Name/Repo-Name` like `https://api.github.com/repos/RocketChat/Rocket.Chat`
-* Use this ** Prepare Outgoing Request** script to listen for commands `pr ls`, `pr list` and `help`
+* Use this **Prepare Outgoing Request** script to listen for commands `pr ls`, `pr list` and `help`
 ```javascript
 var match = request.data.text.match(/^pr\s(ls|list)\s*(open|closed|all)?$/);
 if (match) {

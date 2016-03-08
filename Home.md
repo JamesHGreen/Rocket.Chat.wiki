@@ -16,6 +16,8 @@
 - [LDAP Authentication](https://github.com/RocketChat/Rocket.Chat/wiki/LDAP-Authentication)
 - [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 - [Build the Android Cordova Web App and connect to your own Rocket.Chat Server](https://github.com/RocketChat/Rocket.Chat/wiki/Build-the-Android-Cordova-Web-App-and-connect-to-your-own-Rocket.Chat-Server)
+- **WebHooks**
+    - [WebHook Scripting - GitHub](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---GitHub)
 
 ### Deployment
 - [Docker w/Nginx SSL & Hubot](https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot)

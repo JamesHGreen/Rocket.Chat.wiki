@@ -28,7 +28,7 @@ write and save
 
 install everything
 
-`yum -y install -y nodejs curl GraphicsMagick npm mongodb-server mongodb`
+`yum install -y nodejs curl GraphicsMagick npm mongodb-server mongodb`
 
 `npm install -g inherits`
 

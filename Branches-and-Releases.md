@@ -16,6 +16,7 @@ Every few weeks, core team (or owners/maintainers) will:
 
 All builds from master are considered `stable` (tested), and will be tagged with proper `major.minor` release info.
 
+_For more information about specific releases and tags please visit the [releases page](https://github.com/RocketChat/Rocket.Chat/releases)_
 
 
 

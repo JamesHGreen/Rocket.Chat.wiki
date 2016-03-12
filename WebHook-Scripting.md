@@ -82,3 +82,17 @@ class Script {
 }
 ```
 
+
+# Outgoing WebHook Scripting
+With *Scripts* you can process all messages from a channel and change how Rocket.Chat will do the request or cancel the request. You can cancel the request and return a message or just do nothing. You can do another requests inside the script using the global helper **HTTP**.
+
+The response of the request will execute the script too, calling another method so you can process the response as you can do in **Incoming WebHooks**
+
+## How to create a new Outgoing WebHook
+* Go to your admin page
+* Create a new **Outgoing WebHook**
+* Select the channel where you will use the commands and receive the responses
+* Put the url you want to call in **URLs**, you can modify this url inside the script
+* Set **Script Enabled** to **True**
+* Paste your script inside the **Script** field
+* Save your integration

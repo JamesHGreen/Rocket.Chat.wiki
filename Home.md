@@ -17,6 +17,7 @@
 - [Creating the First Admin](https://github.com/RocketChat/Rocket.Chat/wiki/Creating-the-First-Admin)
 - [Build the Android Cordova Web App and connect to your own Rocket.Chat Server](https://github.com/RocketChat/Rocket.Chat/wiki/Build-the-Android-Cordova-Web-App-and-connect-to-your-own-Rocket.Chat-Server)
 - **WebHooks**
+    - [WebHook Scripting](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting)
     - [WebHook Scripting - GitHub](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---GitHub)
 
 ### Deployment

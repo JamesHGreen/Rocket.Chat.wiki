@@ -53,23 +53,25 @@ class Script {
     console.log(request.content);
 
     return {
-      text: request.content.text
-      // "attachments": [{
-      //   "color": "#FF0000",
-      //   "author_name": "Rocket.Cat",
-      //   "author_link": "https://demo.rocket.chat/direct/rocket.cat",
-      //   "author_icon": "https://demo.rocket.chat/avatar/rocket.cat.jpg",
-      //   "title": "Rocket.Chat",
-      //   "title_link": "https://rocket.chat",
-      //   "text": "Rocket.Chat, the best open source chat",
-      //   "fields": [{
-      //     "title": "Priority",
-      //     "value": "High",
-      //     "short": false
-      //   }],
-      //   "image_url": "https://rocket.chat/images/mockup.png",
-      //   "thumb_url": "https://rocket.chat/images/mockup.png"
-      // }]
+      content:{
+        text: request.content.text
+        // "attachments": [{
+        //   "color": "#FF0000",
+        //   "author_name": "Rocket.Cat",
+        //   "author_link": "https://demo.rocket.chat/direct/rocket.cat",
+        //   "author_icon": "https://demo.rocket.chat/avatar/rocket.cat.jpg",
+        //   "title": "Rocket.Chat",
+        //   "title_link": "https://rocket.chat",
+        //   "text": "Rocket.Chat, the best open source chat",
+        //   "fields": [{
+        //     "title": "Priority",
+        //     "value": "High",
+        //     "short": false
+        //   }],
+        //   "image_url": "https://rocket.chat/images/mockup.png",
+        //   "thumb_url": "https://rocket.chat/images/mockup.png"
+        // }]
+       }
     };
 
     // return {

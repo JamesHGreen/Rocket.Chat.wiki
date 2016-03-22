@@ -76,6 +76,8 @@ class Script {
 Cheers! 
 (I am not a code wizard, which becomes apparent when reading the scripts, i am sure if someone digs into the telegram Bot API there are many more things possible) 
 
+![final product](http://i.imgur.com/LqpqUC8.jpg?1)
+
 
 
 

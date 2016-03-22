@@ -70,7 +70,7 @@ class Script {
 ```
 14.	Enable listening at the Bot with /privacy and to disable
 ![disableprivaceinbot](http://i.imgur.com/xSjdAAy.jpg?1)
-15.	Add Bot you created to Group of interest and utilize nice cross platform communication.
+15.	Add Bot to telegram group and utilize nice cross platform communication.
 16.	Cheers
 
 

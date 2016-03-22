@@ -10,20 +10,20 @@ Simple setup of a telegram Bot:
 
 6.	Wait for the Token to be displayed referred to as [myauthorization-token]
 7.	Generate Incoming Webhook in Rocketchat, follow instructions,  enable script, and paste the following
-```CSS
+```javascript
 class Script {
 
   process_incoming_request({ request }) {
-     request.content.message.from.first_name
-     request.content.message.text
+    // request.content.message.from.first_name
+    // request.content.message.text
 
     // console is a global helper to improve debug
     console.log(request.content);
 
     return {
-      content:{
-        username:request.content.message.from.first_name,
-        icon_url: '/avatar/'+ request.content.message.from.first_name +'.jpg' ,
+      content: {
+        username: request.content.message.from.first_name,
+        icon_url: '/avatar/' + request.content.message.from.first_name + '.jpg' ,
         text: request.content.message.text
        }
     };
@@ -45,7 +45,7 @@ https://api.telegram.org/bot[myauthorization-token]/setwebhook?url=[Incoming_Web
 12.	Create outgoing webhook and specify channel with the following url:
 https://api.telegram.org/bot[myauthorization-token]/sendMessage?chat_id=[chat-id]
 13.	Paste the script:
-```CSS
+```javascript
 class Script {
   prepare_outgoing_request({ request }) {
     
@@ -55,18 +55,17 @@ class Script {
     match = request.data.user_name.match(/rocket.cat/);
     if (match) {
       return {
-         // url: request.url + '&parse_mode=Markdown' + '&text=' + '*' + request.data.user_name+ '*: _' + request.data.text + '_',
-         //no get method so nothing will happen avoid looping of messages
-             }; 
-    }
-      else {
+        // url: request.url + '&parse_mode=Markdown' + '&text=' + '*' + request.data.user_name+ '*: _' + request.data.text + '_',
+        //no get method so nothing will happen avoid looping of messages
+      }; 
+    } else {
       return {
         url: request.url + '&parse_mode=HTML' + '&text=' + '<b>' + request.data.user_name+ '</b>: ' + request.data.text,
         method: 'GET'
-             }; 
+      }; 
     }
-    }
-   }
+  }
+}
 ```
 14.	Enable listening at the Bot with /privacy and to disable
 ![disableprivaceinbot](http://i.imgur.com/xSjdAAy.jpg?1)
@@ -77,9 +76,3 @@ Cheers!
 (I am not a code wizard, which becomes apparent when reading the scripts, i am sure if someone digs into the telegram Bot API there are many more things possible) 
 
 ![final product](http://i.imgur.com/LqpqUC8.jpg?1)
-
-
-
-
-
-

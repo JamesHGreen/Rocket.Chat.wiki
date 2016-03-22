@@ -71,7 +71,10 @@ class Script {
 14.	Enable listening at the Bot with /privacy and to disable
 ![disableprivaceinbot](http://i.imgur.com/xSjdAAy.jpg?1)
 15.	Add Bot to telegram group and utilize nice cross platform communication.
-16.	Cheers
+
+
+Cheers! 
+(I am not a code wizard, which becomes apparent when reading the scripts, i am sure if someone digs into the telegram Bot API there are many more things possible) 
 
 
 

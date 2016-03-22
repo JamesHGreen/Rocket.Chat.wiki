@@ -18,8 +18,8 @@
 - [Mobile Notifications Gateway Configuration](https://github.com/RocketChat/Rocket.Chat/wiki/Mobile-Notifications-Gateway-Configuration)
 - **WebHooks**
     - [WebHook Scripting](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting)
-    - [WebHook Scripting - GitHub](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---GitHub)
-    - [WebHook Scripting - Telegram](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Telegram)
+    - [GitHub](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---GitHub)
+    - [Telegram](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Telegram)
 
 ### Deployment
 - [Aliyun](https://github.com/RocketChat/Deploy.to.Cloud/blob/master/Aliyun/README.md)

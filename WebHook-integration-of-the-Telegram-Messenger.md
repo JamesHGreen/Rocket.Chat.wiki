@@ -9,7 +9,7 @@ Simple setup of a telegram Bot:
 ![instructions](http://i.imgur.com/8y9SG49.jpg?1)
 
 6.	Wait for the Token to be displayed referred to as [myauthorization-token]
-7.	Generate Incoming Webhook in Rocketchat and follow instructions enable script and paste
+7.	Generate Incoming Webhook in Rocketchat, follow instructions,  enable script, and paste the following
 ```CSS
 class Script {
 

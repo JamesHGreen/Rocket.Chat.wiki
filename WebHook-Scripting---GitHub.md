@@ -28,7 +28,7 @@ const githubEvents = {
   ping(request) {
     return {
       content: {
-        text: ':thumbsup: ' + request.request.content.zen
+        text: ':thumbsup: ' + request.content.zen
       }
     };
   },

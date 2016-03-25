@@ -107,3 +107,23 @@ then press CTRL-C, re-launch with the & sign therefore shoving rocket.chat to th
 `node main.js &`
 
 do not forget to fix your iptables firewall
+
+### create service systemd
+create file 
+
+`vi /usr/lib/systemd/system/rocketchat.service`
+
+into write : 
+
+>     [Unit]
+>     Description=The Rocket.Chat  server
+>     After=network.target remote-fs.target nss-lookup.target nginx.target mongod.target
+>     [Service]
+>     ExecStart=/usr/local/bin/node /path/for/your/folder/Rocket.Chat/main.js
+>     StandardOutput=syslog
+>     StandardError=syslog
+>     SyslogIdentifier=rocketchat
+>     User=root  or user for your rocketchat
+>     Environment=MONGO_URL=mongodb://localhost:27017/rocketchat ROOT_URL=http://rocketchat.yourdomain.com:3000/ PORT=3000
+>     [Install]
+>     WantedBy=multi-user.target

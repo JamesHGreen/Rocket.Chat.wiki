@@ -1,4 +1,7 @@
 #Welcome to the Rocket.Chat wiki!
+
+**_NOTE:_**  there is an ongoing effort to move the content of this wiki to a stylized dynamic solution via [redoc](https://github.com/reactioncommerce/redoc).   Please check out the work in progress at [new documentation website](https://rocket.chat/docs).   And submit contributions as PRs to the [Rocket.Chat.Docs project](https://github.com/RocketChat/Rocket.Chat.Docs).
+
 ### Basic
 - [Home](https://github.com/RocketChat/Rocket.Chat/wiki)
 - [How can I contribute to Rocket Chat?](How-can-I-contribute-to-Rocket-Chat%3F)

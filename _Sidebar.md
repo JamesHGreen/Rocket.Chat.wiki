@@ -20,6 +20,7 @@
     - [WebHook Scripting](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting)
     - [GitHub](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---GitHub)
     - [Telegram](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Telegram)
+    - [Gif - GifRocket](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Gif)
 
 ### Deployment
 - [Aliyun](https://github.com/RocketChat/Deploy.to.Cloud/blob/master/Aliyun/README.md)

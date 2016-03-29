@@ -23,6 +23,8 @@
     - [WebHook Scripting](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting)
     - [GitHub](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---GitHub)
     - [Telegram](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Telegram)
+    - [Gif](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Gif)
+    - [Bitbucket](https://github.com/RocketChat/Rocket.Chat/wiki/WebHook-Scripting---Bitbucket)
 
 ### Deployment
 - [Docker w/Nginx SSL & Hubot](https://github.com/RocketChat/Rocket.Chat/wiki/Docker---Ubuntu-with-Nginx-SSL-and-Hubot)

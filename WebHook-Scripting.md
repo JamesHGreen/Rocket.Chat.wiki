@@ -106,7 +106,7 @@ The script expects a global class called **Script**, this class will be instanti
 
 The class can have a method called **prepare_outgoing_request**, this method will be called for every message in configured channel or can be filtered by the **Trigger Words**, will be called with an Object as parameter containing the **request** property.
 
-The **process_incoming_request** method should return an object with, at least, properties **url** and **method**, or you can change the request object and return it. You can return nothing to cancel the request or return a **message**.
+The **prepare_outgoing_request** method should return an object with, at least, properties **url** and **method**, or you can change the request object and return it. You can return nothing to cancel the request or return a **message**.
 
 The class can have a method called **process_outgoing_response**, this method will be called for every response of the request, will be called with an Object as parameter containing the **request** property (the object you returned in the previous method) and **response** property.
 

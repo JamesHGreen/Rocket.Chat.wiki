@@ -32,5 +32,7 @@ To update the `rocketchat` docker image to the latest version, you can use the f
 
 ```
 docker pull rocketchat/rocket.chat:latest
+docker-compose stop rocketchat
+docker-compose rm rocketchat
 docker-compose up -d rocketchat
 ```

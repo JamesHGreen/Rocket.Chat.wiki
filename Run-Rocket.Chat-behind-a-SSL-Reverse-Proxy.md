@@ -100,8 +100,8 @@ SSLCertificateChainFile /etc/ssl/certs/intermediate.ca.pem
 
 ProxyPreserveHost On
 ProxyPassMatch ^/sockjs/(.*)/websocket ws://localhost:3000/sockjs/$1/websocket
-ProxyPass http://localhost:3000/
-ProxyPassReverse http://localhost:3000/
+ProxyPass / http://localhost:3000/
+ProxyPassReverse / http://localhost:3000/
 
 </VirtualHost>
 ```

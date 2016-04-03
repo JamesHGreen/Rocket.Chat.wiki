@@ -85,7 +85,6 @@ Edit ```/etc/apache2/sites-enabled/rocketchat.conf``` and be sure to use your ac
 
 ServerAdmin it@domain.com
 ServerName chat.domain.com
-ProxyPreserveHost On
 ErrorLog /var/log/chat.domain.com_error.log
 TransferLog /var/log/chat.domain.com_access.log
 LogLevel info
@@ -97,9 +96,12 @@ SSLCertificateChainFile /etc/ssl/certs/intermediate.ca.pem
 <Location />
         Order allow,deny
         Allow from all
-        ProxyPass http://localhost:3000/
-        ProxyPassReverse http://localhost:3000/
 </Location>
+
+ProxyPreserveHost On
+ProxyPassMatch ^/sockjs/(.*)/websocket ws://localhost:3000/sockjs/$1/websocket
+ProxyPass http://localhost:3000/
+ProxyPassReverse http://localhost:3000/
 
 </VirtualHost>
 ```

@@ -683,8 +683,8 @@ This method will update room account information
 roomUpdate = requests.post ('http://devbox-jgreen-rlabs:3000/api/v1/admin.updateRoom', headers={'X-User-Id':'5CudAzNnNYbwAQ99z','X-Auth-Token':'HO7TJmbOq4h1skzDPgNXlsoGth4f3dGTJ5fzB8BgU8x'}, data='{"roomName":"maddy","roomTopic":"new Stuff","newName":"Robs favorite room ","roomDescription":"test data","roomType":"p"}')
 ```
 
-returns json: ```'{"_id":"mmqX23pD64HiCYcJ5","name":"maddy","t":"p","usernames":["jgreen-1","jgreen"],"msgs":0,"u":{"_id":null,"username":null},"ts":"2016-09-12T21:13:02.998Z","ro":false,"sysMes":true,"_updatedAt":"2016-09-14T23:10:05.389Z","topic":"new Stuff"}'
-```
+returns json: ```'{"_id":"mmqX23pD64HiCYcJ5","name":"maddy","t":"p","usernames":["jgreen-1","jgreen"],"msgs":0,"u":{"_id":null,"username":null},"ts":"2016-09-12T21:13:02.998Z","ro":false,"sysMes":true,"_updatedAt":"2016-09-14T23:10:05.389Z","topic":"new Stuff"}'```
+
 
 ###<b>room info</b>
 

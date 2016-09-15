@@ -38,6 +38,8 @@ these request are api/v1/Route
 * [channels create](#channels-create)
 * [group list](#group-list)
 * [channel add all](#channel-add-all)
+* [user create](#user-create)
+* [user update](#user-update)
 * [user list](#user-list)
 * [user info](#user-info)
 * [user get presence](#user-get-presence)
@@ -369,6 +371,32 @@ requests.post('http://devbox:3000/api/v1/channel.addall', headers={'X-User-Id':'
 returns json: ```{u'success': True, u'channel': {u'usernames': [u'james', u'no', u'jeffers', u'rocket.cat', u'jeff', u'fred', u'Dicky', u'booobb', u'ST', u'Joe', u'Dicky1', u'booobb1'], u'name': u'roomp1', u'msgs': 0, u'ts': u'2016-08-12T21:41:36.501Z', u'u': {u'username': u'james', u'_id': u'5CudAzNnNYbwAQ99z'}, u't': u'c', u'_id': u'DNQMpBwBDqtH3r4MG', u'_updatedAt': u'2016-08-12T22:10:03.087Z'}}```
 
 
+### <b>user create</b>
+
+Create new users 
+
+```
+create = request.post('http://devbox:3000/api/v1/users.create', headers={'X-User-Id':'5CudAzNnNYbwAQ99z','X-Auth-Token':'0-AYN8lHncQfRIhArEX5deAakD4p_jMf--6QFwLISkr'}, data='{TODO:}')
+```
+
+returns json:
+```
+TODO
+```
+
+
+### <b>user update</b>
+
+```
+userUpdate=request.post('http://devbox:3000/api/v1/users.update', headers={'X-User-Id':'5CudAzNnNYbwAQ99z','X-Auth-Token':'0-AYN8lHncQfRIhArEX5deAakD4p_jMf--6QFwLISkr'}, data='{TODO:}')
+```
+
+returns json:
+```
+TODO:
+```
+
+ 
 ### <b>user list</b>
 
 ```

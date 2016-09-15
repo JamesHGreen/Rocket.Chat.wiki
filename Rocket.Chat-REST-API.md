@@ -53,7 +53,7 @@ these request are api/v1/Route
 * [direct message list all](#direct-message-list-all)
 * [direct message room list](#direct-message-room-list)
 * [room update](#room-update)
-* [room info[(#room-info)
+* [room info](#room-info)
 
 
 

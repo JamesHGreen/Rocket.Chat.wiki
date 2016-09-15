@@ -675,7 +675,7 @@ directMessageRoomList = requests.get('http://devbox:3000/api/v1/directMessage.li
 return json: ```{u'status': u'success', u'rooms': [{u'usernames': [u'james', u'fred'], u'msgs': 3, u'lm': u'2016-08-12T23:24:19.463Z', u'ts': u'2016-08-12T21:25:10.032Z', u'_updatedAt': u'2016-08-12T23:24:19.500Z', u'_id': u'5CudAzNnNYbwAQKHhI77Q884JeQA62Z', u't': u'd'},.....]}```
 
 
-###<b>room update</b>
+### <b>room update</b>
 
 This method will update room account information
 
@@ -686,7 +686,7 @@ roomUpdate = requests.post ('http://devbox:3000/api/v1/room.update', headers={'X
 returns json: ```'{"_id":"mmqX23pD64HiCYcJ5","name":"maddy","t":"p","usernames":["jgreen-1","jgreen"],"msgs":0,"u":{"_id":null,"username":null},"ts":"2016-09-12T21:13:02.998Z","ro":false,"sysMes":true,"_updatedAt":"2016-09-14T23:10:05.389Z","topic":"new Stuff"}'```
 
 
-###<b>room info</b>
+### <b>room info</b>
 
 This method returns a specific room information, it takes a _id or a room name.
 

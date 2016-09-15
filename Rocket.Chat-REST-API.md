@@ -52,6 +52,8 @@ these request are api/v1/Route
 * [remove outgoing integrations](#remove-outgoing-integrations)
 * [direct message list all](#direct-message-list-all)
 * [direct message room list](#direct-message-room-list)
+* [room update](#room-update)
+* [room info[(#room-info)
 
 
 
@@ -673,5 +675,29 @@ directMessageRoomList = requests.get('http://devbox:3000/api/v1/directMessage.li
 return json: ```{u'status': u'success', u'rooms': [{u'usernames': [u'james', u'fred'], u'msgs': 3, u'lm': u'2016-08-12T23:24:19.463Z', u'ts': u'2016-08-12T21:25:10.032Z', u'_updatedAt': u'2016-08-12T23:24:19.500Z', u'_id': u'5CudAzNnNYbwAQKHhI77Q884JeQA62Z', u't': u'd'},.....]}```
 
 
+###<b>room update</b>
 
+This method will update room account information
 
+``` 
+roomUpdate = requests.post ('http://devbox-jgreen-rlabs:3000/api/v1/admin.updateRoom', headers={'X-User-Id':'5CudAzNnNYbwAQ99z','X-Auth-Token':'HO7TJmbOq4h1skzDPgNXlsoGth4f3dGTJ5fzB8BgU8x'}, data='{"roomName":"maddy","roomTopic":"new Stuff","newName":"Robs favorite room ","roomDescription":"test data","roomType":"p"}')
+```
+
+returns json: ```'{"_id":"mmqX23pD64HiCYcJ5","name":"maddy","t":"p","usernames":["jgreen-1","jgreen"],"msgs":0,"u":{"_id":null,"username":null},"ts":"2016-09-12T21:13:02.998Z","ro":false,"sysMes":true,"_updatedAt":"2016-09-14T23:10:05.389Z","topic":"new Stuff"}'
+```
+
+###<b>room info</b>
+
+This method returns a specific room information, it takes a _id or a room name.
+
+request with _id: 
+```
+rlist= requests.post ('http://devbox:3000/api/v1/room.info', headers=jg,data='{"rid":"mmqX23pD64HiCYcJ5"}')
+```
+
+request with room name: 
+```
+rlist= requests.post ('http://devbox:3000/api/v1/room.info', headers=jg,data='{"name":"rob"}')
+```
+
+returns json: ```{u'room': {u'usernames': [u'jgreen-1', u'jgreen'], u'ro': False, u'name': u'rob', u'msgs': 0, u'description': u'cats', u'ts': u'2016-09-12T21:13:02.998Z', u'topic': u'Stuff', u'u': {u'username': None, u'_id': None}, u't': u'p', u'_id': u'mmqX23pD64HiCYcJ5', u'sysMes': True, u'_updatedAt': u'2016-09-15T01:20:20.417Z'}, u'success': True}```
